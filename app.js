@@ -275,6 +275,7 @@ function formCard({ topic = TOPICS[0], idPrefix = 'f', heading = 'Anfrage senden
     ${heading ? `<h3 class="h3">${heading}</h3>` : ''}
     <p class="form-sub">Tobias Gleißner ruft Sie persönlich zurück.</p>
     <form novalidate data-inquiry-form>
+      <div class="hp" aria-hidden="true"><label for="${p}-website">Website</label><input id="${p}-website" name="website" tabindex="-1" autocomplete="off"></div>
       <div class="field">
         <label for="${p}-topic">Worum geht es?</label>
         <select id="${p}-topic" name="topic">${TOPICS.map(t => `<option${t === topic ? ' selected' : ''}>${t}</option>`).join('')}</select>
@@ -900,16 +901,18 @@ const PAGES = {
     render: () => `
     <section class="page-hero"><div class="wrap"><h1 class="h1">Datenschutzerklärung</h1></div></section>
     <section class="section"><div class="wrap legal">
-      <p class="legal-draft">Entwurf, Stand November 2026. Der Hosting-Anbieter und der technische Versand des Anfrageformulars werden vor der Veröffentlichung ergänzt; der Text wird vorher rechtlich geprüft.</p>
+      <p class="legal-draft">Entwurf, Stand Dezember 2026. Der Text wird vor der endgültigen Veröffentlichung rechtlich geprüft.</p>
       <h2>1. Verantwortlicher</h2>
       <p>Tobias Gleißner<br>Jagdschule Nordoberpfalz<br>An der Trift 9<br>92705 Leuchtenberg<br>Telefon: <a href="${TEL}">${PHONE}</a><br>E-Mail: <a href="mailto:jagdschule-Nordoberpfalz@web.de">jagdschule-Nordoberpfalz@web.de</a></p>
       <h2>2. Das Wichtigste in Kürze</h2>
       <p>Diese Website setzt keine Cookies, nutzt keine Analyse- oder Werbedienste und bindet keine Inhalte von Drittanbietern ein. Schriften und Bilder werden vom eigenen Server geladen. Personenbezogene Daten verarbeiten wir nur, wenn Sie uns kontaktieren, und nur für die Bearbeitung Ihres Anliegens.</p>
       <h2>3. Aufruf der Website</h2>
       <p>Beim Aufruf der Website verarbeitet der Server technisch notwendige Daten, die Ihr Browser übermittelt: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, übertragene Datenmenge, Browser und Betriebssystem. Das ist nötig, um die Website auszuliefern und vor Missbrauch zu schützen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse ist der sichere und stabile Betrieb der Website.</p>
+      <p>Die Website wird bei Hostinger International Ltd., 61 Lordou Vyronos Avenue, 6023 Larnaka, Zypern, gehostet. Hostinger verarbeitet die genannten Daten in unserem Auftrag auf Grundlage eines Vertrags zur Auftragsverarbeitung.</p>
       <h2>4. Kontakt per Formular, E-Mail oder Telefon</h2>
       <p>Wenn Sie uns schreiben oder anrufen, verarbeiten wir die Angaben, die Sie uns geben: Ihren Namen, Ihre E-Mail-Adresse oder Telefonnummer, das gewählte Thema und, falls angegeben, Ihre Nachricht sowie bei Meute-Anfragen Jagdtermin und Revier. Wir nutzen diese Angaben ausschließlich, um Ihre Anfrage zu beantworten und gegebenenfalls einen Kurs oder Einsatz mit Ihnen zu vereinbaren.</p>
       <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, soweit Ihre Anfrage auf einen Vertrag gerichtet ist, im Übrigen Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse ist die Beantwortung Ihrer Anfrage. Wir löschen die Angaben, sobald sie dafür nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>
+      <p>Anfragen über das Formular werden nicht auf dem Server gespeichert, sondern direkt per E-Mail weitergeleitet. Zum Schutz vor Spam wird Ihre IP-Adresse für höchstens zwei Stunden in verschlüsselter (gehashter) Form gezählt und danach gelöscht. Die weitergeleiteten Anfragen gehen an ein Postfach beim E-Mail-Dienst Gmail (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Dabei kann eine Übermittlung in die USA nicht ausgeschlossen werden; Google ist nach dem EU-US Data Privacy Framework zertifiziert.</p>
       <p>E-Mails an unsere Adresse werden über den E-Mail-Dienst WEB.DE (1&amp;1 Mail &amp; Media GmbH) empfangen und gespeichert.</p>
       <h2>5. Links zu anderen Websites</h2>
       <p>Wir verlinken auf Bewertungen bei Frankonia, auf ein Video bei Instagram und auf den Wildpark Waldhaus Mehlmeisel. Erst wenn Sie einen dieser Links anklicken, verlassen Sie unsere Website; ab dann gilt die Datenschutzerklärung des jeweiligen Anbieters.</p>
@@ -2147,7 +2150,27 @@ function wireForms(root) {
       const firstBad = ['name', 'contact', 'consent'].find(k => errs[k]);
       if (firstBad) { el[firstBad].focus(); return; }
 
-      // TODO Backend: hier die Anfrage an E-Mail / CRM übergeben
+      const btn = form.querySelector('button[type="submit"]');
+      if (btn.disabled) return;
+      btn.disabled = true; const btnText = btn.textContent; btn.textContent = 'Wird gesendet …';
+      const sendErr = form.querySelector('[data-err="consent"]');
+      const body = new URLSearchParams({
+        topic: el.topic.value, name, contact,
+        date: el.date ? el.date.value : '', place: el.place ? el.place.value : '',
+        msg: el.msg ? el.msg.value : '', website: el.website ? el.website.value : '',
+        t: form.dataset.t || '0', consent: '1',
+      });
+      fetch('anfrage.php', { method: 'POST', body, headers: { 'Accept': 'application/json' }, credentials: 'same-origin' })
+        .then(r => r.json().catch(() => ({ ok: false })).then(j => (r.ok && j.ok) ? showSuccess() : Promise.reject(j)))
+        .catch(() => {
+          btn.disabled = false; btn.textContent = btnText;
+          sendErr.textContent = 'Senden hat nicht geklappt. Bitte erneut versuchen oder direkt anrufen: ' + PHONE;
+        });
+    });
+    form.dataset.t = String(Date.now());
+
+    function showSuccess() {
+      const name = el.name.value.trim();
       const card = form.closest('[data-form-card]');
       const topic = el.topic.value;
       const firstName = name.split(/\s+/).find(w => /\p{L}/u.test(w)) || '';
@@ -2173,7 +2196,7 @@ function wireForms(root) {
         card.replaceWith(fresh);
         wireForms(fresh.parentElement);
       });
-    });
+    }
   });
 }
 
