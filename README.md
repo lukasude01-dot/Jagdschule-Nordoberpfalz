@@ -4,7 +4,8 @@ Website der Jagdschule Nordoberpfalz (Tobias Gleißner, Leuchtenberg).
 
 ## Aufbau
 
-- `index.html` – die komplette Website als eine Seite (Navigation über `#`-Adressen, z. B. `#jagdschule`, `#hundemeute`)
+- `index.html` – Seitengerüst (Navigation über `#`-Adressen, z. B. `#jagdschule`, `#hundemeute`)
+- `app.js` – gesamte Logik als eigene Datei, damit die Content-Security-Policy keine Inline-Skripte erlauben muss
 - `img/` – alle Fotos als WebP
 - `fonts/` – Schriftart Carlito, lokal eingebunden (keine Google Fonts)
 - `.htaccess` – Sicherheits-Header (CSP u. a.), HTTPS-Weiterleitung, Caching
