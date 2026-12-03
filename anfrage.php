@@ -5,7 +5,6 @@
 declare(strict_types=1);
 
 const RECIPIENT = 'jagdschule-Nordoberpfalz@web.de, lukasude01@gmail.com';
-const SENDER    = 'anfrage@jagdschule-nordoberpfalz.com';
 const SITE_HOST = 'jagdschule-nordoberpfalz.com';
 const MAX_PER_HOUR = 10;
 const TOPICS = ['Jagdkurs (Jagdschein)', 'Jagdaufseher-Lehrgang', 'Fallenkurs', 'Einzelunterricht',
@@ -75,14 +74,33 @@ $lines[] = '';
 $lines[] = 'Datenschutzhinweis bestätigt: ja';
 $lines[] = 'Eingegangen: ' . date('d.m.Y H:i');
 
-$subject = '=?UTF-8?B?' . base64_encode('Anfrage: ' . $topic . ' – ' . $name) . '?=';
-$headers = [
-  'From: Jagdschule Nordoberpfalz <' . SENDER . '>',
-  'MIME-Version: 1.0',
-  'Content-Type: text/plain; charset=UTF-8',
-  'Content-Transfer-Encoding: 8bit',
-];
-if ($isMail) $headers[] = 'Reply-To: ' . $contact;
+if ($isMail) { $lines[] = ''; $lines[] = 'Antwort bitte direkt an: ' . $contact; }
 
-$sent = mail(RECIPIENT, $subject, implode("\n", $lines), implode("\r\n", $headers), '-f' . SENDER);
+// Versand über die Hostinger Mail API. Token und Postfach-ID liegen nur auf dem Server
+// in mail-config.php (nicht im Repository).
+$cfgFile = __DIR__ . '/mail-config.php';
+if (!is_file($cfgFile)) out(500, false);
+$cfg = require $cfgFile;
+
+$payload = json_encode([
+  'to' => array_map('trim', explode(',', RECIPIENT)),
+  'subject' => 'Anfrage: ' . $topic . ' – ' . $name,
+  'text' => implode("\n", $lines),
+  'displayName' => 'Jagdschule Nordoberpfalz – Website',
+], JSON_UNESCAPED_UNICODE);
+
+$ch = curl_init('https://api.mail.hostinger.com/api/v1/mailboxes/' . rawurlencode($cfg['mailbox']) . '/send');
+curl_setopt_array($ch, [
+  CURLOPT_POST => true,
+  CURLOPT_POSTFIELDS => $payload,
+  CURLOPT_HTTPHEADER => ['Authorization: Bearer ' . $cfg['token'], 'Content-Type: application/json', 'Accept: application/json'],
+  CURLOPT_RETURNTRANSFER => true,
+  CURLOPT_TIMEOUT => 15,
+  CURLOPT_CONNECTTIMEOUT => 5,
+]);
+curl_exec($ch);
+$code = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE);
+curl_close($ch);
+$sent = $code >= 200 && $code < 300;
+if (!$sent) error_log('anfrage.php: Mail API antwortete mit HTTP ' . $code);
 out($sent ? 200 : 500, $sent);
