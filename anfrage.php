@@ -4,7 +4,7 @@
    (gehasht, 1 Stunde) gegen Spam. */
 declare(strict_types=1);
 
-const RECIPIENT = 'lukasude01@gmail.com';
+const RECIPIENT = 'jagdschule-Nordoberpfalz@web.de, lukasude01@gmail.com';
 const SENDER    = 'anfrage@jagdschule-nordoberpfalz.com';
 const SITE_HOST = 'jagdschule-nordoberpfalz.com';
 const MAX_PER_HOUR = 10;
