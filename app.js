@@ -29,8 +29,6 @@ const ph = t => `<span class="ph">[${t}]</span>`;
 /* ============================================================
    DATEN – eine Grenze für alle variablen Inhalte.
    demo  = aktueller Stand mit Platzhaltern
-   worst = realistische Extremfälle (nur Entwicklung, Break-UI-Test)
-   empty = leere Listen
    ============================================================ */
 const IMG_JONAS = 'img/img-jonas.webp';
 const IMG_MICHAEL = 'img/img-michael.webp';
@@ -196,45 +194,8 @@ const DATASETS = {
     times: { days: '', hours: '', practice: 'Praxis draußen' },
     blog: [],
   },
-  worst: {
-    quotes: [
-      { text: 'Ich hatte vorher null Ahnung von Jagd, Waffen oder Hunden und war ehrlich gesagt skeptisch, ob man das neben Schichtdienst und zwei kleinen Kindern schafft. Der Onlinekurs hat mir die Abende gerettet, und an den Praxistagen im Revier hat sich alles zusammengefügt. Die Meute live zu erleben war für mich der Moment, in dem ich wusste: Das ist mein Ding. Bestanden im ersten Anlauf – danke an Tobias und das ganze Team!', name: 'Aleksandra Wiśniewska-Kowalczyk', year: '2026' },
-      { text: 'Top!', name: '', year: '2025' },
-      { text: 'Schwarzwildbewirtschaftungsgemeinschaftsversammlung? Klingt nach Prüfungsstoff – war es auch. Gut vorbereitet.', name: 'Christopher Alexander Montgomery III', year: '2024' },
-      { text: '„Jagd ohne Hund ist Schund“ – hier versteht man endlich, warum. <b>Sehr</b> praxisnah & ehrlich.', name: 'Seán O’Brien-Ó Súillebháin', year: '2026' },
-      { text: 'Đặng Thị Ngọc Hân hat mich hergebracht, ich bin geblieben. 👩🏽‍💻➡️🌲', name: '🦊 Fox', year: '2026' },
-      { text: 'Kurz und gut.', name: 'Jo', year: '2023' },
-    ],
-    team: [
-      { name: 'Tobias Gleißner', role: 'Inhaber & Ausbilder' },
-      { name: 'Christopher Alexander Montgomery III', role: 'Revieroberjäger, Schießausbilder und Mitglied im Prüfungsausschuss Jagdschutz' },
-      { name: 'Jo', role: '' },
-      { name: 'Konstantin Oberhauser-Wettstein', role: 'Wildbrethygiene' },
-      { name: 'Ólafur Darri Ólafsson', role: 'Schweißhundeführer (Bayerischer Gebirgsschweißhund)' },
-      { name: 'Maria', role: 'Büro' },
-    ],
-    statList: [['100 %', 'bestehen im ersten Anlauf'], ['1.284', 'Jungjäger ausgebildet seit 1998 in der Nordoberpfalz'], ['5,0 / 5', 'bei 1.284 Bewertungen'], ['Individuell', 'Ausbildung, die auf jeden Einzelnen eingeht – auch auf Schichtarbeiter, Eltern und Spätberufene']],
-    stats: { quote: '100 %', trained: '1.284', founded: '1998', meute: '1', cohorts: '27' },
-    price: '1.290', seats: 1, deadline: 'Freitag, 31. Januar 2027',
-    times: { days: 'Dienstag und Donnerstag', hours: '19.00 Uhr – 22.00 Uhr', practice: '6 Samstage' },
-    blog: [
-      { cat: 'Jagdkurs', title: 'Schwarzwildbewirtschaftungskonzepte: Was Jungjägerinnen und Jungjäger über revierübergreifende Drückjagden wissen sollten', date: '12. März 2026' },
-      { cat: 'Meute', title: 'Saison', date: '1. Dez. 2025' },
-      { cat: 'Termine', title: 'Prüfungstermine 2027 (Bayern): Anmeldung bis 31.01.2027 bei der unteren Jagdbehörde – Formulare, Fristen & Gebühren', date: '3. Jan. 2026' },
-    ],
-  },
-  empty: {
-    quotes: [], team: [], blog: [],
-    statList: [],
-    stats: { quote: '–', trained: '0', founded: '2026', meute: '0', cohorts: '0' },
-    price: '1.290', seats: 0, deadline: '–',
-    times: { days: 'Dienstag', hours: '19.00 Uhr – 22.00 Uhr', practice: '6 Samstage' },
-  },
 };
-const DEV = /[?&]dev(=|&|$)/.test(location.search);
-let DATA_MODE = 'demo';
-if (DEV) { try { DATA_MODE = sessionStorage.getItem('jsn-data') || 'demo'; } catch (e) {} }
-if (!DATASETS[DATA_MODE]) DATA_MODE = 'demo';
+const DATA_MODE = 'demo';
 const D = () => DATASETS[DATA_MODE];
 const txt = v => (typeof v === 'string' && v.startsWith('<span class="ph">')) ? v : String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
@@ -2227,19 +2188,6 @@ function wireBlog() {
     if (empty) empty.hidden = shown > 0;
   }));
 }
-
-/* DEV: Testdaten umschalten – sofort, ohne Animation */
-const toggle = document.querySelector('[data-data-toggle]');
-if (!DEV) toggle.remove();
-function syncToggle() { toggle.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === DATA_MODE))); }
-if (DEV) toggle.addEventListener('click', e => {
-  const b = e.target.closest('[data-mode]'); if (!b) return;
-  DATA_MODE = b.dataset.mode;
-  try { sessionStorage.setItem('jsn-data', DATA_MODE); } catch (err) {}
-  syncToggle();
-  const y = window.scrollY; render(); window.scrollTo(0, y);
-});
-if (DEV) syncToggle();
 
 document.querySelectorAll('img[data-logo]').forEach(i => { i.src = LOGO; });
 window.addEventListener('hashchange', () => { closeSheet(true); render(); });
