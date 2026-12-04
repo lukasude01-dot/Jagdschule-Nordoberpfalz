@@ -756,7 +756,7 @@ const PAGES = {
     <section class="section" style="padding-top:0"><div class="wrap">
       ${sectionHead('', 'Geprüft und bestanden.', 'Hundeführerinnen mit ihren Drahthaar nach der Verbands-Herbstzuchtprüfung.')}
       <div class="gallery gallery-2">
-        ${[['hzp-1', 'Verbands-Herbstzuchtprüfung bestanden'], ['hzp-2', 'HZP bestanden: 176 Punkte']].map(([k, cap]) => `<figure class="gal-item">${kursFoto(k, '4 / 5')}<figcaption>${cap}</figcaption></figure>`).join('')}
+        ${[['hzp-1', 'HZP bestanden: 182 Punkte'], ['hzp-2', 'HZP bestanden: 176 Punkte']].map(([k, cap]) => `<figure class="gal-item">${kursFoto(k, '4 / 5')}<figcaption>${cap}</figcaption></figure>`).join('')}
       </div>
     </div></section>
 
