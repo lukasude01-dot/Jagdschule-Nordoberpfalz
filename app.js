@@ -496,7 +496,7 @@ const PAGES = {
         ['revierarbeit', 'Revierarbeit: Pfähle setzen am Waldrand', 'gal-tall'],
         ['schiessausbildung', 'Schießausbildung: liegend aufgelegt mit der Büchse'],
         ['hochsitzbau-messen', 'Maß nehmen nach Bauplan', 'gal-wide'],
-        ['greifvogelpark-gruppe', 'Gemeinsam im Greifvogelpark', 'gal-wide'],
+        ['greifvogelpark-gruppe', 'Gemeinsam im Wildpark Mehlmeisel', 'gal-wide'],
         ['hochsitzbau-gruppe', 'Einweisung vor dem Bau', 'gal-fill'],
         ['falknerei-ausruestung', 'Im Greifvogelpark: Falknerausrüstung aus nächster Nähe', 'gal-wide'],
         ['schiesskino', 'Schießtraining im Schießkino', 'gal-fill'],
@@ -860,7 +860,7 @@ const PAGES = {
           <div class="card card-wide"><span class="h3">Jagdaufseher-Lehrgang</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">499 €</p><p>5 Tage Theorie online, 1 Praxistag mit Prüfung im Revier – inklusive Verbissgutachten mit einem Berufsjäger.</p><div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="#jagdaufseher">Zum Lehrgang</a></div></div>
           <div class="card card-media card-media-rev">${kursFoto('fallenjagd-ausbilder', '4 / 3')}<div class="card-media-body"><span class="h3">Fallenkurs</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">150 €</p><p>Fallenjagd praxisnah mit allen gängigen Fallenarten in unseren Lehrrevieren – bei Tobias, Ausbilder für die Fallenjagd. Nur als Einzelunterricht.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Fallenkurs', 'Anfragen', 'btn-ghost')}</div></div></div>
           <div class="card card-wide"><span class="h3">Einzelunterricht</span><p>Du bestimmst Inhalt, Tempo und Termin – ob Aufbrechen, Revierarbeit, Hundearbeit, Schießen oder Prüfungsvorbereitung. Komplett individuell gestaltbar.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Einzelunterricht', 'Anfragen', 'btn-ghost')}</div></div>
-          <div class="card card-media">${kursFoto('falkner-harris', '4 / 3')}<div class="card-media-body"><span class="h3">Falknerkurs</span><p>Mit Greifvögeln im Wildpark <a class="text-link" href="https://www.waldhaus-mehlmeisel.de/" target="_blank" rel="noopener noreferrer">Waldhaus Mehlmeisel</a> – und mit Tobias, der die Sachkunde zur Aufzucht von Falken hat, sowie Jonas, der die Falknerprüfung abgelegt hat.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Falknerkurs', 'Anfragen', 'btn-ghost')}</div></div></div>
+          <div class="card card-media">${kursFoto('falkner-harris', '4 / 3')}<div class="card-media-body"><span class="h3">Falknerkurs</span><p>Mit Greifvögeln in der Falknerei im Greifvogelpark Katharinenberg in Wunsiedel – und mit Tobias, der die Sachkunde zur Aufzucht von Falken hat, sowie Jonas, der die Falknerprüfung abgelegt hat.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Falknerkurs', 'Anfragen', 'btn-ghost')}</div></div></div>
       </div>
     </div></section>
     ${ctaFinal('Erste Hilfe am Hund', 'Fragen zu unseren Kursen?')}`,
@@ -991,7 +991,7 @@ const ALT = {
   'eh-trage': 'Plüsch-Übungshund liegt auf einer Trage mit orangefarbener Decke',
   'eh-vortrag': 'Susi erklärt Verletzungen an Hundepfoten, Teilnehmer hören zu',
   'eh-raum': 'Vorbereiteter Kursraum mit Verbandsmaterial an jedem Platz',
-  'greifvogelpark-gruppe': 'Gruppenfoto der Teilnehmer und Ausbilder auf der Treppe vor dem Greifvogelpark',
+  'greifvogelpark-gruppe': 'Gruppenfoto der Teilnehmer und Ausbilder auf der Treppe im Wildpark Mehlmeisel',
   'hochsitzbau-saege': 'Teilnehmer schneiden beim Hochsitzbau Rundhölzer mit der Motorsäge zu',
   'hochsitzbau-leiter': 'Drei Teilnehmer bauen die Leiter eines Hochsitzes zusammen',
   'hochsitzbau-gruppe': 'Einweisung vor dem Hochsitzbau, ein Ausbilder mit Motorsäge in Schutzkleidung',
@@ -1178,7 +1178,8 @@ const kursVergleich = () => `
   </div></section>`;
 const REVIER = [
   ['Rotwildgatter', 'Rotwild aus nächster Nähe beobachten und ansprechen lernen.'],
-  ['Wildpark mit Greifvögeln', 'Greifvögel, Falknerei und heimisches Wild erleben – im Wildpark <a class="text-link" href="https://www.waldhaus-mehlmeisel.de/" target="_blank" rel="noopener noreferrer">Waldhaus Mehlmeisel</a>.'],
+  ['Wildpark Mehlmeisel', 'Rotwild und Sauen aus nächster Nähe erleben – im Wildpark <a class="text-link" href="https://www.waldhaus-mehlmeisel.de/" target="_blank" rel="noopener noreferrer">Waldhaus Mehlmeisel</a>.'],
+  ['Falknerei Katharinenberg', 'Greifvögel und Falknerei erleben – im Greifvogelpark Katharinenberg in Wunsiedel.'],
   ['Waldlehrpfad', 'Hier finden deine Praxistage statt: Pflanzen, Lebensräume und Zusammenhänge im Revier verstehen.'],
   ['14 km Revierrundweg', 'Mit Praxisbeispielen für alles, was in der Jagd wichtig ist.'],
   ['Jagdliche Einrichtungen', 'Verschiedenste Hochsitze, Kanzeln und Reviereinrichtungen.'],
@@ -1208,7 +1209,7 @@ const individuell = () => `
         <div class="cta-row" style="margin-top:32px"><a class="btn btn-brand" href="${TEL}">${PHONE_ICON}Termine mit Tobias abstimmen</a></div>
       </div>
       <div class="ind-list">
-        ${[['Theorie online', 'Live-Unterricht und Lernplattform – von überall, zu jeder Zeit.'], ['8 Praxistage am Waldlehrpfad', 'Termine nach deinem Kalender statt starrem Stundenplan.'], ['Unsere Lehrreviere', 'Wald, Feld, Rotwildgatter und alle Fallenarten an einem Ort, dazu Greifvögel im Wildpark <a class="text-link" href="https://www.waldhaus-mehlmeisel.de/" target="_blank" rel="noopener noreferrer">Waldhaus Mehlmeisel</a>.'], ['Einzelunterricht', 'Inhalt, Tempo und Termin bestimmst du.'], ['Übernachtung möglich', 'Für Teilnehmer aus ganz Deutschland – auch mehrere Tage am Stück.']].map(([t, p]) => `<div class="ind-item"><span class="ind-check">${I.check}</span><div><b>${t}</b><p>${p}</p></div></div>`).join('')}
+        ${[['Theorie online', 'Live-Unterricht und Lernplattform – von überall, zu jeder Zeit.'], ['8 Praxistage am Waldlehrpfad', 'Termine nach deinem Kalender statt starrem Stundenplan.'], ['Unsere Lehrreviere', 'Wald, Feld, Rotwildgatter und alle Fallenarten an einem Ort, dazu Rotwild und Sauen im Wildpark <a class="text-link" href="https://www.waldhaus-mehlmeisel.de/" target="_blank" rel="noopener noreferrer">Waldhaus Mehlmeisel</a> und Greifvögel im Greifvogelpark Katharinenberg in Wunsiedel.'], ['Einzelunterricht', 'Inhalt, Tempo und Termin bestimmst du.'], ['Übernachtung möglich', 'Für Teilnehmer aus ganz Deutschland – auch mehrere Tage am Stück.']].map(([t, p]) => `<div class="ind-item"><span class="ind-check">${I.check}</span><div><b>${t}</b><p>${p}</p></div></div>`).join('')}
       </div>
     </div>
   </section>`;
@@ -1728,7 +1729,7 @@ const revierKarte = () => `
           <p data-spot-text>${KARTE_TEXT[KARTE[0][0]]}</p>
           <p class="muted" style="margin-top:auto">Außerdem im Revier:</p>
           <ul class="karte-list"><li>14 km Revierrundweg</li><li>Vielfältige Revierstrukturen</li><li>Nisthilfen</li><li>Übernachtung möglich</li></ul>
-          <p class="muted">Greifvögel und Falknerei erlebst du im Wildpark <a class="text-link" href="https://www.waldhaus-mehlmeisel.de/" target="_blank" rel="noopener noreferrer">Waldhaus Mehlmeisel</a>.</p>
+          <p class="muted">Rotwild und Sauen erlebst du im Wildpark <a class="text-link" href="https://www.waldhaus-mehlmeisel.de/" target="_blank" rel="noopener noreferrer">Waldhaus Mehlmeisel</a>, Greifvögel und Falknerei im Greifvogelpark Katharinenberg in Wunsiedel.</p>
         </div>
       </div>
     </div>
@@ -1758,7 +1759,7 @@ const MODULE = [
   { t: 'Fallenkurs', p: 'Fallenjagd praxisnah mit allen gängigen Fallenarten – bei Tobias, Ausbilder für die Fallenjagd.', facts: ['Einzelunterricht'], price: '150 €', href: '#weitere-kurse' },
   { t: 'Einzelunterricht', p: 'Inhalt, Tempo und Termin bestimmst du – komplett individuell gestaltbar.', facts: ['Nach Absprache'], href: '#weitere-kurse' },
   { t: 'Erste Hilfe am Jagdhund', p: 'Notfallversorgung im Revier, mit unserer Dozentin Susi.', facts: ['Praxisnah'], href: '#weitere-kurse' },
-  { t: 'Falknerkurs', p: 'Greifvögel und Falknerei kennenlernen – Tobias hat die Sachkunde zur Aufzucht von Falken.', facts: ['Wildpark Waldhaus Mehlmeisel'], href: '#weitere-kurse' },
+  { t: 'Falknerkurs', p: 'Greifvögel und Falknerei kennenlernen – Tobias hat die Sachkunde zur Aufzucht von Falken.', facts: ['Greifvogelpark Katharinenberg'], href: '#weitere-kurse' },
 ];
 const moduleGrid = () => `<div class="module-grid">${MODULE.map(m => `
   <a class="modul${m.main ? ' main' : ''}" href="${m.href}" data-reveal>
