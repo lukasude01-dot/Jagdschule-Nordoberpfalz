@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#070A0B">
+<meta name="color-scheme" content="dark">
+<title>Dein Weg zur Jagd – Jagdschule Nordoberpfalz</title>
+<meta name="description" content="Wie du in Bayern Jäger wirst: Voraussetzungen, Ausbildung, Jägerprüfung und Kosten – und wie Tobias Gleißner dich auf dem Weg begleitet.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Jagdschule Nordoberpfalz">
+<meta property="og:title" content="Dein Weg zur Jagd – Jagdschule Nordoberpfalz">
+<meta property="og:url" content="https://jagdschule-nordoberpfalz.com/jagdschein/">
+<meta property="og:image" content="https://jagdschule-nordoberpfalz.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jagdschule-nordoberpfalz.com/jagdschein/">
+<meta property="og:description" content="Wie du in Bayern Jäger wirst: Voraussetzungen, Ausbildung, Jägerprüfung und Kosten – und wie Tobias Gleißner dich auf dem Weg begleitet.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="index, follow">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "EducationalOrganization", "name": "Jagdschule Nordoberpfalz", "founder": {"@type": "Person", "name": "Tobias Gleißner", "jobTitle": "Gründer, Hundeausbilder, Meuteführer, Schießausbilder, bestätigter Jagdaufseher"}, "address": {"@type": "PostalAddress", "streetAddress": "An der Trift 9", "postalCode": "92705", "addressLocality": "Leuchtenberg", "addressRegion": "Bayern", "addressCountry": "DE"}, "telephone": "+49 175 1582733", "email": "jagdschule-Nordoberpfalz@web.de", "areaServed": "Oberpfalz", "@id": "https://jagdschule-nordoberpfalz.com/#org", "url": "https://jagdschule-nordoberpfalz.com/", "logo": "https://jagdschule-nordoberpfalz.com/img/logo.png", "image": "https://jagdschule-nordoberpfalz.com/img/og.jpg", "description": "Jagdschule in Leuchtenberg (Oberpfalz): Jagdkurs mit Theorie online und 8 Praxistagen im eigenen Revier, Hundeausbildung, Hundemeute für Drückjagden, Jagdaufseher-Lehrgang und weitere Kurse.", "sameAs": ["https://www.frankonia.de/jagdschulen/bayern/jagdschule-oberpfalz-leuchtenberg/c88d8d0a6097754525e02c2246d8d27f"]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Course", "name": "Jagdkurs (Jagdschein) in Leuchtenberg", "description": "Vorbereitung auf die Jägerprüfung in Bayern: Theorie online mit Live-Unterricht, 8 Praxistage im eigenen Revier, Schießausbildung. Termine der Praxistage nach eigenem Kalender.", "inLanguage": "de", "provider": {"@id": "https://jagdschule-nordoberpfalz.com/#org"}, "url": "https://jagdschule-nordoberpfalz.com/jagdschein/"}
+</script>
+<link rel="preload" href="/fonts/carlito-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Schrift lokal ausgeliefert (Carlito, SIL Open Font License) – keine Anfrage an Google-Server */
+@font-face { font-family: "Carlito"; font-style: normal; font-weight: 400; font-display: swap; src: url("/fonts/carlito-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Carlito"; font-style: normal; font-weight: 700; font-display: swap; src: url("/fonts/carlito-Bold.woff2") format("woff2"); }
+/* ============================================================
+   TOKENS – Design System „Jagdschule Nordoberpfalz“
+   ============================================================ */
+:root {
+  --surface: #070A0B;
+  --surface-raised: #121816;
+  --tannendunkel: #1F3223;
+  --jagdgruen: #498245;
+  --jagdgruen-text: #6FAE69;
+  --jagdgruen-tief: #3A6B37;
+  --fuchs: #C49966;
+  --ink-on-fuchs: #070A0B;
+  --ink: #FFFFFF;
+  --ink-muted: #B9C2BC;
+  --on-brand: #FFFFFF;
+  --line: rgba(255,255,255,0.18);
+  --line-soft: rgba(255,255,255,0.08);
+  /* Hell-Theme: Formulare & Anfrage */
+  --l-surface: #F6F4EE;
+  --l-raised: #FFFFFF;
+  --l-ink: #070A0B;
+  --l-ink-muted: #4A524D;
+  --l-line: #D6D2C6;
+  --l-gruen-text: #3A6B37;
+  --error: #a5371f;
+
+  --space-1: 4px; --space-2: 8px; --space-3: 16px; --space-4: 24px;
+  --space-5: 32px; --space-6: 48px; --space-7: 64px;
+  --radius-sm: 2px; --radius-md: 4px;
+  --shadow-headline: 0 2px 6px rgba(0,0,0,0.6);
+  --font: "Carlito", "Calibri", "Segoe UI", system-ui, sans-serif;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  --wrap: 1280px;
+  --gutter: var(--space-5);
+  --header-h: 72px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+@media (max-width: 720px) { :root { --gutter: 20px; --header-h: 64px; } }
+
+/* ---------- Basis & Mobile-Baseline ---------- */
+* { box-sizing: border-box; }
+html {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior: none;
+  scroll-padding-top: calc(var(--header-h) + var(--safe-top));
+}
+body { margin: 0; font-family: var(--font); font-size: 17px; line-height: 1.5; color: var(--ink); background: var(--surface); -webkit-font-smoothing: antialiased; }
+body[data-sheet-open] { overflow: hidden; }
+button, input, select, textarea { font: inherit; }
+input, select, textarea { font-size: 16px; }
+a { color: inherit; }
+button, a, [role="button"], summary { touch-action: manipulation; }
+button, [role="button"], .btn, .tab, .chip, summary { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+img, svg { display: block; }
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gutter); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+:focus-visible { outline: 2px solid var(--jagdgruen-text); outline-offset: 3px; }
+
+/* ---------- Seitenhintergrund: Fuchs im Fichtenwald (fest, auf allen Seiten) ---------- */
+.site-bg { position: fixed; left: 0; top: 0; width: 100%; height: 100lvh; z-index: -1; overflow: hidden; background: var(--surface); pointer-events: none; }
+.site-bg img { position: absolute; right: 0; bottom: 0; height: 100%; width: auto; min-width: 58%; max-width: none; object-fit: cover; object-position: right bottom; -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 40%); mask-image: linear-gradient(90deg, transparent 0%, #000 40%); }
+.site-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(7,10,11,0.94) 0%, rgba(7,10,11,0.82) 40%, rgba(7,10,11,0.45) 75%, rgba(7,10,11,0.3) 100%); }
+@media (max-width: 720px) {
+  .site-bg img { width: 100%; height: 100%; min-width: 0; object-position: 86% bottom; -webkit-mask-image: none; mask-image: none; }
+  .site-bg::after { background: linear-gradient(180deg, rgba(7,10,11,0.86) 0%, rgba(7,10,11,0.82) 55%, rgba(7,10,11,0.68) 100%); }
+}
+
+/* ---------- Typografie ---------- */
+.overline { font-size: 15px; line-height: 20px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--jagdgruen-text); margin: 0; }
+.display { display: block; font-weight: 700; text-transform: uppercase; font-size: clamp(56px, 9vw, 128px); line-height: 0.92; color: var(--jagdgruen); overflow-wrap: anywhere; }
+.subline { display: block; font-weight: 400; font-size: clamp(24px, 2.6vw, 36px); line-height: 1.17; color: var(--ink); margin-top: var(--space-2); }
+.h1 { font-size: clamp(36px, 4.6vw, 56px); line-height: 1.05; font-weight: 700; margin: 0; text-wrap: balance; overflow-wrap: anywhere; }
+.h2 { font-size: clamp(28px, 3vw, 40px); line-height: 1.1; font-weight: 700; margin: 0; text-wrap: balance; overflow-wrap: anywhere; }
+.h3 { font-size: 22px; line-height: 1.2; font-weight: 700; margin: 0; overflow-wrap: anywhere; }
+.lead { font-size: 18px; line-height: 26px; color: var(--ink-muted); margin: 0; max-width: 60ch; }
+.muted { color: var(--ink-muted); }
+.ph { color: var(--fuchs); } /* Platzhalter, der noch geliefert werden muss */
+
+@media (max-width: 520px) { .display, .h1, .h2, .h3 { hyphens: auto; -webkit-hyphens: auto; } }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 48px; padding: 0 var(--space-4);
+  border-radius: var(--radius-sm); border: 0; cursor: pointer;
+  font-weight: 700; font-size: 17px; line-height: 1.15; text-align: center; text-decoration: none;
+  transition: background-color 150ms ease, transform 160ms var(--ease-out);
+}
+.btn:active { transform: scale(0.97); }
+.btn-brand { background: var(--jagdgruen); color: var(--on-brand); }
+.btn-brand:active { background: var(--jagdgruen-tief); }
+.btn-ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
+.btn-ghost:active { background: rgba(255,255,255,0.08); }
+.btn-night { background: var(--surface); color: var(--ink); }
+.btn-block { width: 100%; }
+.text-link { color: var(--jagdgruen-text); font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+.text-link svg { transition: transform 200ms var(--ease-out); }
+@media (hover: hover) and (pointer: fine) {
+  .btn-brand:hover { background: var(--jagdgruen-tief); }
+  .btn-ghost:hover { background: rgba(255,255,255,0.06); }
+  .btn-night:hover { background: #1a2220; }
+  .text-link:hover svg { transform: translateX(3px); }
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  position: sticky; top: 0; z-index: 40;
+  padding-top: var(--safe-top);
+  background: rgba(7,10,11,0.92);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line-soft);
+}
+.header-inner { height: var(--header-h); display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; flex: none; }
+.brand-logo { height: calc(var(--header-h) - 14px); width: auto; flex: none; }
+.brand-text { display: flex; flex-direction: column; }
+.brand-text b { font-size: 16px; line-height: 17px; letter-spacing: 0.1em; text-transform: uppercase; }
+.brand-text span { font-size: 12px; line-height: 15px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-muted); margin-top: 2px; }
+.nav { display: flex; align-items: center; gap: 2px; }
+.nav a { padding: 8px 8px; font-size: 16px; text-decoration: none; color: var(--ink-muted); white-space: nowrap; transition: color 150ms ease; }
+.nav a[aria-current="page"] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--jagdgruen); }
+@media (hover: hover) and (pointer: fine) { .nav a:hover { color: var(--ink); } }
+.nav .btn { margin-left: 10px; min-height: 40px; padding: 0 18px; font-size: 16px; color: var(--on-brand); }
+.menu-btn { display: none; width: 44px; height: 44px; border-radius: var(--radius-sm); border: 0; background: transparent; box-shadow: inset 0 0 0 1px var(--line); color: var(--ink); cursor: pointer; align-items: center; justify-content: center; transition: transform 160ms var(--ease-out); }
+.menu-btn:active { transform: scale(0.95); }
+@media (max-width: 1240px) {
+  .nav { display: none; }
+  .menu-btn { display: inline-flex; }
+}
+
+.nav-call { display: inline-flex; align-items: center; gap: 6px; margin-left: 8px; padding: 8px 10px; color: var(--ink); font-weight: 700; font-size: 16px; text-decoration: none; white-space: nowrap; }
+.nav-call svg { color: var(--jagdgruen-text); }
+@media (max-width: 1360px) { .nav-call span { display: none; } }
+@media (hover: hover) and (pointer: fine) { .nav-call:hover { color: var(--jagdgruen-text); } }
+.btn-call-text svg { flex: none; }
+
+.hero-phone { margin: 16px 0 0; color: var(--ink-muted); font-size: 16px; }
+.hero-phone a { color: var(--ink); font-weight: 700; text-decoration: none; white-space: nowrap; }
+.btn svg { flex: none; }
+
+/* Mobiles Menü (Vollbild, Fade) */
+.mobile-menu {
+  position: fixed; inset: 0; z-index: 60; background: var(--surface);
+  padding: calc(var(--safe-top) + 12px) var(--gutter) calc(var(--safe-bottom) + 24px);
+  display: flex; flex-direction: column; overflow-y: auto; overscroll-behavior: contain;
+  opacity: 0; visibility: hidden;
+  transition: opacity 200ms var(--ease-out), visibility 0s linear 200ms;
+}
+.mobile-menu[data-open] { opacity: 1; visibility: visible; transition: opacity 200ms var(--ease-out); }
+.mobile-menu-top { display: flex; justify-content: space-between; align-items: center; min-height: var(--header-h); margin-top: -12px; }
+.mobile-menu nav { display: flex; flex-direction: column; margin-top: var(--space-3); }
+.mobile-menu nav a { font-size: 26px; font-weight: 700; padding: 13px 0; text-decoration: none; border-bottom: 1px solid var(--line-soft); }
+.mobile-menu nav a.sub { font-size: 19px; font-weight: 400; color: var(--ink-muted); padding: 10px 0 10px 16px; }
+.mobile-menu nav a[aria-current="page"] { color: var(--jagdgruen-text); }
+.mobile-menu-foot { margin-top: auto; padding-top: var(--space-5); display: grid; gap: 12px; }
+
+/* ---------- Signature: diagonale Ecke ---------- */
+.tri { position: absolute; background: var(--jagdgruen); pointer-events: none; }
+.tri-bl { left: 0; bottom: 0; clip-path: polygon(0 0, 0 100%, 100% 100%); }
+.tri-tr { right: 0; top: 0; clip-path: polygon(0 0, 100% 0, 100% 100%); }
+
+/* ---------- Sektionen ---------- */
+.section { padding: var(--space-7) 0; position: relative; }
+.section + .section { border-top: 1px solid var(--line-soft); }
+.section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: var(--space-4); flex-wrap: wrap; margin-bottom: var(--space-5); }
+.section-head > div { max-width: 720px; }
+.section-head .overline { margin-bottom: var(--space-2); }
+.section-head .lead { margin-top: var(--space-3); }
+.band { background: var(--tannendunkel); }
+.band + .section, .section + .band { border-top: 0; }
+@media (max-width: 720px) { .section { padding: var(--space-6) 0; } }
+
+.grid { display: grid; gap: 12px; }
+.grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 960px) { .grid-3, .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .grid-3, .grid-2, .grid-4 { grid-template-columns: minmax(0, 1fr); } }
+
+/* Karten */
+.card { position: relative; display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-4); border-radius: var(--radius-md); background: var(--surface-raised); box-shadow: inset 0 0 0 1px var(--line-soft); text-decoration: none; min-width: 0; }
+.card p { margin: 0; color: var(--ink-muted); font-size: 16px; line-height: 23px; }
+.card .overline { font-size: 13px; }
+.card .checklist { margin-top: 12px; gap: 10px; }
+.card .checklist li { font-size: 16px; line-height: 22px; }
+a.card { transition: background-color 200ms ease, transform 160ms var(--ease-out); }
+a.card:active { transform: scale(0.985); }
+a.card .card-arrow { position: absolute; top: 20px; right: 20px; color: var(--ink-muted); transition: transform 200ms var(--ease-out); }
+a.card .h3 { padding-right: 28px; }
+@media (hover: hover) and (pointer: fine) {
+  a.card:hover { background: #18201d; }
+  a.card:hover .card-arrow { transform: translate(2px, -2px); }
+}
+.card-green { background: var(--jagdgruen); box-shadow: none; }
+.card-green p, .card-green .overline { color: rgba(255,255,255,0.9); }
+@media (hover: hover) and (pointer: fine) { a.card-green:hover { background: var(--jagdgruen-tief); } }
+
+/* Bilder: grünes Dreieck unten links mit Logo und leichtem dunklem Schleier */
+.photo::before, .profile-photo::after {
+  content: ""; position: absolute; left: 0; bottom: 0; top: auto; right: auto; z-index: 2; pointer-events: none;
+  width: clamp(150px, 44%, 240px); aspect-ratio: 1; opacity: 1;
+  clip-path: polygon(0 0, 0 100%, 100% 100%);
+  background:
+    var(--logo) no-repeat left 12px bottom 12px / 40% auto,
+    radial-gradient(circle at 0% 100%, rgba(7,10,11,0.5) 0%, rgba(7,10,11,0.2) 45%, rgba(7,10,11,0) 80%),
+    var(--jagdgruen);
+}
+.footer-logo img { width: 140px; height: auto; }
+
+/* Foto-Platzhalter */
+.photo { position: relative; border-radius: var(--radius-md); background: linear-gradient(160deg, #1F3223 0%, #121816 70%); aspect-ratio: 4 / 3; display: flex; align-items: flex-end; justify-content: flex-end; padding: var(--space-3); overflow: hidden; }
+.photo span { position: relative; z-index: 2; font-size: 14px; color: var(--ink-muted); }
+
+
+/* Listen */
+.checklist { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.checklist li { display: flex; gap: 12px; align-items: flex-start; line-height: 24px; overflow-wrap: anywhere; }
+.checklist svg { flex: none; margin-top: 3px; color: var(--jagdgruen-text); }
+
+/* Zahlen */
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-4); }
+.stats div { border-top: 1px solid var(--line); padding-top: var(--space-3); color: var(--ink-muted); font-size: 15px; min-width: 0; }
+.stats strong { display: block; font-size: clamp(32px, 3.6vw, 48px); line-height: 1; color: var(--ink); margin-bottom: 6px; overflow-wrap: anywhere; }
+@media (max-width: 720px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Schritte / Timeline */
+.steps { counter-reset: step; display: grid; gap: 12px; }
+.steps.grid-3, .steps.grid-4 { gap: 12px; }
+.step { position: relative; padding: var(--space-4); border-radius: var(--radius-md); background: var(--surface-raised); box-shadow: inset 0 0 0 1px var(--line-soft); min-width: 0; }
+.step p { margin: var(--space-2) 0 0; color: var(--ink-muted); font-size: 16px; line-height: 23px; }
+
+/* Kundenstimmen */
+.quote { margin: 0; padding: var(--space-4); border-radius: var(--radius-md); background: var(--surface-raised); box-shadow: inset 0 0 0 1px var(--line-soft); display: flex; flex-direction: column; gap: var(--space-3); min-width: 0; }
+.quote blockquote { margin: 0; font-size: 19px; line-height: 27px; overflow-wrap: anywhere; }
+.quote figcaption { font-size: 15px; color: var(--ink-muted); }
+.quote figcaption b { color: var(--ink); display: block; }
+
+/* Philosophie */
+.philo-photo { align-self: start; }
+.philo-grid-photo .philo-text { margin-top: var(--space-5); }
+.philo-photo img { aspect-ratio: 4 / 5; object-position: 50% 20%; }
+.philo-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-6); align-items: start; }
+.philo-quote { margin: var(--space-4) 0 0; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.25; font-weight: 700; color: var(--jagdgruen-text); padding-left: 20px; box-shadow: inset 4px 0 0 var(--jagdgruen); }
+.philo-by { margin: 12px 0 0 24px; color: var(--ink-muted); font-size: 15px; }
+.philo-text p { margin: 0 0 16px; font-size: 18px; line-height: 28px; color: var(--ink); }
+.philo-text p:first-child { font-size: 20px; line-height: 30px; }
+.philo-pillars { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: var(--space-6); }
+.philo-pillar { padding: var(--space-4); border-radius: var(--radius-md); background: var(--surface-raised); box-shadow: inset 0 3px 0 var(--jagdgruen), inset 0 0 0 1px var(--line-soft); }
+.philo-pillar p { margin: 8px 0 0; color: var(--ink-muted); font-size: 16px; line-height: 23px; }
+.meute-why { margin-top: var(--space-5); gap: 12px; }
+.philo-close { margin: var(--space-6) auto 0; max-width: 760px; text-align: center; font-size: clamp(22px, 2.2vw, 28px); line-height: 1.3; font-weight: 700; }
+@media (max-width: 960px) { .philo-grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-4); } .philo-pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .philo-pillars { grid-template-columns: minmax(0, 1fr); } }
+
+/* Kernbotschaften */
+.skill-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.skill-chips li { padding: 7px 12px; border-radius: var(--radius-sm); background: rgba(73,130,69,0.16); box-shadow: inset 0 0 0 1px rgba(111,174,105,0.45); color: var(--ink); font-weight: 700; font-size: 15px; }
+.mt-grid { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: var(--space-4); align-items: stretch; margin-top: var(--space-5); }
+.mt-col { padding: var(--space-5); border-radius: var(--radius-md); background: var(--surface-raised); box-shadow: inset 0 0 0 1px var(--line-soft); }
+.mt-col-green { background: var(--tannendunkel); box-shadow: none; }
+.mt-col-green .overline { color: var(--fuchs); }
+.vgl-intro { max-width: 60ch; }
+.vgl-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4); margin-top: var(--space-5); align-items: stretch; }
+.vgl-col { display: flex; flex-direction: column; gap: 12px; padding: var(--space-5); border-radius: var(--radius-md); background: var(--surface-raised); box-shadow: inset 0 0 0 1px var(--line-soft); min-width: 0; }
+.vgl-col p { margin: 0; }
+.vgl-col-us { background: var(--tannendunkel); box-shadow: inset 0 0 0 2px var(--jagdgruen); }
+.vgl-list { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 10px; }
+.vgl-list li { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 10px; align-items: start; line-height: 1.45; }
+.vgl-list li svg { margin-top: 3px; }
+.vgl-list .plus svg { color: var(--jagdgruen-text); }
+.vgl-list .minus svg { color: var(--fuchs); }
+.vgl-col-us .vgl-list .plus svg { color: var(--fuchs); }
+.vgl-sum { margin-top: var(--space-6); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-6); align-items: start; }
+.vgl-sum .h2 { margin: 0; }
+.vgl-sum p { margin: 0 0 12px; }
+@media (max-width: 960px) { .vgl-grid { grid-template-columns: minmax(0, 1fr); } .vgl-sum { grid-template-columns: minmax(0, 1fr); gap: var(--space-4); } }
+section[id], div[id="danach"] { scroll-margin-top: calc(var(--header-h) + 16px); }
+.grid-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+@media (max-width: 1100px) { .grid-5 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .grid-5 { grid-template-columns: minmax(0, 1fr); } }
+.steps.grid-5 { gap: 12px; }
+.step-last { background: var(--tannendunkel); box-shadow: inset 0 0 0 2px var(--jagdgruen); }
+.why-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: var(--space-5); }
+.why-card { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.why-card p { margin: 0; color: var(--ink-muted); font-size: 16px; line-height: 24px; }
+@media (max-width: 960px) { .why-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .why-grid { grid-template-columns: minmax(0, 1fr); } }
+.cost-table { width: 100%; border-collapse: collapse; margin-top: var(--space-4); font-size: 17px; }
+.cost-table th, .cost-table td { text-align: left; padding: 14px 16px; border-bottom: 1px solid var(--line-soft); vertical-align: top; }
+.cost-table th { font-weight: 700; color: var(--ink); width: 44%; }
+.cost-table td { color: var(--ink-muted); }
+.cost-table td b { color: var(--ink); white-space: nowrap; }
+.cost-table tr.cost-main th, .cost-table tr.cost-main td { background: var(--tannendunkel); }
+@media (max-width: 640px) { .cost-table th, .cost-table td { display: block; width: auto; padding: 10px 0; border: 0; } .cost-table tr { display: block; border-bottom: 1px solid var(--line-soft); padding: 8px 0; } .cost-table tr.cost-main { padding: 8px 12px; background: var(--tannendunkel); } .cost-table tr.cost-main th, .cost-table tr.cost-main td { background: none; } }
+.calm-note { margin: 12px 0 0; font-size: 15px; color: var(--ink-muted); }
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: var(--space-5); }
+.toc a { padding: 8px 14px; border-radius: var(--radius-sm); box-shadow: inset 0 0 0 1px var(--line); color: var(--ink); text-decoration: none; font-size: 15px; }
+@media (hover: hover) and (pointer: fine) { .toc a:hover { box-shadow: inset 0 0 0 1px var(--jagdgruen); } }
+@media (max-width: 1480px) { .nav-call span { display: none; } }
+.mt-plus { align-self: center; font-size: 40px; font-weight: 700; color: var(--jagdgruen-text); }
+@media (max-width: 860px) { .mt-grid { grid-template-columns: minmax(0, 1fr); } .mt-plus { justify-self: center; line-height: 1; } }
+.revier-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.revier-item { padding: var(--space-4); border-radius: var(--radius-md); background: var(--surface-raised); box-shadow: inset 0 0 0 1px var(--line-soft); display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.revier-item p { margin: 0; color: var(--ink-muted); font-size: 15px; line-height: 22px; }
+.revier-nr { font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: var(--jagdgruen-text); }
+@media (max-width: 1080px) { .revier-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 720px) { .revier-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .revier-item { padding: 16px; } .revier-item .h3 { font-size: 18px; } }
+.ind-list { display: grid; gap: 12px; }
+.ind-item { display: flex; gap: 14px; align-items: flex-start; padding: 18px 20px; border-radius: var(--radius-md); background: rgba(7,10,11,0.35); }
+.ind-item b { font-size: 18px; }
+.ind-item p { margin: 4px 0 0; color: rgba(255,255,255,0.78); font-size: 16px; line-height: 23px; }
+.ind-check { flex: none; width: 32px; height: 32px; display: grid; place-items: center; border-radius: var(--radius-sm); background: var(--jagdgruen); color: var(--on-brand); }
+
+/* Jägerschmiede-Block */
+.js-box { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--space-6); align-items: start; padding: var(--space-5); border-radius: var(--radius-md); background: var(--surface-raised); box-shadow: inset 0 0 0 1px var(--line-soft); }
+.steps + .js-box { margin-top: var(--space-6); }
+.js-head .overline { margin-bottom: var(--space-2); }
+.js-head .lead { margin-top: var(--space-3); }
+.js-logo { margin-top: var(--space-4); }
+.js-logo img { height: 36px; width: auto; opacity: 0.9; }
+@media (max-width: 860px) { .js-box { grid-template-columns: minmax(0, 1fr); gap: var(--space-4); padding: var(--space-4); } }
+
+/* Kursfotos & Galerie */
+.kurs-foto img { width: 100%; height: auto; object-fit: cover; }
+.step-img { padding-top: 12px; }
+.step-img .kurs-foto { margin: 0 -12px var(--space-3); }
+.steps .kurs-foto::after, .gallery .kurs-foto::after { width: clamp(96px, 30%, 160px); }
+.gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-flow: dense; gap: 12px; }
+.gal-item { margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.gal-item figcaption { font-size: 15px; color: var(--ink-muted); }
+.gal-wide { grid-column: span 2; }
+.gal-fill .kurs-foto { flex: 1; position: relative; min-height: 0; }
+.gal-fill .kurs-foto img { position: absolute; inset: 0; height: 100%; aspect-ratio: auto !important; }
+.gallery-sq .kurs-foto img { aspect-ratio: 1 / 1 !important; }
+.gallery.gallery-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1099px) { .gallery.gallery-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.card-wide { grid-column: 1 / -1; }
+.card-media { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-5); align-items: center; }
+.card-media-rev > .kurs-foto { order: 2; }
+.card-media-body { display: flex; flex-direction: column; gap: 12px; }
+.card-media-body p { margin: 0; }
+@media (max-width: 860px) { .card-media { grid-template-columns: minmax(0, 1fr); } .card-media-rev > .kurs-foto { order: 0; } }
+.gallery.gallery-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.gal-wide .kurs-foto img { aspect-ratio: 16 / 9 !important; }
+.gal-tall { grid-row: span 2; }
+.gal-tall .kurs-foto { flex: 1; }
+.gal-tall .kurs-foto img { height: 100%; aspect-ratio: auto !important; min-height: 100%; }
+@media (max-width: 860px) { .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .gallery, .gallery.gallery-2, .gallery.gallery-4 { grid-template-columns: minmax(0, 1fr); } .gal-wide { grid-column: auto; } .gal-tall { grid-row: auto; } .gal-tall .kurs-foto img { aspect-ratio: 4 / 5 !important; height: auto; } .gal-fill .kurs-foto img { position: static; aspect-ratio: 4 / 5 !important; height: auto; } }
+
+/* Partner */
+.partner-card .kurs-foto { margin-bottom: var(--space-3); }
+.partner-card p { margin: 6px 0 0; color: var(--ink-muted); }
+
+/* Jahrgangsfoto */
+.cohort { margin: 0; }
+.cohort .profile-photo img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.grid .cohort .profile-photo::after { width: clamp(120px, 34%, 200px); }
+.cohort figcaption { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; margin-top: var(--space-3); }
+
+/* Bewertungen */
+.stars { color: var(--fuchs); letter-spacing: 2px; font-size: 18px; line-height: 1; }
+.quote-link { display: flex; margin-top: 10px; font-size: 15px; }
+.quote-title { font-weight: 700; font-size: 21px !important; line-height: 28px !important; }
+.rating { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: var(--space-4); align-items: center; padding: var(--space-4); margin-bottom: 12px; border-radius: var(--radius-md); background: var(--surface-raised); box-shadow: inset 0 0 0 1px var(--line-soft); }
+.rating-score { display: flex; flex-direction: column; align-items: center; min-width: 88px; }
+.rating-score strong { font-size: 48px; line-height: 1; }
+.rating-score span { font-size: 14px; color: var(--ink-muted); }
+.rating-body p { margin: 6px 0 10px; color: var(--ink-muted); }
+.rating-body p b { color: var(--ink); }
+.rating-cats { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.rating-cats li { font-size: 13px; padding: 4px 8px; border-radius: var(--radius-sm); box-shadow: inset 0 0 0 1px var(--line); color: var(--ink-muted); }
+@media (max-width: 720px) { .rating { grid-template-columns: auto minmax(0, 1fr); } .rating-link { grid-column: 1 / -1; } }
+
+/* Partner */
+.partners { display: flex; flex-wrap: wrap; gap: var(--space-3) var(--space-6); align-items: baseline; }
+.partners span { font-size: 24px; font-weight: 700; color: var(--ink); opacity: 0.85; }
+
+/* Unterseiten-Navigation (Jagdschule) */
+.subnav { position: sticky; top: calc(var(--header-h) + var(--safe-top) + 1px); z-index: 30; background: rgba(7,10,11,0.94); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line-soft); }
+.subnav .wrap { display: flex; gap: 4px; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; overscroll-behavior-x: contain; }
+.subnav .wrap::-webkit-scrollbar { display: none; }
+.subnav a { flex: none; scroll-snap-align: start; padding: 14px 12px; font-size: 16px; text-decoration: none; color: var(--ink-muted); white-space: nowrap; }
+.subnav a[aria-current="page"] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--jagdgruen); }
+@media (hover: hover) and (pointer: fine) { .subnav a:hover { color: var(--ink); } }
+
+/* Seiten-Hero (Unterseiten) */
+.page-hero { position: relative; overflow: hidden; padding: var(--space-7) 0 var(--space-6); border-bottom: 1px solid var(--line-soft);
+ }
+.page-hero .wrap { position: relative; z-index: 1; }
+.page-hero .tri-tr { width: clamp(56px, 8vw, 112px); aspect-ratio: 1; }
+.page-hero .overline { margin-bottom: var(--space-3); }
+.page-hero .lead { margin-top: var(--space-4); }
+.page-hero .cta-row { margin-top: var(--space-5); }
+.page-hero .wrap > * { max-width: 820px; }
+@media (max-width: 720px) { .page-hero { padding: var(--space-6) 0 var(--space-5); } }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+@media (max-width: 520px) { .cta-row .btn { flex: 1 1 100%; } }
+
+/* FAQ */
+.faq { display: grid; gap: 8px; max-width: 860px; }
+.faq details { border-radius: var(--radius-md); background: var(--surface-raised); box-shadow: inset 0 0 0 1px var(--line-soft); }
+.faq summary { list-style: none; cursor: pointer; padding: 18px var(--space-4); font-weight: 700; font-size: 18px; display: flex; justify-content: space-between; gap: var(--space-3); align-items: center; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary svg { flex: none; transition: transform 200ms cubic-bezier(0.77, 0, 0.175, 1); }
+.faq details[open] summary svg { transform: rotate(45deg); }
+.faq details p { margin: 0; padding: 0 var(--space-4) 20px; color: var(--ink-muted); }
+
+/* Preis-/Kurskarte (Sales Page) */
+.offer { position: relative; overflow: hidden; border-radius: var(--radius-md); background: var(--l-surface); color: var(--l-ink); padding: var(--space-5); }
+.offer .tri-tr { width: 56px; height: 56px; }
+.offer .price { font-size: 44px; font-weight: 700; line-height: 1; margin: var(--space-3) 0 4px; }
+.offer .muted { color: var(--l-ink-muted); }
+.offer .btn-ghost { color: var(--l-ink); box-shadow: inset 0 0 0 1px var(--l-line); background: transparent; }
+.offer .checklist { margin: var(--space-4) 0; }
+.offer .checklist svg { color: var(--l-gruen-text); }
+.badge .ph { color: inherit; text-decoration: underline dotted; }
+.badge { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 10px; border-radius: var(--radius-sm); font-size: 14px; font-weight: 700; background: var(--fuchs); color: var(--ink-on-fuchs); }
+
+/* Ausbilder-Profil */
+.profile { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-6); align-items: start; }
+.profile + .profile { margin-top: var(--space-7); padding-top: var(--space-7); border-top: 1px solid var(--line-soft); }
+.profile:nth-of-type(even) { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+.profile:nth-of-type(even) .profile-photo { order: 2; }
+.profile-photo { position: relative; border-radius: var(--radius-md); overflow: hidden; background: var(--surface-raised); }
+.profile-photo img { width: 100%; height: auto; object-fit: cover; filter: saturate(0.85); }
+
+.profile-body .overline { margin-bottom: var(--space-2); }
+.profile-role { margin: 12px 0 var(--space-4); padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.profile-role li { padding: 5px 12px; font-size: 16px; color: var(--ink); background: rgba(255,255,255,0.04); box-shadow: inset 0 0 0 1px var(--line-soft); border-radius: var(--radius-sm); }
+.profile-text { margin: 0 0 var(--space-3); font-size: 18px; line-height: 27px; max-width: 62ch; }
+.profile-facts-title { margin: var(--space-4) 0 0; padding-top: var(--space-4); border-top: 1px solid var(--line-soft); }
+.profile-facts-title + .profile-facts { border-top: 0; padding-top: 0; margin-top: var(--space-3); }
+.profile-facts { margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid var(--line-soft); grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-4); }
+@media (max-width: 860px) {
+  .profile, .profile:nth-of-type(even) { grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }
+  .profile:nth-of-type(even) .profile-photo { order: 0; }
+  .profile-photo { max-width: 520px; }
+  .profile-facts { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Blog */
+.post { display: flex; flex-direction: column; gap: var(--space-3); text-decoration: none; min-width: 0; }
+.post .photo { aspect-ratio: 16 / 10; }
+.post .meta { font-size: 14px; color: var(--ink-muted); }
+.post .h3 { transition: color 150ms ease; }
+@media (hover: hover) and (pointer: fine) { a.post:hover .h3 { color: var(--jagdgruen-text); } }
+.chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: var(--space-5); }
+.chip { min-height: 40px; padding: 0 14px; border: 0; border-radius: var(--radius-sm); background: var(--surface-raised); box-shadow: inset 0 0 0 1px var(--line-soft); color: var(--ink-muted); font-size: 16px; cursor: pointer; transition: transform 160ms var(--ease-out); }
+.chip:active { transform: scale(0.97); }
+.chip[aria-pressed="true"] { background: var(--jagdgruen); color: var(--on-brand); box-shadow: none; }
+
+.empty-state { margin: 0; padding: var(--space-5); border-radius: var(--radius-md); box-shadow: inset 0 0 0 1px var(--line-soft); color: var(--ink-muted); }
+.post[hidden], .empty-state[hidden] { display: none; }
+.grid > .empty-state { grid-column: 1 / -1; }
+
+/* Abschluss-CTA mit Dreieck */
+.cta-final { position: relative; overflow: hidden; padding: var(--space-7) 0 calc(var(--space-7) + 40px); min-height: 520px; }
+.cta-final .tri-bl { width: min(44vw, 440px); aspect-ratio: 1; }
+.cta-final .wrap { position: relative; display: grid; grid-template-columns: 1fr minmax(0, 520px); gap: var(--space-6); align-items: start; }
+.cta-final .contact { position: absolute; left: var(--gutter); bottom: calc(-1 * var(--space-7) + 8px); color: var(--on-brand); font-style: normal; line-height: 1.4; font-size: 17px; }
+.cta-final .contact .overline { color: var(--on-brand); margin-bottom: var(--space-2); }
+.cta-final .contact a { font-size: 24px; font-weight: 700; text-decoration: none; display: inline-block; margin-top: 4px; }
+@media (max-width: 960px) {
+  .cta-final { padding-bottom: 0; min-height: 0; }
+  .cta-final .wrap { grid-template-columns: minmax(0, 1fr); }
+  .cta-final .tri-bl { display: none; }
+  .cta-final .contact { position: relative; left: auto; bottom: auto; margin: 0 calc(-1 * var(--gutter)); padding: var(--space-6) var(--gutter) calc(var(--space-6) + 8px); background: var(--jagdgruen); clip-path: polygon(0 0, 100% 100%, 0 100%); clip-path: none; }
+}
+
+/* ---------- Formular (Hell-Theme, Sie-Ansprache) ---------- */
+.form-card { position: relative; overflow: hidden; background: var(--l-surface); color: var(--l-ink); border-radius: var(--radius-md); padding: var(--space-5); }
+.form-card .tri-tr { width: 48px; height: 48px; }
+.form-card h2, .form-card h3 { margin: 0 0 4px; padding-right: 40px; }
+.form-card .form-sub { margin: 0 0 var(--space-4); color: var(--l-ink-muted); font-size: 16px; }
+.field { display: grid; gap: 6px; margin-bottom: 14px; min-width: 0; }
+.field label, .field legend { font-size: 15px; font-weight: 700; }
+.field .opt { font-weight: 400; color: var(--l-ink-muted); }
+.field input, .field select, .field textarea {
+  width: 100%; min-height: 48px; padding: 0 14px; border-radius: var(--radius-sm);
+  border: 1px solid var(--l-line); background: var(--l-raised); color: var(--l-ink); font-size: 16px;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+.field textarea { padding: 12px 14px; min-height: 104px; resize: vertical; line-height: 1.45; }
+.field input::placeholder, .field textarea::placeholder { color: #737a76; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--jagdgruen); box-shadow: 0 0 0 3px rgba(73,130,69,0.22); }
+.field [aria-invalid="true"] { border-color: var(--error); }
+.field .err { font-size: 14px; line-height: 19px; color: var(--error); }
+.field .err:empty { display: none; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
+@media (max-width: 520px) { .field-row { grid-template-columns: 1fr; } }
+.hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.consent { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 20px; color: var(--l-ink-muted); margin: 4px 0 16px; }
+.consent input { flex: none; width: 22px; height: 22px; margin: 0; accent-color: var(--jagdgruen); }
+.consent-err { margin: -10px 0 14px 32px; }
+.form-card .fine { font-size: 15px; color: var(--l-ink-muted); margin: 14px 0 0; }
+.form-card .fine a { color: var(--l-ink); font-weight: 700; text-decoration: none; white-space: nowrap; }
+.form-card [hidden] { display: none !important; }
+.success:focus { outline: none; }
+.success .check { width: 48px; height: 48px; display: grid; place-items: center; border-radius: var(--radius-sm); background: var(--jagdgruen); color: var(--on-brand); margin-bottom: var(--space-3); }
+.success h3 { font-size: 28px; line-height: 32px; margin: 0 0 8px; }
+.success p { margin: 0 0 var(--space-4); color: var(--l-ink-muted); font-size: 17px; line-height: 25px; overflow-wrap: anywhere; }
+.success .btn { background: transparent; color: var(--l-ink); box-shadow: inset 0 0 0 1px var(--l-line); }
+.success { animation: state-in 250ms var(--ease-out); }
+@keyframes state-in { from { opacity: 0; transform: translateY(6px); } }
+
+/* ---------- Anfrage-Panel (Sheet / Drawer) ---------- */
+.sheet-backdrop { position: fixed; inset: 0; z-index: 70; background: rgba(0,0,0,0.6); opacity: 0; visibility: hidden; transition: opacity 300ms var(--ease-out), visibility 0s linear 300ms; }
+.sheet {
+  position: fixed; z-index: 71; top: 0; right: 0; bottom: 0; width: min(520px, 100%);
+  background: var(--l-surface); color: var(--l-ink);
+  display: flex; flex-direction: column;
+  transform: translateX(100%); visibility: hidden;
+  transition: transform 300ms var(--ease-out), visibility 0s linear 300ms;
+}
+[data-sheet-open] .sheet-backdrop { opacity: 1; visibility: visible; transition: opacity 450ms var(--ease-drawer); }
+[data-sheet-open] .sheet { transform: none; visibility: visible; transition: transform 450ms var(--ease-drawer); }
+.sheet-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: calc(var(--safe-top) + 16px) var(--space-4) 12px; border-bottom: 1px solid var(--l-line); }
+.sheet-head .grab { display: none; }
+.sheet-head b { font-size: 20px; }
+.sheet-close { width: 44px; height: 44px; border: 0; border-radius: var(--radius-sm); background: transparent; box-shadow: inset 0 0 0 1px var(--l-line); color: var(--l-ink); cursor: pointer; display: grid; place-items: center; transition: transform 160ms var(--ease-out); }
+.sheet-close:active { transform: scale(0.95); }
+.sheet-body { flex: 1; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+.sheet-body .form-card { border-radius: 0; padding: var(--space-4) var(--space-4) calc(var(--space-5) + var(--safe-bottom)); }
+.no-anim, .no-anim * { transition: none !important; }
+@media (max-width: 720px) {
+  .sheet { top: auto; left: 0; width: 100%; max-height: calc(100dvh - var(--safe-top) - 24px); border-radius: var(--radius-md) var(--radius-md) 0 0; transform: translateY(100%); }
+  .sheet-head { padding-top: 8px; flex-wrap: wrap; touch-action: none; cursor: grab; }
+  .sheet-head .grab { display: block; width: 100%; height: 12px; position: relative; }
+  .sheet-head .grab::after { content: ""; position: absolute; left: 50%; top: 4px; width: 40px; height: 4px; margin-left: -20px; border-radius: 2px; background: var(--l-line); }
+}
+
+/* ---------- Mobile Bottom-Bar ---------- */
+.bottom-bar { display: none; }
+@media (max-width: 720px) {
+  .bottom-bar {
+    position: fixed; z-index: 50; left: 0; right: 0; bottom: 0;
+    display: grid; grid-template-columns: 1fr auto; gap: 8px;
+    padding: 10px var(--gutter) calc(10px + var(--safe-bottom));
+    background: rgba(7,10,11,0.94); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+    border-top: 1px solid var(--line-soft);
+  }
+  .bottom-bar { grid-template-columns: 1fr 1fr; }
+  .bottom-bar .btn-call { gap: 6px; padding: 0 12px; }
+  .bottom-bar .btn-call::after { content: "Anrufen"; }
+  body { padding-bottom: calc(68px + var(--safe-bottom)); }
+}
+
+/* ---------- Footer ---------- */
+.site-footer { border-top: 1px solid var(--line-soft); padding: var(--space-6) 0 var(--space-5); color: var(--ink-muted); font-size: 16px; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr repeat(3, 1fr); gap: var(--space-5); }
+.footer-grid h4 { margin: 0 0 12px; color: var(--ink); font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase; }
+.footer-grid ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.footer-grid a { text-decoration: none; }
+@media (hover: hover) and (pointer: fine) { .footer-grid a:hover { color: var(--ink); } }
+.footer-grid address { font-style: normal; line-height: 1.6; }
+.footer-grid address b { color: var(--ink); }
+.footer-bottom { margin-top: var(--space-6); padding-top: var(--space-4); border-top: 1px solid var(--line-soft); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 14px; }
+@media (max-width: 860px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .footer-grid { grid-template-columns: 1fr; } }
+
+/* ============================================================
+   STARTSEITE – HERO „REVIER“
+   ============================================================ */
+.hero { --tri: min(22vw, 26svh); position: relative; overflow: hidden; min-height: calc(100svh - var(--header-h) - var(--safe-top)); display: flex; flex-direction: column; }
+.hero .tri-tr { width: 96px; height: 96px; }
+.hero-body { position: relative; z-index: 2; flex: 1; width: 100%; padding-top: var(--space-6); padding-bottom: calc(var(--tri) * 0.55); }
+.hero-body .display, .hero-body .subline, .hero-body .lead { text-shadow: var(--shadow-headline); }
+.hero-body h1 { margin: var(--space-3) 0 0; }
+.hero-body .lead { margin-top: var(--space-4); max-width: 520px; }
+.hero-body .cta-row { margin-top: var(--space-5); }
+.hero-facts { display: flex; gap: var(--space-6); margin-top: var(--space-6); flex-wrap: wrap; }
+.hero-facts div { font-size: 16px; line-height: 24px; color: var(--ink-muted); }
+.hero-facts strong { display: block; color: var(--ink); font-size: 18px; }
+.hero .tri-bl { width: var(--tri); height: var(--tri); z-index: 1; }
+.hero-contact { position: absolute; z-index: 2; left: var(--space-5); bottom: var(--space-5); color: var(--on-brand); line-height: 1.35; font-size: 17px; font-style: normal; max-width: calc(var(--tri) - 80px); }
+.hero-contact .overline { color: var(--on-brand); margin-bottom: var(--space-2); font-size: 18px; }
+.hero-contact a { display: block; font-size: 22px; font-weight: 700; margin-top: 4px; text-decoration: none; }
+.hero-partners { position: absolute; z-index: 2; right: var(--gutter); bottom: var(--space-5); display: flex; gap: var(--space-4); align-items: baseline; flex-wrap: wrap; justify-content: flex-end; max-width: 50%; }
+.hero-partners .lbl { font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-muted); }
+.hero-partners .p { font-size: 18px; font-weight: 700; opacity: 0.8; }
+
+@media (max-width: 720px) {
+  .hero { --tri: min(40vw, 160px); min-height: 0; }
+  .hero .tri-tr { width: 56px; height: 56px; }
+  .hero-body { padding-top: var(--space-5); padding-bottom: var(--space-6); }
+  .hero .tri-bl { display: none; }
+  .hero-facts { gap: var(--space-4); margin-top: var(--space-5); }
+  .hero-partners { display: none; }
+}
+
+/* Logo im Hero (Mindestbreite laut Brand Guide: 120 px) */
+/* Logo groß und mittig, Inhalt zentriert wie auf dem Kursflyer */
+.hero-body { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.hero-body .lead { margin-left: auto; margin-right: auto; }
+.hero-body .cta-row, .hero-facts { justify-content: center; }
+.hero-logo-wrap { position: relative; width: clamp(180px, 19vw, 270px); margin-bottom: var(--space-4); }
+.hero-logo { display: block; width: 100%; height: auto; }
+.logo-shine { position: absolute; inset: 0; pointer-events: none; opacity: 0;
+  background: linear-gradient(105deg, transparent 36%, rgba(196,153,102,0.95) 47%, rgba(255,236,200,1) 50%, rgba(196,153,102,0.95) 53%, transparent 64%) no-repeat;
+  background-size: 260% 100%; background-position: 160% 0;
+  -webkit-mask: var(--logo) center / contain no-repeat; mask: var(--logo) center / contain no-repeat; }
+@media (max-width: 720px) { .hero-logo-wrap { width: 170px; margin-bottom: var(--space-3); } }
+
+/* Hero-Einstieg: einmal pro Besuch, nur Startseite */
+.hero[data-enter] .e { animation: rise var(--d, 560ms) var(--ease-out) both; animation-delay: var(--delay, 0ms); }
+.hero[data-enter] .e-fade { animation: fade 700ms var(--ease-out) both; animation-delay: var(--delay, 0ms); }
+/* Auftakt: Logo steigt aus dem Wald auf, ein Lichtreflex läuft darüber, die Dreiecke schieben aus den Ecken herein */
+.hero[data-enter] .hero-logo { animation: logo-in 1000ms var(--ease-out) 120ms both; }
+.hero[data-enter] .logo-shine { animation: shine 1100ms cubic-bezier(0.77, 0, 0.175, 1) 900ms both; }
+.hero[data-enter] .tri-tr { animation: tri-tr 800ms var(--ease-out) 150ms both; }
+.hero[data-enter] .tri-bl { animation: tri-bl 900ms var(--ease-out) 250ms both; }
+.hero[data-enter] .hero-contact { animation: contact-in 600ms var(--ease-out) 650ms both; }
+@keyframes logo-in {
+  0% { opacity: 0; transform: translateY(24px) scale(0.92); filter: blur(12px); clip-path: inset(100% 0 0 0); }
+  60% { clip-path: inset(0 0 0 0); }
+  100% { opacity: 1; transform: none; filter: blur(0); clip-path: inset(0 0 0 0); }
+}
+@keyframes shine { 0% { opacity: 1; background-position: 160% 0; } 85% { opacity: 1; } 100% { opacity: 0; background-position: -60% 0; } }
+@keyframes tri-tr { from { transform: translate(100%, -100%); } }
+@keyframes tri-bl { from { transform: translate(-100%, 100%); } }
+@keyframes contact-in { from { opacity: 0; transform: translate(-16px, 16px); } }
+.e-lead { --rise: 16px; --d: 640ms; }
+.e-sup { --rise: 8px; --d: 520ms; }
+@keyframes rise { from { opacity: 0; transform: translateY(var(--rise, 10px)); } }
+@keyframes fade { from { opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .hero[data-enter] .e { animation-name: fade; animation-delay: 0ms; animation-duration: 300ms; }
+  .hero[data-enter] .e-fade { animation-delay: 0ms; animation-duration: 300ms; }
+  .hero[data-enter] .hero-logo, .hero[data-enter] .tri-tr, .hero[data-enter] .tri-bl, .hero[data-enter] .hero-contact { animation: fade 400ms var(--ease-out) both; }
+  .hero[data-enter] .logo-shine { animation: none; }
+  .success { animation-name: fade; }
+  .sheet, [data-sheet-open] .sheet { transition-property: opacity, visibility; }
+  .sheet { opacity: 0; transform: none !important; }
+  [data-sheet-open] .sheet { opacity: 1; }
+}
+/* ============================================================
+   V2 – 3D-Bühnen, Kapitel, bewegte Foto-Heroes
+   ============================================================ */
+/* Scroll-Bühne: Canvas bleibt stehen, Szenen wechseln beim Scrollen */
+.stage { position: relative; height: var(--stage-h, 520vh); background: #03070a; }
+.stage-sticky { position: sticky; top: calc(var(--header-h) + var(--safe-top)); height: calc(100svh - var(--header-h) - var(--safe-top)); overflow: hidden; }
+.stage-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.stage-scene { position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 var(--gutter); opacity: 0; pointer-events: none; will-change: opacity, transform; }
+.stage-scene[data-active] { pointer-events: auto; }
+.stage-scene.scene-top { justify-content: flex-start; padding-top: 11vh; }
+.stage-scene .display { font-size: clamp(56px, 9vw, 128px); line-height: 0.95; letter-spacing: -0.01em; text-shadow: 0 2px 24px rgba(0,0,0,0.55); }
+.stage-scene .scene-line { margin: var(--space-4) 0 0; max-width: 680px; font-size: clamp(22px, 2.6vw, 34px); line-height: 1.3; color: var(--ink); text-shadow: 0 2px 16px rgba(0,0,0,0.7); }
+.stage-scene .scene-kick { font-size: clamp(28px, 4vw, 56px); line-height: 1.1; font-weight: 700; text-shadow: 0 2px 20px rgba(0,0,0,0.6); max-width: 900px; }
+.stage-scene .scene-kick em { font-style: normal; color: var(--jagdgruen-text); }
+.scroll-hint { position: absolute; bottom: var(--space-3); left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 8px; color: var(--ink-muted); font-size: 15px; }
+.scroll-hint i { width: 2px; height: 36px; background: linear-gradient(var(--jagdgruen-text), transparent); animation: hint 1800ms var(--ease-out) infinite; transform-origin: top; }
+@keyframes hint { 0% { transform: scaleY(0); opacity: 1; } 70% { transform: scaleY(1); opacity: 1; } 100% { transform: scaleY(1); opacity: 0; } }
+.stage .tri-tr { z-index: 3; width: clamp(56px, 7vw, 96px); height: clamp(56px, 7vw, 96px); }
+.stage-progress { position: absolute; z-index: 3; right: var(--gutter); top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 10px; }
+.stage-progress span { width: 3px; height: 28px; background: rgba(255,255,255,0.18); position: relative; overflow: hidden; }
+.stage-progress span b { position: absolute; inset: 0; background: var(--jagdgruen-text); transform: scaleY(var(--f, 0)); transform-origin: top; }
+@media (max-width: 720px) { .stage { --stage-h: 440vh; } .stage-progress { display: none; } }
+
+/* Szene 4: Lebensweise – Bildkarten kippen in den Raum */
+.life { padding: calc(var(--space-7) * 1.5) 0; background: linear-gradient(#03070a, var(--surface)); }
+.life .h2 { text-align: center; max-width: 900px; margin: 0 auto; font-size: clamp(34px, 5vw, 64px); line-height: 1.05; }
+.life .h2 em { font-style: normal; color: var(--jagdgruen-text); }
+.life-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-5); margin-top: var(--space-7); perspective: 1400px; }
+.life-card { transform-style: preserve-3d; opacity: 0; transform: translateY(60px) rotateX(18deg); transition: opacity 900ms var(--ease-out), transform 1100ms var(--ease-out); transition-delay: var(--d, 0ms); }
+.life-card[data-in] { opacity: 1; transform: none; }
+.life-card .tilt { transition: transform 400ms var(--ease-out); transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
+.life-card .profile-photo { box-shadow: 0 30px 60px rgba(0,0,0,0.45); }
+.life-card .profile-photo img { aspect-ratio: 3 / 4; object-fit: cover; }
+.life-card h3 { margin: var(--space-4) 0 var(--space-2); font-size: 24px; line-height: 1.2; }
+.life-card p { margin: 0; color: var(--ink-muted); }
+@media (max-width: 860px) { .life-grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-6); } .life-card .profile-photo img { aspect-ratio: 4 / 3; } }
+
+/* Szene 5: Einladung mit zwei Wegen */
+.invite { position: relative; min-height: calc(100svh - var(--header-h)); display: flex; align-items: center; overflow: hidden; }
+.invite canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.invite .wrap { position: relative; z-index: 2; padding-top: var(--space-7); padding-bottom: var(--space-7); text-align: center; }
+.invite .h2 { font-size: clamp(34px, 5vw, 64px); line-height: 1.05; text-shadow: 0 2px 20px rgba(0,0,0,0.5); max-width: 860px; margin: 0 auto; }
+.doors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5); margin: var(--space-6) auto 0; max-width: 980px; perspective: 1200px; }
+.door { position: relative; display: flex; flex-direction: column; justify-content: flex-end; gap: 10px; min-height: 260px; padding: var(--space-6) var(--space-5); text-align: left; text-decoration: none; color: var(--ink); background: rgba(7,10,11,0.72); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); box-shadow: inset 0 0 0 1px rgba(255,255,255,0.14); border-radius: var(--radius-sm); transition: transform 300ms var(--ease-out), box-shadow 300ms var(--ease-out), background 300ms ease; overflow: hidden; }
+.door.green { background: rgba(31,50,35,0.86); box-shadow: inset 0 0 0 2px var(--jagdgruen); }
+.door .h3 { font-size: clamp(26px, 2.6vw, 34px); }
+.door p { margin: 0; color: var(--ink-muted); }
+.door .go { display: inline-flex; align-items: center; gap: 8px; margin-top: 8px; font-weight: 700; color: var(--jagdgruen-text); }
+.door .tri-tr { width: 64px; height: 64px; }
+.door:active { transform: scale(0.98); }
+@media (hover: hover) and (pointer: fine) { .door:hover { transform: translateY(-6px) rotateX(4deg); box-shadow: inset 0 0 0 2px var(--jagdgruen-text), 0 24px 48px rgba(0,0,0,0.4); } }
+.invite .hero-phone { margin-top: var(--space-5); text-shadow: 0 1px 10px rgba(0,0,0,0.6); }
+@media (max-width: 720px) { .doors { grid-template-columns: minmax(0, 1fr); } .door { min-height: 180px; } }
+
+/* Kapitel-Leiste (Jagdschule One-Pager) */
+.chapters { position: sticky; top: calc(var(--header-h) + var(--safe-top)); z-index: 30; background: rgba(7,10,11,0.94); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line-soft); }
+.chapters .wrap { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; }
+.chapters .wrap::-webkit-scrollbar { display: none; }
+.chapters a { flex: none; padding: 14px 12px; font-size: 16px; text-decoration: none; color: var(--ink-muted); white-space: nowrap; transition: color 150ms ease, box-shadow 200ms var(--ease-out); }
+.chapters a[data-current] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--jagdgruen); }
+.chapters .sep { flex: none; width: 1px; margin: 12px 8px; background: var(--line); }
+@media (hover: hover) and (pointer: fine) { .chapters a:hover { color: var(--ink); } }
+[data-chapter] { scroll-margin-top: calc(var(--header-h) + var(--safe-top) + 52px); }
+
+/* Revier-Flug */
+.flug { --stage-h: 640vh; }
+.flug .stage-sticky { top: calc(var(--header-h) + var(--safe-top) + 49px); height: calc(100svh - var(--header-h) - var(--safe-top) - 49px); }
+.flug-head { position: absolute; z-index: 3; left: var(--gutter); top: var(--space-5); max-width: 520px; }
+.flug-head .h2 { text-shadow: 0 2px 16px rgba(0,0,0,0.6); }
+.flug-head p { margin: 8px 0 0; color: var(--ink-muted); text-shadow: 0 1px 8px rgba(0,0,0,0.7); }
+.flug-label { position: absolute; z-index: 2; left: 0; top: 0; padding: 8px 14px; background: rgba(7,10,11,0.78); box-shadow: inset 0 0 0 1px rgba(111,174,105,0.6); border-radius: var(--radius-sm); font-weight: 700; font-size: 17px; white-space: nowrap; pointer-events: none; opacity: 0; will-change: transform, opacity; }
+.flug-card { position: absolute; z-index: 3; left: var(--gutter); bottom: var(--space-6); width: min(460px, calc(100% - 2 * var(--gutter))); padding: var(--space-5); background: rgba(7,10,11,0.86); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: inset 0 0 0 1px rgba(255,255,255,0.12); border-radius: var(--radius-sm); opacity: 0; pointer-events: none; will-change: opacity, transform; }
+.flug-card .h3 { font-size: 28px; }
+.flug-card p { margin: 10px 0 0; color: var(--ink); }
+.flug-card .tri-tr { width: 40px; height: 40px; }
+.flug-rail { position: absolute; z-index: 3; left: var(--gutter); right: var(--gutter); bottom: var(--space-3); display: flex; gap: 6px; }
+.flug-rail span { flex: 1; height: 3px; background: rgba(255,255,255,0.16); position: relative; overflow: hidden; }
+.flug-rail span b { position: absolute; inset: 0; background: var(--jagdgruen-text); transform: scaleX(var(--f, 0)); transform-origin: left; }
+@media (max-width: 720px) { .flug { --stage-h: 560vh; } .flug-card { bottom: calc(76px + var(--safe-bottom) + var(--space-3)); padding: var(--space-4); } .flug-rail { bottom: calc(76px + var(--safe-bottom)); } .flug-card .h3 { font-size: 24px; } .flug-head { top: var(--space-4); } .flug-label { font-size: 15px; padding: 6px 10px; } }
+
+/* 3D-Revierkarte */
+.karte { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: var(--space-5); align-items: stretch; margin-top: var(--space-5); }
+.karte-stage { position: relative; aspect-ratio: 4 / 3; align-self: start; width: 100%; background: radial-gradient(ellipse at 50% 40%, #13211a, #070a0b 75%); border-radius: var(--radius-sm); box-shadow: inset 0 0 0 1px var(--line-soft); overflow: hidden; }
+.karte-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.karte-spot { position: absolute; left: 0; top: 0; z-index: 2; padding: 6px 10px; min-height: 32px; font: inherit; font-size: 14px; font-weight: 700; color: var(--ink); background: rgba(7,10,11,0.82); border: 0; border-radius: var(--radius-sm); box-shadow: inset 0 0 0 1px rgba(111,174,105,0.55); cursor: pointer; white-space: nowrap; transition: background 150ms ease, box-shadow 150ms ease; }
+.karte-spot[aria-pressed="true"] { background: var(--jagdgruen); box-shadow: none; color: #fff; }
+@media (hover: hover) and (pointer: fine) { .karte-spot:hover { box-shadow: inset 0 0 0 2px var(--jagdgruen-text); } }
+.karte-note { position: absolute; left: 12px; bottom: 10px; z-index: 2; font-size: 13px; color: var(--ink-muted); }
+.karte-info { padding: var(--space-5); background: var(--surface-raised); box-shadow: inset 0 0 0 1px var(--line-soft); border-radius: var(--radius-sm); display: flex; flex-direction: column; gap: 12px; }
+.karte-info .h3 { font-size: 28px; }
+.karte-foto { margin: 0 0 4px; }
+.karte-foto[hidden] { display: none; }
+.karte-foto img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.karte-foto.kurs-foto::after { width: clamp(80px, 24%, 120px); }
+.karte-info p { margin: 0; }
+.karte-list { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.karte-list li { padding: 6px 10px; font-size: 14px; color: var(--ink-muted); box-shadow: inset 0 0 0 1px var(--line); border-radius: var(--radius-sm); }
+@media (max-width: 900px) { .karte { grid-template-columns: minmax(0, 1fr); } .karte-stage { aspect-ratio: 1 / 1; } .karte-spot { font-size: 12px; padding: 4px 8px; min-height: 28px; } }
+
+/* Bewegter Foto-Hero (statt Video) */
+.photo-hero { position: relative; overflow: hidden; min-height: min(86svh, 820px); display: flex; align-items: flex-end; isolation: isolate; }
+.photo-hero .ph-img { position: absolute; inset: -6% 0; z-index: -2; will-change: transform; }
+.photo-hero .ph-img img { width: 100%; height: 100%; object-fit: cover; animation: kenburns 26s ease-in-out infinite alternate; }
+@keyframes kenburns { from { transform: scale(1.04) translate3d(0, 0, 0); } to { transform: scale(1.16) translate3d(-2%, -1.5%, 0); } }
+.photo-hero::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(7,10,11,0.35) 0%, rgba(7,10,11,0.2) 35%, rgba(7,10,11,0.88) 78%, var(--surface) 100%); }
+.photo-hero canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+.photo-hero .wrap { padding-bottom: var(--space-7); padding-top: calc(var(--space-7) * 1.5); }
+.photo-hero .wrap > * { max-width: 820px; }
+.photo-hero .h1 { text-shadow: 0 2px 20px rgba(0,0,0,0.55); }
+.photo-hero .lead { margin-top: var(--space-4); text-shadow: 0 1px 12px rgba(0,0,0,0.7); }
+.photo-hero .cta-row { margin-top: var(--space-5); }
+.photo-hero .tri-tr { width: clamp(56px, 8vw, 112px); aspect-ratio: 1; }
+.photo-hero .ph-in { animation: rise 800ms var(--ease-out) both; animation-delay: var(--delay, 0ms); --rise: 18px; }
+@media (max-width: 720px) { .photo-hero { min-height: 78svh; } .photo-hero .wrap { padding-bottom: var(--space-6); } }
+
+/* Allgemein: Sektionen gleiten mit Tiefe herein */
+[data-reveal] { opacity: 0; transform: translateY(40px) scale(0.985); transition: opacity 800ms var(--ease-out), transform 900ms var(--ease-out); }
+[data-reveal][data-in] { opacity: 1; transform: none; }
+
+/* Desktop-Menü: Jagdschule mit Unterpunkten */
+.nav-drop { position: relative; display: inline-flex; align-items: center; }
+.nav-drop > button { display: inline-flex; align-items: center; gap: 4px; padding: 8px 8px; font: inherit; font-size: 16px; color: var(--ink-muted); background: none; border: 0; cursor: pointer; white-space: nowrap; }
+.nav-drop > button[data-current] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--jagdgruen); }
+.nav-drop > button svg { transition: transform 200ms var(--ease-out); }
+.nav-drop[data-open] > button svg { transform: rotate(180deg); }
+.nav-drop-panel { position: absolute; top: calc(100% + 10px); left: -8px; min-width: 220px; padding: 8px; background: rgba(12,17,15,0.98); box-shadow: inset 0 0 0 1px var(--line), 0 18px 40px rgba(0,0,0,0.5); border-radius: var(--radius-sm); display: flex; flex-direction: column; opacity: 0; visibility: hidden; transform: translateY(-4px) scale(0.98); transform-origin: top left; transition: opacity 160ms var(--ease-out), transform 160ms var(--ease-out), visibility 0s linear 160ms; }
+.nav-drop[data-open] .nav-drop-panel { opacity: 1; visibility: visible; transform: none; transition: opacity 160ms var(--ease-out), transform 160ms var(--ease-out); }
+.nav .nav-drop-panel a { padding: 10px 12px; color: var(--ink); }
+.nav .nav-drop-panel a[aria-current="page"] { box-shadow: inset 2px 0 0 var(--jagdgruen); }
+@media (hover: hover) and (pointer: fine) { .nav-drop > button:hover { color: var(--ink); } .nav .nav-drop-panel a:hover { background: rgba(255,255,255,0.05); } }
+
+/* Module-Übersicht */
+.module-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }
+.modul { position: relative; display: flex; flex-direction: column; gap: 10px; padding: var(--space-5); background: var(--surface-raised); box-shadow: inset 0 0 0 1px var(--line-soft); border-radius: var(--radius-sm); text-decoration: none; color: var(--ink); transition: transform 250ms var(--ease-out), box-shadow 250ms var(--ease-out); }
+.modul.main { grid-column: 1 / -1; background: var(--tannendunkel); box-shadow: inset 0 0 0 2px var(--jagdgruen); }
+.modul .h3 { font-size: 26px; }
+.modul p { margin: 0; color: var(--ink-muted); }
+.modul .facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.modul .facts span { padding: 4px 10px; font-size: 14px; box-shadow: inset 0 0 0 1px var(--line); border-radius: var(--radius-sm); color: var(--ink); }
+.modul .price { font-size: 28px; font-weight: 700; color: var(--jagdgruen-text); }
+.modul .go { margin-top: auto; padding-top: 8px; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; color: var(--jagdgruen-text); }
+.modul:active { transform: scale(0.99); }
+@media (hover: hover) and (pointer: fine) { .modul:hover { transform: translateY(-4px); box-shadow: inset 0 0 0 2px var(--jagdgruen-text); } }
+@media (max-width: 760px) { .module-grid { grid-template-columns: minmax(0, 1fr); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .life-card, [data-reveal] { transition: opacity 300ms ease; transform: none !important; }
+  .photo-hero .ph-img img { animation: none; transform: scale(1.04); }
+  .scroll-hint i { animation: none; }
+  .photo-hero .ph-in { animation-name: fade; }
+  .door, .modul { transition: none; }
+}
+
+/* Startseite: Logo wächst mit der Bildschirmhöhe und bekommt einen weichen Schatten-Hof, damit es vor jedem Baum lesbar bleibt */
+.stage-scene .stage-logo { width: clamp(170px, min(30vh, 22vw), 400px); margin-bottom: clamp(16px, 3vh, 40px); filter: drop-shadow(0 2px 10px rgba(0,0,0,0.75)) drop-shadow(0 0 28px rgba(0,0,0,0.55)); }
+.stage-scene .stage-logo::before { content: ''; position: absolute; inset: -38% -48%; z-index: -1; pointer-events: none; background: radial-gradient(closest-side, rgba(5,9,7,0.62), rgba(5,9,7,0.32) 55%, transparent); }
+@media (max-width: 720px) { .stage-scene .stage-logo { width: clamp(150px, 44vw, 190px); } }
+@media (max-height: 640px) and (min-width: 721px) { .stage-scene .stage-logo { width: clamp(130px, 26vh, 170px); } }
+
+/* Startseiten-Claim: längerer Satz, daher an Breite UND Höhe gekoppelt, damit er mit Logo in eine Bildschirmhöhe passt */
+.stage-scene .display.hero-claim { font-size: clamp(44px, min(7vw, 9vh), 112px); text-wrap: balance; max-width: 18ch; }
+.stage-scene .scene-line { text-wrap: balance; }
+@media (min-width: 900px) { .stage-scene .display.hero-claim { max-width: none; } }
+
+/* Rechtstexte */
+.legal { max-width: 760px; }
+.legal h2 { font-size: 22px; line-height: 1.3; margin: var(--space-6) 0 var(--space-2); }
+.legal h2:first-child, .legal .legal-draft + h2 { margin-top: 0; }
+.legal p { color: var(--ink-muted); margin: 0 0 var(--space-3); }
+.legal a { color: var(--jagdgruen-text); overflow-wrap: anywhere; }
+.legal-draft { border-left: 3px solid var(--fuchs); padding: var(--space-2) var(--space-3); background: var(--surface-raised); color: var(--ink) !important; margin-bottom: var(--space-6) !important; }
+.consent a { color: inherit; text-decoration: underline; }
+
+/* Hochformat-Fotos im Hero: am Computer rechts als Bildfläche, Text links auf dunklem Grund, damit kein Kopf abgeschnitten wird */
+@media (min-width: 900px) {
+  .photo-hero.is-portrait .ph-img { left: calc(50% + 16px); inset-block: 0; }
+  .photo-hero.is-portrait .ph-img img { animation-name: kenburns-soft; }
+  .photo-hero.is-portrait::before { background: linear-gradient(90deg, var(--surface) 0%, var(--surface) calc(50% + 16px), rgba(7,10,11,0.45) calc(50% + 60px), rgba(7,10,11,0) calc(50% + 200px)), linear-gradient(180deg, rgba(7,10,11,0) 70%, var(--surface) 100%); }
+  .photo-hero.is-portrait .wrap > * { max-width: calc(50% - 32px); }
+  .photo-hero.is-portrait { align-items: center; }
+}
+@keyframes kenburns-soft { from { transform: scale(1.02); } to { transform: scale(1.08); } }
+
+/* Videos in Karten */
+</style>
+</head>
+<body>
+
+<div class="site-bg" aria-hidden="true"><img data-site-bg alt="" width="1785" height="1920" decoding="async"></div>
+<a class="sr-only" href="#main">Zum Inhalt springen</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="Jagdschule Nordoberpfalz – Startseite"><img class="brand-logo" data-logo alt="" width="379" height="415"><span class="brand-text"><b>Jagdschule</b><span>Nordoberpfalz</span></span></a>
+    <nav class="nav" aria-label="Hauptnavigation" data-nav><a href="/jagdschein/" aria-current="page">Dein Weg zur Jagd</a><div class="nav-drop" data-drop=""><button type="button" aria-expanded="false" aria-haspopup="true">Jagdschule<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button><div class="nav-drop-panel"><a href="/jagdschule/">Überblick</a><a href="/jagdschule/revier/">Das Revier</a><a href="/team/">Team</a><a href="/module/">Module</a></div></div><a href="/hundemeute/">Hundemeute</a><a href="/hundeausbildung/">Hundeausbildung</a><a href="/jagdaufseher/">Jagdaufseher</a><a href="/weitere-kurse/">Weitere Kurse</a><a class="nav-call" href="tel:+491751582733" aria-label="Tobias anrufen: 0175 / 1582733"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg><span>0175 / 1582733</span></a><button class="btn btn-brand" type="button" data-inquiry-current="">Rückruf anfragen</button></nav>
+    <button class="menu-btn" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu" data-menu-open>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menü">
+  <div class="mobile-menu-top">
+    <span class="brand"><img class="brand-logo" data-logo alt="" width="379" height="415"><span class="brand-text"><b>Jagdschule</b><span>Nordoberpfalz</span></span></span>
+    <button class="menu-btn" style="display:inline-flex" type="button" aria-label="Menü schließen" data-menu-close>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <nav aria-label="Mobile Navigation" data-mobile-nav><a href="/jagdschein/" aria-current="page">Dein Weg zur Jagd</a><a href="/jagdschule/">Jagdschule</a><a class="sub" href="/jagdschule/revier/">Das Revier</a><a class="sub" href="/team/">Team</a><a class="sub" href="/module/">Module</a><a href="/hundemeute/">Hundemeute</a><a href="/hundeausbildung/">Hundeausbildung</a><a href="/jagdaufseher/">Jagdaufseher</a><a href="/weitere-kurse/">Weitere Kurse</a></nav>
+  <div class="mobile-menu-foot">
+    <button class="btn btn-brand btn-block" type="button" data-inquiry="Jagdkurs (Jagdschein)">Kurs anfragen</button>
+    <a class="btn btn-ghost btn-block" href="tel:+491751582733">Anrufen: 0175 / 1582733</a>
+  </div>
+</div>
+
+<main id="main" tabindex="-1">
+    
+  <section class="photo-hero" data-photo-hero="">
+    <div class="ph-img" data-parallax=""><img src="/img/bg-fuchs.webp" alt="" style="object-position:80% 75%; transform-origin:80% 75%" decoding="async"></div>
+    <canvas data-fx="dust" aria-hidden="true"></canvas>
+    <span class="tri tri-tr" aria-hidden="true"></span>
+    <div class="wrap">
+      <h1 class="h1 ph-in">Dein Weg zur Jagd.</h1>
+      <p class="lead ph-in" style="--delay:120ms">Du interessierst dich für die Jagd, aber hast noch viele Fragen? Hier beantworten wir sie ehrlich: ob die Jagd zu dir passt, was du brauchst, wie die Prüfung abläuft, was es wirklich kostet – und wie es danach weitergeht.</p>
+      <div class="cta-row ph-in" style="--delay:220ms"><a class="btn btn-brand" href="tel:+491751582733"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg>Mit Tobias sprechen</a><button class="btn btn-ghost" type="button" data-inquiry="Jagdkurs (Jagdschein)">Kursplatz anfragen</button></div>
+    </div>
+  </section>
+    <section class="section" style="padding-top:var(--space-5)"><div class="wrap">
+      <nav class="toc" aria-label="Inhalt">
+        <a href="/jagdschein/" data-scroll="passt">Passt die Jagd zu mir?</a><a href="/jagdschein/" data-scroll="voraussetzungen">Voraussetzungen</a><a href="/jagdschein/" data-scroll="ablauf">Ausbildung &amp; Prüfung</a><a href="/jagdschein/" data-scroll="zeit">Zeitaufwand</a><a href="/jagdschein/" data-scroll="kosten">Kosten</a><a href="/jagdschein/" data-scroll="danach">Nach der Prüfung</a>
+      </nav>
+    </div></section>
+
+    <section class="section" id="passt"><div class="wrap grid grid-2" style="gap:var(--space-6); align-items:center">
+      <div class="profile-photo kurs-foto"><img src="/img/waldlehrpfad.webp" alt="Ausbilder erklärt einer Kursgruppe im Laubwald einen Baum" width="1600" height="900" style="aspect-ratio:4 / 5; object-position:center 62%" loading="lazy" decoding="async"></div>
+      <div>
+        <h2 class="h2">Passt die Jagd zu mir?</h2>
+        <p class="lead" style="margin-top:16px">Jäger sind keine Exoten. Heute machen Menschen aus allen Berufen und Lebenslagen den Jagdschein. Was sie verbindet, ist nicht ihre Herkunft – sondern die Lust, draußen zu sein und Verantwortung zu übernehmen.</p>
+        <h3 class="h3" style="margin:28px 0 12px">Du bist hier richtig, wenn du …</h3>
+        <ul class="checklist"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><span>gern draußen bist und die Natur nicht nur anschauen, sondern verstehen willst</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><span>wissen willst, woher dein Fleisch kommt – und es selbst versorgen möchtest</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><span>Verantwortung für Wald, Wild und Lebensräume übernehmen willst</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><span>Lust auf ein Handwerk hast, für das man Wissen, Können und Respekt braucht</span></li></ul>
+        <p class="calm-note">Vorkenntnisse? Brauchst du nicht. Eine Jägerfamilie auch nicht. Wir fangen mit dir bei null an.</p>
+      </div>
+    </div></section>
+
+    <section class="section" id="kitzrettung"><div class="wrap grid grid-2" style="gap:var(--space-6); align-items:center">
+      <div>
+        <h2 class="h2">Jagd heißt auch: Leben retten.</h2>
+        <p class="lead" style="margin-top:16px">Im Frühjahr legen Rehgeißen ihre Kitze ins hohe Gras. Droht Gefahr, ducken sich die Kitze und bleiben reglos liegen – vor dem Mähwerk ist das ihr Todesurteil.</p>
+        <p class="lead" style="margin-top:12px">Deshalb gehen Jäger vor der Mahd gemeinsam mit den Landwirten die Wiesen ab. Gefundene Kitze werden mit Handschuhen und Gras aufgenommen, damit kein Menschengeruch an ihnen haftet, und sicher an den Rand gebracht.</p>
+        <p style="margin-top:12px; color:var(--ink-muted)">Auch das ist Jagd: Verantwortung für das Wild – nicht nur im Herbst, sondern das ganze Jahr.</p>
+      </div>
+      <div class="profile-photo kurs-foto"><img src="/img/kitzrettung.webp" alt="Jäger hält ein gerettetes Rehkitz mit Handschuhen auf einer Wiese vor der Mahd, daneben ein Korb mit Gras" width="1200" height="1600" style="aspect-ratio:4 / 5; object-position:center 45%" loading="lazy" decoding="async"></div>
+    </div></section>
+
+    <section class="section" id="voraussetzungen"><div class="wrap">
+      
+  <div class="section-head"><div><h2 class="h2">Was du brauchst.</h2><p class="lead">Die Voraussetzungen in Bayern regelt die Jäger- und Falknerprüfungsordnung. Das meiste davon erledigt sich mit unserem Kurs von selbst.</p></div></div>
+      <div class="grid grid-2" style="gap:var(--space-6); align-items:start">
+        <div class="card"><span class="h3">Für die Jägerprüfung</span><ul class="checklist"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><span>Mindestens 15 Jahre alt – Minderjährige brauchen die Einverständniserklärung der Eltern</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><span>Nachweis der jagdlichen Ausbildung: mindestens 120 Stunden, davon mindestens 60 Stunden Praxis – bekommst du bei uns</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><span>Nachweis der Schießausbildung (Flinte, Kugel, Kurzwaffe, Schießkino) – machst du bei uns</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><span>Nachweis über einen Lehrgang zur Fallenjagd oder eine Verzichtserklärung – den Fallenkurs kannst du bei uns machen</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><span>Anmeldung bei der Prüfungsbehörde spätestens vier Wochen vor dem Termin, Prüfungsgebühr 280 €</span></li></ul></div>
+        <div class="card"><span class="h3">Für den Jagdschein danach</span><ul class="checklist"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><span>Bestandene Jägerprüfung</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><span>Persönliche Zuverlässigkeit und körperliche Eignung</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><span>Jagdhaftpflichtversicherung (mindestens 500.000 € Personen- und 50.000 € Sachschäden)</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><span>Antrag beim Landratsamt – Jahresjagdschein ab 18, davor Jugendjagdschein ab 16</span></li></ul></div>
+      </div>
+    </div></section>
+
+    <section class="section" id="ablauf"><div class="wrap grid grid-2" style="gap:var(--space-6); align-items:start">
+      <div>
+        <h2 class="h2">Wie läuft die Jägerprüfung?</h2>
+        <p class="lead" style="margin-top:16px">Die Jägerprüfung ist eine staatliche Prüfung. In Bayern findet sie mindestens viermal im Jahr an mehreren Standorten statt. Du meldest dich spätestens vier Wochen vorher bei der Prüfungsbehörde an.</p>
+        <p class="lead" style="margin-top:12px">Angst davor? Verständlich. Über 90 % unserer Teilnehmer bestehen – weil sie nicht nur auswendig lernen, sondern verstehen, was sie tun.</p>
+        <p style="margin-top:24px"><a class="text-link" href="/jagdschule/kurs/">So bereitet dich unser Jagdkurs vor <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></p>
+      </div>
+      <div class="card"><span class="h3">Drei Prüfungsteile</span><ul class="checklist"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><span>Schriftlich – Fragen aus allen Sachgebieten</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><span>Mündlich – Gespräch mit dem Prüfungsausschuss</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><span>Praktisch – unter anderem sicherer Umgang mit der Waffe</span></li></ul><p class="calm-note">Die Schießnachweise erbringst du schon vorher in der Ausbildung: Flinte, Kugel, Kurzwaffe und Schießkino.</p></div>
+    </div></section>
+
+    <section class="section" id="zeit"><div class="wrap grid grid-2" style="gap:var(--space-6); align-items:center">
+      <div>
+        <h2 class="h2">Wie viel Zeit brauche ich?</h2>
+        <p class="lead" style="margin-top:16px">Unser Kurs ist für Menschen mit Job und Familie gemacht. Die Theorie lernst du online in deinem Tempo – abends, am Wochenende oder unterwegs. Für die Praxis kommst du an 8 Praxistagen zu uns, und die Termine legst du so, wie es zu deinem Kalender passt.</p>
+        <p class="lead" style="margin-top:12px">Wie viel du pro Woche einplanen solltest, hängt davon ab, wann du in die Prüfung gehen willst. Das bespricht Tobias ehrlich mit dir – bevor du dich anmeldest.</p>
+        <div class="cta-row" style="margin-top:24px"><a class="btn btn-brand" href="tel:+491751582733"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg>Zeitplan mit Tobias besprechen</a></div>
+      </div>
+      <div class="profile-photo kurs-foto"><img src="/img/hundewesen.webp" alt="Hundewesen im Feld: Ausbilder mit Federwild und Kursgruppe, daneben ein Drahthaar" width="1200" height="832" style="aspect-ratio:4 / 3; object-position:center top" loading="lazy" decoding="async"></div>
+    </div></section>
+
+    <section class="section" id="kosten"><div class="wrap">
+      
+  <div class="section-head"><div><h2 class="h2">Was kostet der Jagdschein – ehrlich gerechnet?</h2><p class="lead">Keine versteckten Kosten: Hier siehst du, was auf dich zukommt.</p></div></div>
+      <table class="cost-table">
+        <tbody><tr class="cost-main"><th>Jagdkurs bei uns</th><td><b>2.490 €</b> – Theorie online, alle Lehrmaterialien, 8 Praxistage, Schießausbildung</td></tr>
+        <tr><th>Schießstand und Munition</th><td>Je nach Umfang – Tobias nennt dir im Gespräch einen realistischen Betrag</td></tr>
+        <tr><th>Staatliche Prüfungsgebühr</th><td><b>280 €</b></td></tr>
+        <tr><th>Jagdschein beim Landratsamt</th><td>Jahres- oder Dreijahresjagdschein, die Gebühr legt dein Landratsamt fest</td></tr>
+        <tr><th>Jagdhaftpflichtversicherung</th><td>Pflicht für den Jagdschein, jährlicher Beitrag</td></tr>
+      </tbody></table>
+      <p class="calm-note" style="max-width:820px">Waffe und Ausrüstung brauchst du für den Kurs nicht. Was du später wirklich brauchst – und was nicht –, bespricht Tobias mit dir. So vermeidest du teure Fehlkäufe.</p>
+    </div></section>
+
+    <section class="section band" id="danach"><div class="wrap grid grid-2" style="gap:var(--space-6); align-items:center">
+      <div>
+        <h2 class="h2">Und nach der Prüfung?</h2>
+        <p class="lead" style="margin-top:16px; color:rgba(255,255,255,0.85)">Mit dem Prüfungszeugnis beantragst du deinen Jagdschein beim Landratsamt. Dafür brauchst du die Jagdhaftpflichtversicherung. Dann darfst du jagen – in einem Revier, dessen Inhaber dich einlädt oder dir eine Jagderlaubnis gibt.</p>
+        <p class="lead" style="margin-top:12px; color:rgba(255,255,255,0.85)">Genau hier stehen viele Jungjäger allein da. Bei uns nicht: Tobias steht seinen Jungjägern zur Seite, wenn die ersten eigenen Schritte im Revier anstehen.</p>
+        <div class="cta-row" style="margin-top:32px"><a class="btn btn-brand" href="tel:+491751582733"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg>Mit Tobias sprechen</a></div>
+      </div>
+      <div class="profile-photo kurs-foto"><img src="/img/m-tobias.webp" alt="Hundeführer mit Saufeder und Meutehund in Sauenschutzweste im Revier" width="900" height="1200" style="aspect-ratio:4 / 3; object-position:center 30%" loading="lazy" decoding="async"></div>
+    </div></section>
+
+    <section class="section"><div class="wrap">
+      
+  <div class="section-head"><div><h2 class="h2">Was Einsteiger uns oft fragen.</h2></div></div>
+      <div class="faq"><details><summary>Ich weiß noch gar nicht, ob ich das wirklich will.<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary><p>Dann ist ein Gespräch mit Tobias genau richtig. Unverbindlich, ohne Verkaufsdruck – er sagt dir ehrlich, was auf dich zukommt und ob der Jagdschein zu dir passt.</p></details><details><summary>Ich hatte noch nie eine Waffe in der Hand.<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary><p>Das geht den meisten so. Die Schießausbildung beginnt bei null – Schritt für Schritt und unter Anleitung, unter anderem von unserem Schießleiter Michael.</p></details><details><summary>Muss ich Tiere töten können?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary><p>Jagd heißt auch, Leben zu nehmen – das gehört ehrlich dazu. Wir zeigen dir, wie man das verantwortungsvoll, sicher und mit Respekt vor dem Tier tut. Und wir sprechen offen darüber.</p></details></div>
+    </div></section>
+    
+  <section class="cta-final" aria-labelledby="cta-final-title">
+    <span class="tri tri-bl" aria-hidden="true"></span>
+    <div class="wrap">
+      <div>
+        <h2 class="h2" id="cta-final-title">Noch Fragen? Ruf einfach an.</h2>
+        <p class="lead" style="margin-top:16px">Der beste Weg zu deinem Jagdschein beginnt mit einem Gespräch. Unverbindlich und ehrlich: Tobias beantwortet all deine Fragen – und sagt dir auch, ob der Jagdschein zu dir und deinem Alltag passt. Ruf direkt an oder schick eine Anfrage, er meldet sich persönlich bei dir.</p>
+        <div class="cta-row" style="margin-top:24px"><a class="btn btn-brand" href="tel:+491751582733"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg>0175 / 1582733 anrufen</a></div>
+      </div>
+      
+  <div class="form-card" data-form-card="" data-prefix="cta">
+    <span class="tri tri-tr" aria-hidden="true"></span>
+    <h3 class="h3">Rückruf anfragen</h3>
+    <p class="form-sub">Tobias Gleißner ruft Sie persönlich zurück.</p>
+    <form novalidate="" data-inquiry-form="">
+      <div class="hp" aria-hidden="true"><label for="cta-website">Website</label><input id="cta-website" name="website" tabindex="-1" autocomplete="off"></div>
+      <div class="field">
+        <label for="cta-topic">Worum geht es?</label>
+        <select id="cta-topic" name="topic"><option selected="">Jagdkurs (Jagdschein)</option><option>Jagdaufseher-Lehrgang</option><option>Fallenkurs</option><option>Einzelunterricht</option><option>Hundemeute für Drückjagd</option><option>Drückjagdplanung</option><option>Maisjagd</option><option>Hundeausbildung</option><option>Falknerkurs</option><option>Erste Hilfe am Hund</option><option>Sonstiges</option></select>
+      </div>
+      <div class="field">
+        <label for="cta-name">Ihr Name</label>
+        <input id="cta-name" name="name" autocomplete="name" autocapitalize="words" enterkeyhint="next" maxlength="120" placeholder="Vor- und Nachname">
+        <span class="err" data-err="name"></span>
+      </div>
+      <div class="field">
+        <label for="cta-contact">E-Mail oder Telefon</label>
+        <input id="cta-contact" name="contact" autocomplete="email" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" maxlength="160" placeholder="So erreichen wir Sie">
+        <span class="err" data-err="contact"></span>
+      </div>
+      <div class="field-row" data-meute-fields="" hidden="">
+        <div class="field"><label for="cta-date">Jagdtermin</label><input id="cta-date" name="date" type="date"></div>
+        <div class="field"><label for="cta-place">Revier / Ort</label><input id="cta-place" name="place" maxlength="120" placeholder="z. B. Landkreis"></div>
+      </div>
+      
+      <label class="consent"><input type="checkbox" name="consent"><span>Ich habe die <a class="text-link" href="/datenschutz/">Datenschutzerklärung</a> gelesen. Meine Angaben werden nur zur Bearbeitung meiner Anfrage verwendet.</span></label>
+      <span class="err field consent-err" data-err="consent" style="display:block"></span>
+      <button class="btn btn-brand btn-block" type="submit">Rückruf anfragen</button>
+      <p class="fine">Lieber anrufen? <a href="tel:+491751582733">0175 / 1582733</a></p>
+    </form>
+  </div>
+    </div>
+  </section></main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a href="/" class="footer-logo" aria-label="Jagdschule Nordoberpfalz – Startseite"><img data-logo alt="Logo Jagdschule Nordoberpfalz" width="379" height="415"></a>
+        <address style="margin-top:24px"><b>Tobias Gleißner</b><br>An der Trift 9<br>92705 Leuchtenberg<br><a href="tel:+491751582733"><b>0175 / 1582733</b></a><br><a href="mailto:jagdschule-Nordoberpfalz@web.de">jagdschule-Nordoberpfalz@web.de</a></address>
+      </div>
+      <div><h4>Ausbildung</h4><ul>
+        <li><a href="/jagdschein/">Dein Weg zur Jagd</a></li><li><a href="/jagdschule/kurs/">Jagdkurs</a></li><li><a href="/jagdaufseher/">Jagdaufseher</a></li><li><a href="/hundeausbildung/">Hundeausbildung</a></li><li><a href="/weitere-kurse/">Weitere Kurse</a></li></ul></div>
+      <div><h4>Jagdschule</h4><ul>
+        <li><a href="/jagdschule/">Die Jagdschule</a></li><li><a href="/jagdschule/revier/">Das Revier</a></li><li><a href="/team/">Team</a></li><li><a href="/module/">Module</a></li></ul></div>
+      <div><h4>Mehr</h4><ul>
+        <li><a href="/hundemeute/">Hundemeute</a></li><li><a href="/module/">Alle Module</a></li><li><a href="/anfrage/">Anfrage</a></li><li><a href="/impressum/">Impressum</a></li><li><a href="/datenschutz/">Datenschutz</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© Jagdschule Nordoberpfalz</span><span><a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a></span></div>
+  </div>
+</footer>
+
+<div class="bottom-bar" data-bottom-bar>
+  <button class="btn btn-ghost" type="button" data-inquiry-current>Anfrage</button>
+  <a class="btn btn-brand btn-call" href="tel:+491751582733" aria-label="Tobias anrufen: 0175 / 1582733">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+  </a>
+</div>
+
+
+<div class="sheet-backdrop" data-sheet-close></div>
+<aside class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" data-sheet>
+  <div class="sheet-head">
+    <span class="grab" aria-hidden="true"></span>
+    <b id="sheet-title">Rückruf anfragen</b>
+    <button class="sheet-close" type="button" aria-label="Schließen" data-sheet-close>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="sheet-body" data-sheet-body></div>
+</aside>
+
+<script src="/app.js?v=8d9a5d043b"></script>
+</body>
+</html>

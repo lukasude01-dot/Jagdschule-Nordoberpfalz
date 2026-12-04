@@ -1,9 +1,9 @@
 /* ============================================================
    INHALT
    ============================================================ */
-const LOGO = 'img/logo.png';
+const LOGO = '/img/logo.png';
 document.documentElement.style.setProperty('--logo', `url(${LOGO})`);
-const BG_FUCHS = 'img/bg-fuchs.webp';
+const BG_FUCHS = '/img/bg-fuchs.webp';
 document.querySelector('[data-site-bg]').src = BG_FUCHS;
 const PHONE = '0175 / 1582733';
 const TEL = 'tel:+491751582733';
@@ -30,78 +30,78 @@ const ph = t => `<span class="ph">[${t}]</span>`;
    DATEN – eine Grenze für alle variablen Inhalte.
    demo  = aktueller Stand mit Platzhaltern
    ============================================================ */
-const IMG_JONAS = 'img/img-jonas.webp';
-const IMG_MICHAEL = 'img/img-michael.webp';
-const IMG_TOBIAS_BUS = 'img/img-tobias-bus.webp';
-const IMG_TOBIAS = 'img/img-tobias.webp';
-const IMG_JOHANNES = 'img/img-johannes.webp';
-const IMG_WOLFGANG = 'img/img-wolfgang.webp';
-const IMG_SUSI = 'img/img-susi.webp';
-const IMG_KATHL = 'img/img-kathl.webp';
+const IMG_JONAS = '/img/img-jonas.webp';
+const IMG_MICHAEL = '/img/img-michael.webp';
+const IMG_TOBIAS_BUS = '/img/img-tobias-bus.webp';
+const IMG_TOBIAS = '/img/img-tobias.webp';
+const IMG_JOHANNES = '/img/img-johannes.webp';
+const IMG_WOLFGANG = '/img/img-wolfgang.webp';
+const IMG_SUSI = '/img/img-susi.webp';
+const IMG_KATHL = '/img/img-kathl.webp';
 const FRANKONIA_URL = 'https://www.frankonia.de/jagdschulen/bayern/jagdschule-oberpfalz-leuchtenberg/c88d8d0a6097754525e02c2246d8d27f';
 /* Echte Bewertungen von Frankonia: Überschrift wörtlich, Initialen und Datum wie dort angezeigt.
    Volltexte nur mit Einverständnis der Verfasser einfügen (Feld text). */
-const IMG_JAHRGANG_2026 = 'img/img-jahrgang-2026.webp';
-const IMG_GRUPPE_2026_08 = 'img/img-gruppe-2026-08.webp';
-const IMG_WAFFEN = 'img/img-waffen.webp';
-const IMG_CHAM = 'img/img-cham.webp';
+const IMG_JAHRGANG_2026 = '/img/img-jahrgang-2026.webp';
+const IMG_GRUPPE_2026_08 = '/img/img-gruppe-2026-08.webp';
+const IMG_WAFFEN = '/img/img-waffen.webp';
+const IMG_CHAM = '/img/img-cham.webp';
 const KURS_IMG = {
-  kitzrettung: { src: 'img/kitzrettung.webp', w: 1200, h: 1600 },
-  'hzp-1': { src: 'img/hzp-1.webp', w: 1154, h: 1600 },
-  'hzp-2': { src: 'img/hzp-2.webp', w: 1028, h: 1312 },
-  'bestanden-1': { src: 'img/bestanden-1.webp', w: 1600, h: 1200 },
-  'bestanden-2': { src: 'img/bestanden-2.webp', w: 1600, h: 900 },
-  'bestanden-3': { src: 'img/bestanden-3.webp', w: 1600, h: 900 },
-  'gruppe-morgen': { src: 'img/gruppe-morgen.webp', w: 1600, h: 1200 },
-  'wanderung-wald': { src: 'img/wanderung-wald.webp', w: 1600, h: 900 },
-  waldlehrpfad: { src: 'img/waldlehrpfad.webp', w: 1600, h: 900 },
-  'meute-team': { src: 'img/meute-team.webp', w: 1024, h: 683 },
-  'meute-gps-2': { src: 'img/meute-gps-2.webp', w: 1200, h: 1600 },
-  'schweissfaehrte-anlegen': { src: 'img/schweissfaehrte-anlegen.webp', w: 1179, h: 1014 },
-  'vorstehen-mohn': { src: 'img/vorstehen-mohn.webp', w: 1179, h: 1574 },
-  feldtraining: { src: 'img/feldtraining.webp', w: 1252, h: 1600 },
-  'wildkunde-praeparate': { src: 'img/wildkunde-praeparate.webp', w: 1200, h: 1600 },
-  'gewaesser-teich': { src: 'img/gewaesser-teich.webp', w: 1600, h: 900 },
-  'gewaesser-sonne': { src: 'img/gewaesser-sonne.webp', w: 1200, h: 1600 },
-  'drahthaar-ablegen': { src: 'img/drahthaar-ablegen.webp', w: 1179, h: 1516 },
-  revierarbeit: { src: 'img/revierarbeit.webp', w: 1200, h: 1600 },
-  'fallenjagd-ausbilder': { src: 'img/fallenjagd-ausbilder.webp', w: 1200, h: 1600 },
-  'falkner-harris': { src: 'img/falkner-harris.webp', w: 1200, h: 1600 },
-  'falknerei-ausruestung': { src: 'img/falknerei-ausruestung.webp', w: 1600, h: 1200 },
-  raubwildapport: { src: 'img/raubwildapport.webp', w: 1452, h: 1600 },
-  'meute-gras': { src: 'img/meute-gras.webp', w: 1200, h: 1600 },
-  'meute-schnee-hunde': { src: 'img/meute-schnee-hunde.webp', w: 1066, h: 1600 },
-  'meute-treiben': { src: 'img/meute-treiben.webp', w: 1087, h: 1600 },
-  'jagdaufseher-abschluss-2': { src: 'img/jagdaufseher-abschluss-2.webp', w: 738, h: 520 },
-  'jagdaufseher-feld': { src: 'img/jagdaufseher-feld.webp', w: 1600, h: 1200 },
-  'jagdaufseher-wald': { src: 'img/jagdaufseher-wald.webp', w: 1600, h: 1200 },
-  'jagdaufseher-abschluss': { src: 'img/jagdaufseher-abschluss.webp', w: 1600, h: 1200 },
-  'schiessausbildung': { src: 'img/schiessausbildung.webp', w: 1034, h: 1600 },
-  'greifvogelpark-gruppe': { src: 'img/greifvogelpark-gruppe.webp', w: 1600, h: 900 },
-  'hochsitzbau-saege': { src: 'img/hochsitzbau-saege.webp', w: 1600, h: 1200 },
-  'hochsitzbau-leiter': { src: 'img/hochsitzbau-leiter.webp', w: 1200, h: 1600 },
-  'hochsitzbau-gruppe': { src: 'img/hochsitzbau-gruppe.webp', w: 1600, h: 900 },
-  'hochsitzbau-messen': { src: 'img/hochsitzbau-messen.webp', w: 1600, h: 900 },
-  'strecke-dd': { src: 'img/strecke-dd.webp', w: 1200, h: 1600 },
-  'nachsuche': { src: 'img/nachsuche.webp', w: 1200, h: 1600 },
-  'meute-gps': { src: 'img/meute-gps.webp', w: 900, h: 1600 },
-  'schiesskino': { src: 'img/schiesskino.webp', w: 900, h: 1600 },
-  schulung: { src: 'img/schulung.webp', w: 959, h: 1200 },
-  waffen: { src: 'img/waffen.webp', w: 1200, h: 1085 },
-  hundewesen: { src: 'img/hundewesen.webp', w: 1200, h: 832 },
-  revier: { src: 'img/revier.webp', w: 1200, h: 896 },
-  bau: { src: 'img/bau.webp', w: 1600, h: 1200 },
-  wildbret: { src: 'img/wildbret.webp', w: 845, h: 1200 },
-  kunstbau: { src: 'img/kunstbau.webp', w: 854, h: 1200 },
+  kitzrettung: { src: '/img/kitzrettung.webp', w: 1200, h: 1600 },
+  'hzp-1': { src: '/img/hzp-1.webp', w: 1154, h: 1600 },
+  'hzp-2': { src: '/img/hzp-2.webp', w: 1028, h: 1312 },
+  'bestanden-1': { src: '/img/bestanden-1.webp', w: 1600, h: 1200 },
+  'bestanden-2': { src: '/img/bestanden-2.webp', w: 1600, h: 900 },
+  'bestanden-3': { src: '/img/bestanden-3.webp', w: 1600, h: 900 },
+  'gruppe-morgen': { src: '/img/gruppe-morgen.webp', w: 1600, h: 1200 },
+  'wanderung-wald': { src: '/img/wanderung-wald.webp', w: 1600, h: 900 },
+  waldlehrpfad: { src: '/img/waldlehrpfad.webp', w: 1600, h: 900 },
+  'meute-team': { src: '/img/meute-team.webp', w: 1024, h: 683 },
+  'meute-gps-2': { src: '/img/meute-gps-2.webp', w: 1200, h: 1600 },
+  'schweissfaehrte-anlegen': { src: '/img/schweissfaehrte-anlegen.webp', w: 1179, h: 1014 },
+  'vorstehen-mohn': { src: '/img/vorstehen-mohn.webp', w: 1179, h: 1574 },
+  feldtraining: { src: '/img/feldtraining.webp', w: 1252, h: 1600 },
+  'wildkunde-praeparate': { src: '/img/wildkunde-praeparate.webp', w: 1200, h: 1600 },
+  'gewaesser-teich': { src: '/img/gewaesser-teich.webp', w: 1600, h: 900 },
+  'gewaesser-sonne': { src: '/img/gewaesser-sonne.webp', w: 1200, h: 1600 },
+  'drahthaar-ablegen': { src: '/img/drahthaar-ablegen.webp', w: 1179, h: 1516 },
+  revierarbeit: { src: '/img/revierarbeit.webp', w: 1200, h: 1600 },
+  'fallenjagd-ausbilder': { src: '/img/fallenjagd-ausbilder.webp', w: 1200, h: 1600 },
+  'falkner-harris': { src: '/img/falkner-harris.webp', w: 1200, h: 1600 },
+  'falknerei-ausruestung': { src: '/img/falknerei-ausruestung.webp', w: 1600, h: 1200 },
+  raubwildapport: { src: '/img/raubwildapport.webp', w: 1452, h: 1600 },
+  'meute-gras': { src: '/img/meute-gras.webp', w: 1200, h: 1600 },
+  'meute-schnee-hunde': { src: '/img/meute-schnee-hunde.webp', w: 1066, h: 1600 },
+  'meute-treiben': { src: '/img/meute-treiben.webp', w: 1087, h: 1600 },
+  'jagdaufseher-abschluss-2': { src: '/img/jagdaufseher-abschluss-2.webp', w: 738, h: 520 },
+  'jagdaufseher-feld': { src: '/img/jagdaufseher-feld.webp', w: 1600, h: 1200 },
+  'jagdaufseher-wald': { src: '/img/jagdaufseher-wald.webp', w: 1600, h: 1200 },
+  'jagdaufseher-abschluss': { src: '/img/jagdaufseher-abschluss.webp', w: 1600, h: 1200 },
+  'schiessausbildung': { src: '/img/schiessausbildung.webp', w: 1034, h: 1600 },
+  'greifvogelpark-gruppe': { src: '/img/greifvogelpark-gruppe.webp', w: 1600, h: 900 },
+  'hochsitzbau-saege': { src: '/img/hochsitzbau-saege.webp', w: 1600, h: 1200 },
+  'hochsitzbau-leiter': { src: '/img/hochsitzbau-leiter.webp', w: 1200, h: 1600 },
+  'hochsitzbau-gruppe': { src: '/img/hochsitzbau-gruppe.webp', w: 1600, h: 900 },
+  'hochsitzbau-messen': { src: '/img/hochsitzbau-messen.webp', w: 1600, h: 900 },
+  'strecke-dd': { src: '/img/strecke-dd.webp', w: 1200, h: 1600 },
+  'nachsuche': { src: '/img/nachsuche.webp', w: 1200, h: 1600 },
+  'meute-gps': { src: '/img/meute-gps.webp', w: 900, h: 1600 },
+  'schiesskino': { src: '/img/schiesskino.webp', w: 900, h: 1600 },
+  schulung: { src: '/img/schulung.webp', w: 959, h: 1200 },
+  waffen: { src: '/img/waffen.webp', w: 1200, h: 1085 },
+  hundewesen: { src: '/img/hundewesen.webp', w: 1200, h: 832 },
+  revier: { src: '/img/revier.webp', w: 1200, h: 896 },
+  bau: { src: '/img/bau.webp', w: 1600, h: 1200 },
+  wildbret: { src: '/img/wildbret.webp', w: 845, h: 1200 },
+  kunstbau: { src: '/img/kunstbau.webp', w: 854, h: 1200 },
 };
-const IMG_JAGDAUFSEHER = 'img/img-jagdaufseher.webp';
+const IMG_JAGDAUFSEHER = '/img/img-jagdaufseher.webp';
 const EH_IMG = {
-  'eh-ausruestung': { src: 'img/eh-ausruestung.webp', w: 1200, h: 927 },
-  'eh-trage': { src: 'img/eh-trage.webp', w: 1200, h: 1187 },
-  'eh-vortrag': { src: 'img/eh-vortrag.webp', w: 1200, h: 989 },
-  'eh-raum': { src: 'img/eh-raum.webp', w: 1200, h: 920 },
+  'eh-ausruestung': { src: '/img/eh-ausruestung.webp', w: 1200, h: 927 },
+  'eh-trage': { src: '/img/eh-trage.webp', w: 1200, h: 1187 },
+  'eh-vortrag': { src: '/img/eh-vortrag.webp', w: 1200, h: 989 },
+  'eh-raum': { src: '/img/eh-raum.webp', w: 1200, h: 920 },
 };
-var KURS_IMG_EXTRA = { 'm-sammeln': { src: 'img/m-sammeln.webp', w: 1034, h: 1200 }, 'm-tobias': { src: 'img/m-tobias.webp', w: 900, h: 1200 }, 'm-fuehrerin': { src: 'img/m-fuehrerin.webp', w: 826, h: 1200 }, 'm-westen': { src: 'img/m-westen.webp', w: 902, h: 1200 }, 'm-schnee': { src: 'img/m-schnee.webp', w: 863, h: 1200 }, 'm-gruppe': { src: 'img/m-gruppe.webp', w: 1194, h: 1200 }, organe: { src: 'img/organe.webp', w: 938, h: 1200 }, ddoptics: { src: 'img/ddoptics.webp', w: 1200, h: 1174 }, strasser: { src: 'img/strasser.webp', w: 1200, h: 1106 } };
+var KURS_IMG_EXTRA = { 'm-sammeln': { src: '/img/m-sammeln.webp', w: 1034, h: 1200 }, 'm-tobias': { src: '/img/m-tobias.webp', w: 900, h: 1200 }, 'm-fuehrerin': { src: '/img/m-fuehrerin.webp', w: 826, h: 1200 }, 'm-westen': { src: '/img/m-westen.webp', w: 902, h: 1200 }, 'm-schnee': { src: '/img/m-schnee.webp', w: 863, h: 1200 }, 'm-gruppe': { src: '/img/m-gruppe.webp', w: 1194, h: 1200 }, organe: { src: '/img/organe.webp', w: 938, h: 1200 }, ddoptics: { src: '/img/ddoptics.webp', w: 1200, h: 1174 }, strasser: { src: '/img/strasser.webp', w: 1200, h: 1106 } };
 const DEMO_QUOTES = [
   { title: 'Modernes Ausbildungskonzept trifft auf Tradition', name: 'S. S.', date: '14.02.2025', source: 'Frankonia' },
   { title: 'Kompetenz, Praxisnähe und Engagement', name: 'J. W.', date: '20.08.2026', source: 'Frankonia' },
@@ -715,7 +715,7 @@ const PAGES = {
   hundeausbildung: {
     title: 'Hundeausbildung', desc: 'Individuelle Jagdhundeausbildung bei Tobias Gleißner: Niederwild, Wasserarbeit an Fließgewässern, Schwarzwild und Schweißarbeit, mit gezielter Prüfungsvorbereitung.', topic: 'Hundeausbildung',
     render: () => `
-    ${photoHero({ img: 'img/hund-tobias-urkunde.webp', pos: 'center 38%', portrait: true, fx: 'dust', title: 'Aus der Praxis, für die Praxis!', lead: 'Tobias Gleißner bildet deinen Hund persönlich aus: individuell für die Jagdart, die du brauchst, auf Wunsch bis zur Prüfung. In seinem eigenen Revier hat er alles, was ein Jagdhund lernen muss – vom Niederwild über das Wasser bis zum Schwarzwild und zur Schweißarbeit. Du bekommst einen sauber ausgebildeten, fertig eingejagten Hund zurück.', topic: 'Hundeausbildung', cta: 'Ausbildung anfragen' })}
+    ${photoHero({ img: '/img/hund-tobias-urkunde.webp', pos: 'center 38%', portrait: true, fx: 'dust', title: 'Aus der Praxis, für die Praxis!', lead: 'Tobias Gleißner bildet deinen Hund persönlich aus: individuell für die Jagdart, die du brauchst, auf Wunsch bis zur Prüfung. In seinem eigenen Revier hat er alles, was ein Jagdhund lernen muss – vom Niederwild über das Wasser bis zum Schwarzwild und zur Schweißarbeit. Du bekommst einen sauber ausgebildeten, fertig eingejagten Hund zurück.', topic: 'Hundeausbildung', cta: 'Ausbildung anfragen' })}
 
     <section class="section"><div class="wrap grid grid-2" style="gap:var(--space-6); align-items:center">
       <div class="profile-photo"><img src="${IMG_TOBIAS}" alt="Tobias Gleißner mit Urkunde und seinem Deutsch-Drahthaar nach einer bestandenen Prüfung" width="577" height="763" loading="lazy" decoding="async"></div>
@@ -1704,13 +1704,13 @@ const KARTE = [
 ];
 const KARTE_TEXT = Object.assign(Object.fromEntries(REVIER), { 'Weisergatter': 'Hier lernst du, wie Verbissgutachten funktionieren: Wo Wild frisst und wo nicht, zeigt der Vergleich direkt im Wald.' });
 const KARTE_IMG = {
-  'Weisergatter': ['img/weisergatter-wald.webp', 'Kiefernwald mit Heidelbeeren und Moos im Unterwuchs, davor eine Grasfläche', 'center 50%'],
-  'Waldlehrpfad': ['img/gewaesser-sonne.webp', 'Gewässer mit Wasserlinsen und Schilf am Waldlehrpfad, umgeben von Wald', 'center 47%'],
-  'Rotwildgatter': ['img/rotwildgatter.webp', 'Rothirsch mit starkem Geweih im Rotwildgatter zwischen Fichten', '45% 45%'],
-  'Wildschafe': ['img/wildschafe.webp', 'Wildschaf-Widder mit geschwungenen Hörnern, dahinter weitere Wildschafe', '70% 45%'],
-  'Hütte mit Präparaten': ['img/praeparate-huette.webp', 'Gemütliche Hütte mit Eckbank, Kerzen, Fellen an der Wand und Präparaten', 'center 55%'],
-  'Jagdliche Einrichtungen': ['img/hochsitzbau-leiter.webp', 'Kursteilnehmer bauen die Leiter eines Hochsitzes zusammen', 'center 40%'],
-  'Alle Fallenarten': ['img/fallenjagd-ausbilder.webp', 'Zwei Ausbilder der Jagdschule hinter einer Betonrohrfalle mit Fangmeldern', 'center 58%'],
+  'Weisergatter': ['/img/weisergatter-wald.webp', 'Kiefernwald mit Heidelbeeren und Moos im Unterwuchs, davor eine Grasfläche', 'center 50%'],
+  'Waldlehrpfad': ['/img/gewaesser-sonne.webp', 'Gewässer mit Wasserlinsen und Schilf am Waldlehrpfad, umgeben von Wald', 'center 47%'],
+  'Rotwildgatter': ['/img/rotwildgatter.webp', 'Rothirsch mit starkem Geweih im Rotwildgatter zwischen Fichten', '45% 45%'],
+  'Wildschafe': ['/img/wildschafe.webp', 'Wildschaf-Widder mit geschwungenen Hörnern, dahinter weitere Wildschafe', '70% 45%'],
+  'Hütte mit Präparaten': ['/img/praeparate-huette.webp', 'Gemütliche Hütte mit Eckbank, Kerzen, Fellen an der Wand und Präparaten', 'center 55%'],
+  'Jagdliche Einrichtungen': ['/img/hochsitzbau-leiter.webp', 'Kursteilnehmer bauen die Leiter eines Hochsitzes zusammen', 'center 40%'],
+  'Alle Fallenarten': ['/img/fallenjagd-ausbilder.webp', 'Zwei Ausbilder der Jagdschule hinter einer Betonrohrfalle mit Fangmeldern', 'center 58%'],
 };
 const karteFoto = t => { const f = KARTE_IMG[t]; return `<div class="karte-foto profile-photo kurs-foto"${f ? '' : ' hidden'} data-spot-foto><img src="${f ? f[0] : ''}" alt="${f ? f[1] : ''}" style="object-position:${f ? f[2] : 'center'}" loading="lazy" decoding="async"></div>`; };
 const revierKarte = () => `
@@ -1956,13 +1956,30 @@ let firstLoad = true;
 let currentPage = 'start';
 
 let currentSub = '';
+const SITE = 'https://jagdschule-nordoberpfalz.com';
+const ALIAS = { kurskonzept: 'jagdschule/kurs', jagdkurs: 'jagdschule/kurs', gelaende: 'jagdschule/revier', erfolge: 'jagdschule/erfolge', westen: 'hundemeute', weg: 'jagdschein' };
+const has = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
+/* Ist "ref" (z. B. "hundemeute" oder "jagdschule/revier") eine Seite? */
+function pageRef(ref) {
+  if (has(ALIAS, ref)) ref = ALIAS[ref];
+  return has(PAGES, ref.split('/')[0]) ? ref : null;
+}
+function toPath(ref) { ref = pageRef(ref); return !ref || ref === 'start' ? '/' : '/' + ref + '/'; }
 function routeName() {
-  let h = decodeURIComponent(location.hash.slice(1));
-  const ALIAS = { kurskonzept: 'jagdschule/kurs', jagdkurs: 'jagdschule/kurs', gelaende: 'jagdschule/revier', erfolge: 'jagdschule/erfolge', westen: 'hundemeute', weg: 'jagdschein' };
-  if (Object.prototype.hasOwnProperty.call(ALIAS, h)) h = ALIAS[h];
-  const [pg, sub = ''] = h.split('/');
-  currentSub = sub;
-  return Object.prototype.hasOwnProperty.call(PAGES, pg) ? pg : 'start';
+  let path = decodeURIComponent(location.pathname).replace(/index\.html$/, '').replace(/^\/+|\/+$/g, '');
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (h && pageRef(h)) path = h;               // alte #-Links weiter unterstützen
+  path = pageRef(path) || 'start';
+  const [pg, sub = ''] = path.split('/');
+  currentSub = sub || (h && !pageRef(h) ? h : '');
+  return pg;
+}
+/* Interne #-Links in echte Pfade umschreiben (für Google und teilbare Links) */
+function linkify(root) {
+  root.querySelectorAll('a[href^="#"]').forEach(a => {
+    const ref = a.getAttribute('href').slice(1);
+    if (ref && pageRef(ref)) a.setAttribute('href', toPath(ref));
+  });
 }
 
 function navHtml(route, mobile) {
@@ -1998,6 +2015,13 @@ function render() {
   document.title = route === 'start' ? page.title : `${page.title} – Jagdschule Nordoberpfalz`;
   const metaDesc = document.querySelector('meta[name="description"]');
   if (metaDesc && page.desc) metaDesc.setAttribute('content', page.desc);
+  const url = SITE + toPath(route);
+  const setMeta = (sel, attr, val) => { const m = document.querySelector(sel); if (m) m.setAttribute(attr, val); };
+  setMeta('link[rel="canonical"]', 'href', url);
+  setMeta('meta[property="og:url"]', 'content', url);
+  setMeta('meta[property="og:title"]', 'content', document.title);
+  if (page.desc) setMeta('meta[property="og:description"]', 'content', page.desc);
+  linkify(document);
   const robots = document.querySelector('meta[name="robots"]');
   if (robots) robots.setAttribute('content', page.noindex ? 'noindex, follow' : 'index, follow');
   document.querySelector('[data-bottom-bar]').hidden = !!page.noBottomBar;
@@ -2161,7 +2185,7 @@ function wireForms(root) {
         msg: el.msg ? el.msg.value : '', website: el.website ? el.website.value : '',
         t: form.dataset.t || '0', consent: '1',
       });
-      fetch('anfrage.php', { method: 'POST', body, headers: { 'Accept': 'application/json' }, credentials: 'same-origin' })
+      fetch('/anfrage.php', { method: 'POST', body, headers: { 'Accept': 'application/json' }, credentials: 'same-origin' })
         .then(r => r.json().catch(() => ({ ok: false })).then(j => (r.ok && j.ok) ? showSuccess() : Promise.reject(j)))
         .catch(() => {
           btn.disabled = false; btn.textContent = btnText;
@@ -2214,5 +2238,22 @@ function wireBlog() {
 }
 
 document.querySelectorAll('img[data-logo]').forEach(i => { i.src = LOGO; });
-window.addEventListener('hashchange', () => { closeSheet(true); render(); });
+window.addEventListener('hashchange', () => {
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (h && pageRef(h)) { history.replaceState(null, '', toPath(h)); }
+  closeSheet(true); render();
+});
+window.addEventListener('popstate', () => { closeSheet(true); render(); });
+/* Interne Links ohne Neuladen öffnen */
+document.addEventListener('click', e => {
+  if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const a = e.target.closest('a[href^="/"]');
+  if (!a || a.target === '_blank' || /\.[a-z0-9]+$/i.test(a.pathname)) return;
+  e.preventDefault();
+  if (a.pathname + a.hash === location.pathname + location.hash) { window.scrollTo({ top: 0, behavior: REDUCED ? 'auto' : 'smooth' }); return; }
+  history.pushState(null, '', a.pathname + a.hash);
+  closeSheet(true); render();
+});
+/* Alte #-Adressen beim ersten Aufruf auf echte Pfade umstellen */
+{ const h0 = decodeURIComponent(location.hash.slice(1)); if (h0 && pageRef(h0)) history.replaceState(null, '', toPath(h0)); }
 render();
