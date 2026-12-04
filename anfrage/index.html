@@ -458,6 +458,9 @@ section[id], div[id="danach"] { scroll-margin-top: calc(var(--header-h) + 16px);
 
 /* Ausbilder-Profil */
 .profile { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-6); align-items: start; }
+.profile:not(:has(.profile-photo)) { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+.profile:not(:has(.profile-photo)) .profile-body { grid-column: 2; }
+@media (max-width: 860px) { .profile:not(:has(.profile-photo)) .profile-body { grid-column: auto; } }
 .profile + .profile { margin-top: var(--space-7); padding-top: var(--space-7); border-top: 1px solid var(--line-soft); }
 .profile:nth-of-type(even) { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
 .profile:nth-of-type(even) .profile-photo { order: 2; }
@@ -976,6 +979,6 @@ section[id], div[id="danach"] { scroll-margin-top: calc(var(--header-h) + 16px);
   <div class="sheet-body" data-sheet-body></div>
 </aside>
 
-<script src="/app.js?v=8d9a5d043b"></script>
+<script src="/app.js?v=050171190f"></script>
 </body>
 </html>

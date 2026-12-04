@@ -157,6 +157,16 @@ const DATASETS = {
         facts: ['Sportschütze seit 2015', 'Ausgebildeter Schießleiter', 'Jäger seit 2020', 'Hundeführer: Drahthaar-Hündin Frieda', 'Prüfungen 2022: Bringtreue, VJP, HZP, VGP, Brauchbarkeit, Hegewald', 'Verbandsrichter im JGHV'],
       },
       {
+        name: 'Günther', role: ['Sportschütze', 'Prüfer Waffensachkunde (§ 7 WaffG)', 'Ausbilder Waffensachkunde'],
+        img: '/img/team-guenther.webp', imgW: 900, imgH: 1200, imgAlt: 'Günther bei der Kitzrettung mit einem geretteten Rehkitz in einer Kiste mit Gras',
+        focus: 'Schwerpunkt Waffensachkunde & Schießen',
+        bio: [
+          'Der Senior unter unseren Dozenten: Günther ist seit über 30 Jahren Sportschütze mit Feuerwaffen. Den Jagdschein hat er seit vielen Jahren, dazu eine Jagderlaubnis in zwei Revieren im östlichen Landkreis.',
+          'Seit mehreren Jahren ist er staatlich anerkannter Prüfer für Waffensachkunde nach § 7 Waffengesetz. Jedes Jahr führt er mehrere Waffensachkundekurse für Gehegewildbesitzer, Sportschützen und Reservisten durch – diese Erfahrung bringt er in unsere Ausbildung ein.',
+        ],
+        facts: ['Sportschütze mit Feuerwaffen seit über 30 Jahren', 'Jäger seit vielen Jahren', 'Jagderlaubnis in zwei Revieren im östlichen Landkreis', 'Staatlich anerkannter Prüfer für Waffensachkunde (§ 7 WaffG)', 'Waffensachkundekurse für Gehegewildbesitzer, Sportschützen und Reservisten'],
+      },
+      {
         name: 'Johannes', role: ['Förster', 'Ausbilder Waldbau', 'Landbau', 'Haarwild', 'Federwild'], img: IMG_JOHANNES, imgW: 652, imgH: 783,
         imgAlt: 'Johannes mit einem Rehkitz im Arm auf einer Wiese',
         focus: 'Schwerpunkt Waldbau, Landbau, Haar- & Federwild',
@@ -1268,7 +1278,7 @@ function teamHtml(team) {
   const cards = team.filter(m => !m.bio);
   return profiles.map(m => `
     <article class="profile">
-      <div class="profile-photo">${m.img ? `<img src="${m.img}" alt="${txt(m.imgAlt || m.name)}" width="${m.imgW || 672}" height="${m.imgH || 720}" style="aspect-ratio:${m.imgW || 672} / ${m.imgH || 720}" decoding="async">` : photo('Porträt')}</div>
+      ${m.img ? `<div class="profile-photo"><img src="${m.img}" alt="${txt(m.imgAlt || m.name)}" width="${m.imgW || 672}" height="${m.imgH || 720}" style="aspect-ratio:${m.imgW || 672} / ${m.imgH || 720}" decoding="async"></div>` : ''}
       <div class="profile-body">
         <h2 class="h2">${txt(m.name)}</h2>
         <ul class="profile-role">${(Array.isArray(m.role) ? m.role : [m.role]).map(r => `<li>${txt(r)}</li>`).join('')}</ul>

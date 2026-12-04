@@ -458,6 +458,9 @@ section[id], div[id="danach"] { scroll-margin-top: calc(var(--header-h) + 16px);
 
 /* Ausbilder-Profil */
 .profile { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-6); align-items: start; }
+.profile:not(:has(.profile-photo)) { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+.profile:not(:has(.profile-photo)) .profile-body { grid-column: 2; }
+@media (max-width: 860px) { .profile:not(:has(.profile-photo)) .profile-body { grid-column: auto; } }
 .profile + .profile { margin-top: var(--space-7); padding-top: var(--space-7); border-top: 1px solid var(--line-soft); }
 .profile:nth-of-type(even) { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
 .profile:nth-of-type(even) .profile-photo { order: 2; }
@@ -942,6 +945,16 @@ section[id], div[id="danach"] { scroll-margin-top: calc(var(--header-h) + 16px);
       </div>
     </article>
     <article class="profile">
+      <div class="profile-photo"><img src="/img/team-guenther.webp" alt="Günther bei der Kitzrettung mit einem geretteten Rehkitz in einer Kiste mit Gras" width="900" height="1200" style="aspect-ratio:900 / 1200" decoding="async"></div>
+      <div class="profile-body">
+        <h2 class="h2">Günther</h2>
+        <ul class="profile-role"><li>Sportschütze</li><li>Prüfer Waffensachkunde (§ 7 WaffG)</li><li>Ausbilder Waffensachkunde</li></ul>
+        <p class="profile-text">Der Senior unter unseren Dozenten: Günther ist seit über 30 Jahren Sportschütze mit Feuerwaffen. Den Jagdschein hat er seit vielen Jahren, dazu eine Jagderlaubnis in zwei Revieren im östlichen Landkreis.</p><p class="profile-text">Seit mehreren Jahren ist er staatlich anerkannter Prüfer für Waffensachkunde nach § 7 Waffengesetz. Jedes Jahr führt er mehrere Waffensachkundekurse für Gehegewildbesitzer, Sportschützen und Reservisten durch – diese Erfahrung bringt er in unsere Ausbildung ein.</p>
+        
+        <ul class="checklist profile-facts"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><span>Sportschütze mit Feuerwaffen seit über 30 Jahren</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><span>Jäger seit vielen Jahren</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><span>Jagderlaubnis in zwei Revieren im östlichen Landkreis</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><span>Staatlich anerkannter Prüfer für Waffensachkunde (§ 7 WaffG)</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><span>Waffensachkundekurse für Gehegewildbesitzer, Sportschützen und Reservisten</span></li></ul>
+      </div>
+    </article>
+    <article class="profile">
       <div class="profile-photo"><img src="/img/img-johannes.webp" alt="Johannes mit einem Rehkitz im Arm auf einer Wiese" width="652" height="783" style="aspect-ratio:652 / 783" decoding="async"></div>
       <div class="profile-body">
         <h2 class="h2">Johannes</h2>
@@ -1054,6 +1067,6 @@ section[id], div[id="danach"] { scroll-margin-top: calc(var(--header-h) + 16px);
   <div class="sheet-body" data-sheet-body></div>
 </aside>
 
-<script src="/app.js?v=8d9a5d043b"></script>
+<script src="/app.js?v=050171190f"></script>
 </body>
 </html>
