@@ -123,7 +123,7 @@ const DATASETS = {
           'Sein Weg dorthin: moderne Ausbildung, die sich dem Alltag anpasst – Theorie online, Praxistage individuell gebucht. Tobias ist jeden Tag im Revier und nimmt sich Zeit für seine Teilnehmer, die aus ganz Deutschland zu ihm kommen.',
           'Seine Leidenschaft für die Jagd begann schon in der Jugend, damals als Hundeführer mit seinem ersten Labrador aus Arbeitslinie auf Wettbewerben. Heute ist er passionierter Niederwildjäger, führt Deutsch-Drahthaar und eine eigene Hundemeute, die im Herbst und Winter auf Drückjagden im Einsatz ist. Für Tobias ist Jagd nicht nur Berufung, sondern Lebensphilosophie.',
         ],
-        facts: ['Gründer der Jagdschule Nordoberpfalz', 'Vollblutjäger, Hundeführer und Meuteführer', 'Bestätigter Jagdaufseher', 'Schießausbilder', 'Ausbilder für Fallenjagd, jagdliche Praxis, Hege und Hundewesen', 'Sachkunde zur Aufzucht von Falken', 'Gründer der Leuchtenberger Fuchswoche', 'Erlaubnis nach § 11 Tierschutzgesetz für Hundetraining, Hundezucht und Nutztiere', 'Ausbilder für die Fallenjagd', 'Führer des Deutsch-Drahthaar', 'Meuteführer auf Drückjagden'],
+        facts: ['Gründer der Jagdschule Nordoberpfalz', 'Vollblutjäger, Hundeführer und Meuteführer', 'Bestätigter Jagdaufseher', 'Schießausbilder', 'Ausbilder für Fallenjagd, jagdliche Praxis, Hege und Hundewesen', 'Sachkunde für Greifvögel', 'Gründer der Leuchtenberger Fuchswoche', 'Erlaubnis nach § 11 Tierschutzgesetz für Hundetraining, Hundezucht und Nutztiere', 'Ausbilder für die Fallenjagd', 'Führer des Deutsch-Drahthaar', 'Meuteführer auf Drückjagden'],
       },
       {
         name: 'Kathl', role: ['Organisation & Verwaltung', 'Jägerin', 'Sauenschutzwesten Gleißner'], img: IMG_KATHL, imgW: 578, imgH: 743,
@@ -818,7 +818,7 @@ const PAGES = {
           'Führer des Deutsch-Drahthaar',
           'Meuteführer: Seine Meute ist im Herbst und Winter auf Drückjagden im Einsatz',
           'Bestätigter Jagdaufseher, Schießausbilder und Ausbilder in der eigenen Jagdschule',
-          'Sachkunde zur Aufzucht von Falken',
+          'Sachkunde für Greifvögel',
         ])}
         <p style="margin-top:24px"><a class="text-link" href="#team">Mehr über Tobias ${I.right}</a></p>
       </div>
@@ -870,7 +870,7 @@ const PAGES = {
           <div class="card card-wide"><span class="h3">Jagdaufseher-Lehrgang</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">499 €</p><p>5 Tage Theorie online, 1 Praxistag mit Prüfung im Revier – inklusive Verbissgutachten mit einem Berufsjäger.</p><div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="#jagdaufseher">Zum Lehrgang</a></div></div>
           <div class="card card-media card-media-rev">${kursFoto('fallenjagd-ausbilder', '4 / 3')}<div class="card-media-body"><span class="h3">Fallenkurs</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">150 €</p><p>Fallenjagd praxisnah mit allen gängigen Fallenarten in unseren Lehrrevieren – bei Tobias, Ausbilder für die Fallenjagd. Nur als Einzelunterricht.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Fallenkurs', 'Anfragen', 'btn-ghost')}</div></div></div>
           <div class="card card-wide"><span class="h3">Einzelunterricht</span><p>Du bestimmst Inhalt, Tempo und Termin – ob Aufbrechen, Revierarbeit, Hundearbeit, Schießen oder Prüfungsvorbereitung. Komplett individuell gestaltbar.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Einzelunterricht', 'Anfragen', 'btn-ghost')}</div></div>
-          <div class="card card-media">${kursFoto('falkner-harris', '4 / 3')}<div class="card-media-body"><span class="h3">Falknerkurs</span><p>Mit Greifvögeln in der Falknerei im Greifvogelpark Katharinenberg in Wunsiedel – und mit Tobias, der die Sachkunde zur Aufzucht von Falken hat, sowie Jonas, der die Falknerprüfung abgelegt hat.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Falknerkurs', 'Anfragen', 'btn-ghost')}</div></div></div>
+          <div class="card card-media">${kursFoto('falkner-harris', '4 / 3')}<div class="card-media-body"><span class="h3">Falknerkurs</span><p>Mit Greifvögeln in der Falknerei im Greifvogelpark Katharinenberg in Wunsiedel – und mit Tobias, der die Sachkunde für Greifvögel hat, sowie Jonas, der die Falknerprüfung abgelegt hat.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Falknerkurs', 'Anfragen', 'btn-ghost')}</div></div></div>
       </div>
     </div></section>
     ${ctaFinal('Erste Hilfe am Hund', 'Fragen zu unseren Kursen?')}`,
@@ -1769,7 +1769,7 @@ const MODULE = [
   { t: 'Fallenkurs', p: 'Fallenjagd praxisnah mit allen gängigen Fallenarten – bei Tobias, Ausbilder für die Fallenjagd.', facts: ['Einzelunterricht'], price: '150 €', href: '#weitere-kurse' },
   { t: 'Einzelunterricht', p: 'Inhalt, Tempo und Termin bestimmst du – komplett individuell gestaltbar.', facts: ['Nach Absprache'], href: '#weitere-kurse' },
   { t: 'Erste Hilfe am Jagdhund', p: 'Notfallversorgung im Revier, mit unserer Dozentin Susi.', facts: ['Praxisnah'], href: '#weitere-kurse' },
-  { t: 'Falknerkurs', p: 'Greifvögel und Falknerei kennenlernen – Tobias hat die Sachkunde zur Aufzucht von Falken.', facts: ['Greifvogelpark Katharinenberg'], href: '#weitere-kurse' },
+  { t: 'Falknerkurs', p: 'Greifvögel und Falknerei kennenlernen – Tobias hat die Sachkunde für Greifvögel.', facts: ['Greifvogelpark Katharinenberg'], href: '#weitere-kurse' },
 ];
 const moduleGrid = () => `<div class="module-grid">${MODULE.map(m => `
   <a class="modul${m.main ? ' main' : ''}" href="${m.href}" data-reveal>
