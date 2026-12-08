@@ -954,6 +954,7 @@ const PAGES = {
           <tr><th>Enthalten</th><td>Das reine Schießtraining an allen drei Terminen</td></tr>
           <tr><th>Nicht enthalten</th><td>Anfahrt, Unterkunft und Verpflegung</td></tr>
           <tr><th>Waffe</th><td>Du schießt mit deiner eigenen Waffe. Ohne eigene Waffe: Leihwaffe gegen Aufpreis.</td></tr>
+          <tr><th>Hinweis Italien</th><td>In Italien sind keine Schalldämpfer erlaubt.</td></tr>
         </tbody></table>
       </div>
       <div>
