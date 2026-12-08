@@ -34,6 +34,9 @@ const IMG_JONAS = '/img/img-jonas.webp';
 const IMG_MICHAEL = '/img/img-michael.webp';
 const IMG_TOBIAS_BUS = '/img/img-tobias-bus.webp';
 const IMG_TOBIAS = '/img/img-tobias.webp';
+const TOBIAS_CAP = 'Gewinner Stefan Steinberger Gedächtnispokal 2024: Tobias Gleißner mit Uli vom Jurgrund, DD';
+const TOBIAS_ALT = 'Tobias Gleißner mit Urkunde und Pokal des Stefan Steinberger Gedächtnispokals 2024, neben ihm sein Deutsch-Drahthaar Uli vom Jurgrund';
+const capFig = (inner, cap) => `<figure class="gal-item" style="margin:0">${inner}<figcaption>${cap}</figcaption></figure>`;
 const IMG_JOHANNES = '/img/img-johannes.webp';
 const IMG_WOLFGANG = '/img/img-wolfgang.webp';
 const IMG_SUSI = '/img/img-susi.webp';
@@ -119,7 +122,7 @@ const DATASETS = {
     team: [
       {
         name: 'Tobias Gleißner', role: ['Gründer', 'Hundeausbilder', 'Meuteführer', 'Schießausbilder', 'Bestätigter Jagdaufseher', 'Ausbilder Fallenjagd', 'Jagdliche Praxis', 'Hege', 'Hundewesen'], img: IMG_TOBIAS, imgW: 577, imgH: 763,
-        imgAlt: 'Tobias Gleißner mit Urkunde, Pokal und seinem Jagdhund auf dem Feld',
+        imgAlt: TOBIAS_ALT, imgCap: TOBIAS_CAP,
         focus: 'Gründer & Inhaber',
         bio: [
           'Tobias Gleißner hat die Jagdschule Nordoberpfalz aus einer Überzeugung heraus gegründet: Immer mehr wertvolles Wissen über Natur, Jagdtradition und praxisnahe Ausbildung geht verloren. Deshalb will er nicht einfach Jagdscheininhaber ausbilden, sondern echte Vollblutjäger – Jägerinnen und Jäger, die Wald und Wild verstehen, achten und respektieren, und die mit überdurchschnittlich viel Erfahrung in ihr Jägerleben starten.',
@@ -461,7 +464,7 @@ const PAGES = {
     ${photoHero({ img: KURS_IMG.revier.src, pos: 'center 8%', fx: 'dust', title: 'Modernes Ausbildungskonzept trifft Tradition.', lead: 'Hier siehst du alles auf einen Blick: wie wir ausbilden, wo du lernst, wer dich ausbildet – und warum unsere Absolventen nicht nur bestehen, sondern als echte Jäger starten.', topic: 'Jagdkurs (Jagdschein)', cta: 'Kursplatz anfragen' })}
     ${chapterBar()}
     <div id="warum" data-chapter="warum">
-    ${philosophie({ src: IMG_TOBIAS, alt: 'Tobias Gleißner, Gründer der Jagdschule Nordoberpfalz', w: 577, h: 763 })}
+    ${philosophie({ src: IMG_TOBIAS, alt: TOBIAS_ALT, cap: TOBIAS_CAP, w: 577, h: 763 })}
     ${kursVergleich()}
     </div>
     ${revierFlug()}
@@ -744,7 +747,7 @@ const PAGES = {
     ${photoHero({ img: '/img/hund-tobias-urkunde.webp', pos: 'center 38%', portrait: true, fx: 'dust', title: 'Aus der Praxis, für die Praxis!', lead: 'Tobias Gleißner bildet deinen Hund persönlich aus: individuell für die Jagdart, die du brauchst, auf Wunsch bis zur Prüfung. In seinem eigenen Revier hat er alles, was ein Jagdhund lernen muss – vom Niederwild über das Wasser bis zum Schwarzwild und zur Schweißarbeit. Du bekommst einen sauber ausgebildeten, fertig eingejagten Hund zurück.', topic: 'Hundeausbildung', cta: 'Ausbildung anfragen' })}
 
     <section class="section"><div class="wrap grid grid-2" style="gap:var(--space-6); align-items:center">
-      <div class="profile-photo"><img src="${IMG_TOBIAS}" alt="Tobias Gleißner mit Urkunde und seinem Deutsch-Drahthaar nach einer bestandenen Prüfung" width="577" height="763" loading="lazy" decoding="async"></div>
+      ${capFig(`<div class="profile-photo"><img src="${IMG_TOBIAS}" alt="${TOBIAS_ALT}" width="577" height="763" loading="lazy" decoding="async"></div>`, TOBIAS_CAP)}
       <div>
         <h2 class="h2">Ein Ausbilder. Für jede Jagdart.</h2>
         <p class="lead" style="margin-top:16px">Dein Hund ist ein Familienmitglied und dein wichtigster Jagdhelfer. Deshalb gibst du ihn nicht irgendwem. Bei uns gibt es keine wechselnden Trainer und keine Hundeschule am Fließband: Tobias bildet jeden Hund selbst aus – von Anfang bis Ende.</p>
@@ -1339,7 +1342,7 @@ const philosophie = (photo = null) => `
   <section class="section philo">
     <div class="wrap">
       <div class="philo-grid${photo ? ' philo-grid-photo' : ''}">
-        ${photo ? `<div class="profile-photo philo-photo"><img src="${photo.src}" alt="${photo.alt}" width="${photo.w}" height="${photo.h}" loading="lazy" decoding="async"></div>` : ''}
+        ${photo ? (pic => photo.cap ? capFig(pic, photo.cap) : pic)(`<div class="profile-photo philo-photo"><img src="${photo.src}" alt="${photo.alt}" width="${photo.w}" height="${photo.h}" loading="lazy" decoding="async"></div>`) : ''}
         <div class="philo-intro">
           <h2 class="h2">Warum wir anders ausbilden.</h2>
           <p class="philo-quote">„Ich will keine Jagdscheininhaber ausbilden. Ich will Jäger ausbilden.“</p>
@@ -1371,7 +1374,7 @@ function teamHtml(team) {
   const cards = team.filter(m => !m.bio);
   return profiles.map(m => `
     <article class="profile">
-      ${m.img ? `<div class="profile-photo"><img src="${m.img}" alt="${txt(m.imgAlt || m.name)}" width="${m.imgW || 672}" height="${m.imgH || 720}" style="aspect-ratio:${m.imgW || 672} / ${m.imgH || 720}" decoding="async"></div>` : ''}
+      ${m.img ? (pic => m.imgCap ? capFig(pic, m.imgCap) : pic)(`<div class="profile-photo"><img src="${m.img}" alt="${txt(m.imgAlt || m.name)}" width="${m.imgW || 672}" height="${m.imgH || 720}" style="aspect-ratio:${m.imgW || 672} / ${m.imgH || 720}" decoding="async"></div>`) : ''}
       <div class="profile-body">
         <h2 class="h2">${txt(m.name)}</h2>
         <ul class="profile-role">${(Array.isArray(m.role) ? m.role : [m.role]).map(r => `<li>${txt(r)}</li>`).join('')}</ul>
