@@ -858,6 +858,8 @@ section[id], div[id="danach"] { scroll-margin-top: calc(var(--header-h) + 16px);
   .photo-hero.is-portrait .wrap > * { max-width: calc(50% - 32px); }
   .photo-hero.is-portrait { align-items: center; }
 }
+.photo-hero .ph-cap { margin: var(--space-4) 0 0; font-size: 15px; color: var(--ink-muted); text-shadow: 0 1px 8px rgba(0,0,0,0.8); }
+@media (min-width: 900px) { .photo-hero.is-portrait .ph-cap { position: absolute; left: calc(50% + 40px); right: var(--gutter); bottom: 20px; margin: 0; color: var(--ink); max-width: none !important; } }
 @keyframes kenburns-soft { from { transform: scale(1.02); } to { transform: scale(1.08); } }
 
 /* Videos in Karten */
@@ -902,6 +904,7 @@ section[id], div[id="danach"] { scroll-margin-top: calc(var(--header-h) + 16px);
       <h1 class="h1 ph-in">Weitschussseminar. Der erste Schuss muss sitzen.</h1>
       <p class="lead ph-in" style="--delay:120ms">Long Range für Jäger – mit Schießtrainer Fabian Grasser und der Jagdschule Nordoberpfalz. In drei Terminen von der Ballistik bis zum Final Cut in Italien auf über 1.000 Meter. Nur 8 Plätze – mehr Teilnehmer nimmt Fabian nicht mit.</p>
       <div class="cta-row ph-in" style="--delay:220ms"><a class="btn btn-brand" href="tel:+491751582733"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg>Mit Tobias sprechen</a><button class="btn btn-ghost" type="button" data-inquiry="Weitschussseminar">Platz anfragen</button></div>
+      
     </div>
   </section>
 
@@ -1064,6 +1067,6 @@ section[id], div[id="danach"] { scroll-margin-top: calc(var(--header-h) + 16px);
   <div class="sheet-body" data-sheet-body></div>
 </aside>
 
-<script src="/app.js?v=77bad477"></script>
+<script src="/app.js?v=65d2c268"></script>
 </body>
 </html>

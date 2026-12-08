@@ -746,7 +746,7 @@ const PAGES = {
   hundeausbildung: {
     title: 'Hundeausbildung', desc: 'Individuelle Jagdhundeausbildung bei Tobias Gleißner: Niederwild, Wasserarbeit an Fließgewässern, Schwarzwild und Schweißarbeit, mit gezielter Prüfungsvorbereitung.', topic: 'Hundeausbildung',
     render: () => `
-    ${photoHero({ img: '/img/hund-tobias-urkunde.webp', pos: 'center 38%', portrait: true, fx: 'dust', title: 'Aus der Praxis, für die Praxis!', lead: 'Tobias Gleißner bildet deinen Hund persönlich aus: individuell für die Jagdart, die du brauchst, auf Wunsch bis zur Prüfung. In seinem eigenen Revier hat er alles, was ein Jagdhund lernen muss – vom Niederwild über das Wasser bis zum Schwarzwild und zur Schweißarbeit. Du bekommst einen sauber ausgebildeten, fertig eingejagten Hund zurück.', topic: 'Hundeausbildung', cta: 'Ausbildung anfragen' })}
+    ${photoHero({ img: '/img/hund-tobias-urkunde.webp', pos: 'center 38%', portrait: true, cap: 'Unsere kleine Aika, Suchensieger bei der HZP mit 192 Punkten.', fx: 'dust', title: 'Aus der Praxis, für die Praxis!', lead: 'Tobias Gleißner bildet deinen Hund persönlich aus: individuell für die Jagdart, die du brauchst, auf Wunsch bis zur Prüfung. In seinem eigenen Revier hat er alles, was ein Jagdhund lernen muss – vom Niederwild über das Wasser bis zum Schwarzwild und zur Schweißarbeit. Du bekommst einen sauber ausgebildeten, fertig eingejagten Hund zurück.', topic: 'Hundeausbildung', cta: 'Ausbildung anfragen' })}
 
     <section class="section"><div class="wrap grid grid-2" style="gap:var(--space-6); align-items:center">
       ${capFig(`<div class="profile-photo"><img src="${IMG_TOBIAS}" alt="${TOBIAS_ALT}" width="577" height="763" loading="lazy" decoding="async"></div>`, TOBIAS_CAP)}
@@ -1848,7 +1848,7 @@ const revierKarte = () => `
   </section>`;
 
 /* Bewegter Foto-Hero statt Video: langsamer Kamerazug, Tiefe beim Scrollen, Schnee oder Lichtteilchen */
-function photoHero({ img, pos = 'center', fx = 'dust', title, lead, topic, cta, portrait = false }) {
+function photoHero({ img, pos = 'center', fx = 'dust', title, lead, topic, cta, portrait = false, cap = '' }) {
   return `
   <section class="photo-hero${portrait ? ' is-portrait' : ''}" data-photo-hero>
     <div class="ph-img" data-parallax><img src="${img}" alt="" style="object-position:${pos}; transform-origin:${pos}" decoding="async"></div>
@@ -1858,6 +1858,7 @@ function photoHero({ img, pos = 'center', fx = 'dust', title, lead, topic, cta, 
       <h1 class="h1 ph-in">${title}</h1>
       <p class="lead ph-in" style="--delay:120ms">${lead}</p>
       <div class="cta-row ph-in" style="--delay:220ms"><a class="btn btn-brand" href="${TEL}">${PHONE_ICON}Mit Tobias sprechen</a>${inquiryBtn(topic, cta, 'btn-ghost')}</div>
+      ${cap ? `<p class="ph-cap ph-in" style="--delay:300ms">${cap}</p>` : ''}
     </div>
   </section>`;
 }
