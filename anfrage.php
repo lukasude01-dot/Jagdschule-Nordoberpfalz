@@ -59,6 +59,8 @@ foreach (['waffe' => 'Waffe', 'kaliber' => 'Kaliber', 'lauf' => 'Lauflänge', 'm
   if ($v !== '') $ws[] = str_pad($label . ':', 14) . $v;
 }
 if (($_POST['leihwaffe'] ?? '') === '1') $ws[] = 'Leihwaffe:    gewünscht (gegen Aufpreis)';
+if (($_POST['zusatztag'] ?? '') === '1') $ws[] = 'Zusatztag:    in Italien einen Tag länger';
+if (($_POST['einzeltraining'] ?? '') === '1') $ws[] = 'Einzeltraining mit Fabian: gewünscht';
 
 $isMail  = filter_var($contact, FILTER_VALIDATE_EMAIL) !== false;
 $isPhone = (bool)preg_match('/^[+\d][\d\s\/()-]{5,}$/', $contact);

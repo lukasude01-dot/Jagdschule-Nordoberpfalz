@@ -322,6 +322,8 @@ function formCard({ topic = TOPICS[0], idPrefix = 'f', heading = 'Anfrage senden
         </div>
         <div class="field"><label for="${p}-zf">Zielfernrohr</label><input id="${p}-zf" name="zf" maxlength="120" placeholder="Hersteller, Modell, Absehen"></div>
         <label class="consent" style="margin-top:0"><input type="checkbox" name="leihwaffe"><span>Ich habe keine eigene Waffe und möchte eine Leihwaffe (gegen Aufpreis).</span></label>
+        <label class="consent" style="margin-top:0"><input type="checkbox" name="zusatztag"><span>Ich möchte in Italien einen Tag länger bleiben.</span></label>
+        <label class="consent" style="margin-top:0"><input type="checkbox" name="einzeltraining"><span>Ich möchte Einzeltraining mit Fabian dazubuchen.</span></label>
       </div>
       ${compact ? '' : `<div class="field">
         <label for="${p}-msg">Nachricht <span class="opt">(optional)</span></label>
@@ -889,7 +891,7 @@ const PAGES = {
           <div class="card card-wide"><span class="h3">Jagdaufseher-Lehrgang</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">499 €</p><p>5 Tage Theorie online, 1 Praxistag mit Prüfung im Revier – inklusive Verbissgutachten mit einem Berufsjäger.</p><div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="#jagdaufseher">Zum Lehrgang</a></div></div>
           <div class="card card-media card-media-rev">${kursFoto('fallenjagd-ausbilder', '4 / 3')}<div class="card-media-body"><span class="h3">Fallenkurs</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">150 €</p><p>Fallenjagd praxisnah mit allen gängigen Fallenarten in unseren Lehrrevieren – bei Tobias, Ausbilder für die Fallenjagd. Nur als Einzelunterricht.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Fallenkurs', 'Anfragen', 'btn-ghost')}</div></div></div>
           <div class="card card-wide"><span class="h3">Einzelunterricht</span><p>Du bestimmst Inhalt, Tempo und Termin – ob Aufbrechen, Revierarbeit, Hundearbeit, Schießen oder Prüfungsvorbereitung. Komplett individuell gestaltbar.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Einzelunterricht', 'Anfragen', 'btn-ghost')}</div></div>
-          <div class="card card-media card-media-rev">${kursFoto('ws-range', '4 / 3')}<div class="card-media-body"><span class="h3">Weitschussseminar</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">1.499 €</p><p>Long Range für Jäger mit Schießtrainer Fabian Grasser: Theorie und Praxis am 20. Februar, Training auf 200 bis 300 m am 20. März, Final Cut in Italien am 24. April – auf über 1.000 m.</p><div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="#weitschussseminar">Zum Seminar</a></div></div></div>
+          <div class="card card-media card-media-rev">${kursFoto('ws-range', '4 / 3')}<div class="card-media-body"><span class="h3">Weitschussseminar</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">1.499 €</p><p><b>Nur 8 Plätze.</b> Long Range für Jäger mit Schießtrainer Fabian Grasser: Theorie und Praxis am 20. Februar, Training auf 200 bis 300 m am 20. März, Final Cut in Italien am 24. April – auf über 1.000 m.</p><div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="#weitschussseminar">Zum Seminar</a></div></div></div>
           <div class="card card-media">${kursFoto('falkner-harris', '4 / 3')}<div class="card-media-body"><span class="h3">Falknerkurs</span><p>Mit Greifvögeln in der Falknerei im Greifvogelpark Katharinenberg in Wunsiedel – und mit Tobias, der die Sachkunde für Greifvögel hat, sowie Jonas, der die Falknerprüfung abgelegt hat.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Falknerkurs', 'Anfragen', 'btn-ghost')}</div></div></div>
       </div>
     </div></section>
@@ -899,7 +901,7 @@ const PAGES = {
   weitschussseminar: {
     title: 'Weitschussseminar', desc: 'Weitschussseminar für Jäger mit Schießtrainer Fabian Grasser: Theorie und Praxis am 20. Februar 2027, Training auf 200–300 m am 20. März, Final Cut in Italien auf über 1.000 m am 24. April. Paketpreis 1.499 €.', topic: 'Weitschussseminar',
     render: () => `
-    ${photoHero({ img: KURS_IMG['ws-range'].src, pos: 'center 55%', portrait: true, fx: 'dust', title: 'Weitschussseminar. Der erste Schuss muss sitzen.', lead: 'Long Range für Jäger – mit Schießtrainer Fabian Grasser und der Jagdschule Nordoberpfalz. In drei Terminen von der Ballistik bis zum Final Cut in Italien auf über 1.000 Meter.', topic: 'Weitschussseminar', cta: 'Platz anfragen' })}
+    ${photoHero({ img: KURS_IMG['ws-range'].src, pos: 'center 55%', portrait: true, fx: 'dust', title: 'Weitschussseminar. Der erste Schuss muss sitzen.', lead: 'Long Range für Jäger – mit Schießtrainer Fabian Grasser und der Jagdschule Nordoberpfalz. In drei Terminen von der Ballistik bis zum Final Cut in Italien auf über 1.000 Meter. Nur 8 Plätze – mehr Teilnehmer nimmt Fabian nicht mit.', topic: 'Weitschussseminar', cta: 'Platz anfragen' })}
 
     <section class="section"><div class="wrap grid grid-2" style="gap:var(--space-6); align-items:start">
       <div>
@@ -951,22 +953,26 @@ const PAGES = {
 
     <section class="section"><div class="wrap grid grid-2" style="gap:var(--space-6); align-items:start">
       <div>
+        <span class="badge" style="margin-bottom:16px">Nur 8 Plätze</span>
         ${sectionHead('Preis & Leistungen', 'Alles Wichtige auf einen Blick.')}
         <table class="cost-table"><tbody>
           <tr class="cost-main"><th>Paket: alle drei Termine</th><td><b>1.499 €</b></td></tr>
+          <tr><th>Teilnehmer</th><td><b>Nur 8 Plätze</b> – extrem exklusiv</td></tr>
           <tr><th>Enthalten</th><td>Das reine Schießtraining an allen drei Terminen</td></tr>
           <tr><th>Nicht enthalten</th><td>Anfahrt, Unterkunft und Verpflegung</td></tr>
           <tr><th>Waffe</th><td>Du schießt mit deiner eigenen Waffe. Ohne eigene Waffe: Leihwaffe gegen Aufpreis.</td></tr>
+          <tr><th>Zubuchbar</th><td>Einen zusätzlichen Tag in Italien und Einzeltraining mit Fabian – einfach bei der Anfrage mit angeben, damit Fabian alles organisieren kann.</td></tr>
           <tr><th>Hinweis Italien</th><td>In Italien sind keine Schalldämpfer erlaubt.</td></tr>
         </tbody></table>
       </div>
       <div>
         ${sectionHead('Vorbereitung', 'Gib deine Waffe gleich mit an.')}
-        <p class="lead">Wähle im Anfrageformular „Weitschussseminar“ und trag Waffe, Kaliber, Lauflänge, Munition und Zielfernrohr ein. So kann Fabian die Ballistik schon vorab berechnen, ist optimal vorbereitet und kann dir sagen, wo die Grenzen deiner Waffe liegen.</p>
+        <p class="lead" style="margin-bottom:16px">Es gibt nur 8 Plätze. Wer zuerst anfragt, ist dabei – ist das Seminar voll, ist es voll.</p>
+        <p class="lead">Wähle im Anfrageformular „Weitschussseminar“ und trag Waffe, Kaliber, Lauflänge, Munition und Zielfernrohr ein. Möchtest du in Italien einen Tag länger bleiben oder Einzeltraining dazubuchen, kreuz es gleich mit an. So kann Fabian die Ballistik schon vorab berechnen, ist optimal vorbereitet und kann dir sagen, wo die Grenzen deiner Waffe liegen.</p>
         <div class="cta-row" style="margin-top:24px">${inquiryBtn('Weitschussseminar', 'Platz anfragen')}</div>
       </div>
     </div></section>
-    ${ctaFinal('Weitschussseminar', 'Bereit für den weiten Schuss?', 'Ruf Tobias an oder schick deine Anfrage mit den Daten zu deiner Waffe. Er meldet sich persönlich bei dir.')}`,
+    ${ctaFinal('Weitschussseminar', 'Nur 8 Plätze. Sicher dir deinen.', 'Ruf Tobias an oder schick deine Anfrage mit den Daten zu deiner Waffe. Er meldet sich persönlich bei dir.')}`,
   },
 
   blog: {
@@ -1865,7 +1871,7 @@ const MODULE = [
   { t: 'Fallenkurs', p: 'Fallenjagd praxisnah mit allen gängigen Fallenarten – bei Tobias, Ausbilder für die Fallenjagd.', facts: ['Einzelunterricht'], price: '150 €', href: '#weitere-kurse' },
   { t: 'Einzelunterricht', p: 'Inhalt, Tempo und Termin bestimmst du – komplett individuell gestaltbar.', facts: ['Nach Absprache'], href: '#weitere-kurse' },
   { t: 'Erste Hilfe am Jagdhund', p: 'Notfallversorgung im Revier, mit unserer Dozentin Susi.', facts: ['Praxisnah'], href: '#weitere-kurse' },
-  { t: 'Weitschussseminar', p: 'Long Range für Jäger mit Fabian Grasser: Theorie, zwei Trainingstage und Final Cut in Italien auf über 1.000 m.', facts: ['3 Termine', 'Eigene Waffe'], price: '1.499 €', href: '#weitschussseminar' },
+  { t: 'Weitschussseminar', p: 'Long Range für Jäger mit Fabian Grasser: Theorie, zwei Trainingstage und Final Cut in Italien auf über 1.000 m.', facts: ['Nur 8 Plätze', '3 Termine', 'Eigene Waffe'], price: '1.499 €', href: '#weitschussseminar' },
   { t: 'Falknerkurs', p: 'Greifvögel und Falknerei kennenlernen – Tobias hat die Sachkunde für Greifvögel.', facts: ['Greifvogelpark Katharinenberg'], href: '#weitere-kurse' },
 ];
 const moduleGrid = () => `<div class="module-grid">${MODULE.map(m => `
@@ -2295,7 +2301,7 @@ function wireForms(root) {
       });
       if (el.topic.value === 'Weitschussseminar') {
         ['waffe', 'kaliber', 'lauf', 'muni', 'zf'].forEach(k => body.append(k, el[k].value));
-        body.append('leihwaffe', el.leihwaffe.checked ? '1' : '');
+        ['leihwaffe', 'zusatztag', 'einzeltraining'].forEach(k => body.append(k, el[k].checked ? '1' : ''));
       }
       fetch('/anfrage.php', { method: 'POST', body, headers: { 'Accept': 'application/json' }, credentials: 'same-origin' })
         .then(r => r.json().catch(() => ({ ok: false })).then(j => (r.ok && j.ok) ? showSuccess() : Promise.reject(j)))
