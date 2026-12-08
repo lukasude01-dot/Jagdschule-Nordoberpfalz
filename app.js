@@ -93,6 +93,9 @@ const KURS_IMG = {
   bau: { src: '/img/bau.webp', w: 1600, h: 1200 },
   wildbret: { src: '/img/wildbret.webp', w: 845, h: 1200 },
   kunstbau: { src: '/img/kunstbau.webp', w: 854, h: 1200 },
+  'ws-range': { src: '/img/ws-range.webp', w: 1200, h: 1600 },
+  'ws-podium': { src: '/img/ws-podium.webp', w: 1290, h: 860 },
+  'ws-berge': { src: '/img/ws-berge.webp', w: 1182, h: 1600 },
 };
 const IMG_JAGDAUFSEHER = '/img/img-jagdaufseher.webp';
 const EH_IMG = {
@@ -883,7 +886,7 @@ const PAGES = {
           <div class="card card-wide"><span class="h3">Jagdaufseher-Lehrgang</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">499 €</p><p>5 Tage Theorie online, 1 Praxistag mit Prüfung im Revier – inklusive Verbissgutachten mit einem Berufsjäger.</p><div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="#jagdaufseher">Zum Lehrgang</a></div></div>
           <div class="card card-media card-media-rev">${kursFoto('fallenjagd-ausbilder', '4 / 3')}<div class="card-media-body"><span class="h3">Fallenkurs</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">150 €</p><p>Fallenjagd praxisnah mit allen gängigen Fallenarten in unseren Lehrrevieren – bei Tobias, Ausbilder für die Fallenjagd. Nur als Einzelunterricht.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Fallenkurs', 'Anfragen', 'btn-ghost')}</div></div></div>
           <div class="card card-wide"><span class="h3">Einzelunterricht</span><p>Du bestimmst Inhalt, Tempo und Termin – ob Aufbrechen, Revierarbeit, Hundearbeit, Schießen oder Prüfungsvorbereitung. Komplett individuell gestaltbar.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Einzelunterricht', 'Anfragen', 'btn-ghost')}</div></div>
-          <div class="card card-wide"><span class="h3">Weitschussseminar</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">1.499 €</p><p>Long Range für Jäger mit Schießtrainer Fabian Grasser: Theorie und Praxis am 20. Februar, Training auf 200 bis 300 m am 20. März, Final Cut in Italien am 24. April – auf über 1.000 m.</p><div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="#weitschussseminar">Zum Seminar</a></div></div>
+          <div class="card card-media card-media-rev">${kursFoto('ws-range', '4 / 3')}<div class="card-media-body"><span class="h3">Weitschussseminar</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">1.499 €</p><p>Long Range für Jäger mit Schießtrainer Fabian Grasser: Theorie und Praxis am 20. Februar, Training auf 200 bis 300 m am 20. März, Final Cut in Italien am 24. April – auf über 1.000 m.</p><div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="#weitschussseminar">Zum Seminar</a></div></div></div>
           <div class="card card-media">${kursFoto('falkner-harris', '4 / 3')}<div class="card-media-body"><span class="h3">Falknerkurs</span><p>Mit Greifvögeln in der Falknerei im Greifvogelpark Katharinenberg in Wunsiedel – und mit Tobias, der die Sachkunde für Greifvögel hat, sowie Jonas, der die Falknerprüfung abgelegt hat.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Falknerkurs', 'Anfragen', 'btn-ghost')}</div></div></div>
       </div>
     </div></section>
@@ -893,7 +896,7 @@ const PAGES = {
   weitschussseminar: {
     title: 'Weitschussseminar', desc: 'Weitschussseminar für Jäger mit Schießtrainer Fabian Grasser: Theorie und Praxis am 20. Februar 2027, Training auf 200–300 m am 20. März, Final Cut in Italien auf über 1.000 m am 24. April. Paketpreis 1.499 €.', topic: 'Weitschussseminar',
     render: () => `
-    ${pageHero({ title: 'Weitschussseminar. Der erste Schuss muss sitzen.', lead: 'Long Range für Jäger – mit Schießtrainer Fabian Grasser und der Jagdschule Nordoberpfalz. In drei Terminen von der Ballistik bis zum Final Cut in Italien auf über 1.000 Meter.', topic: 'Weitschussseminar', cta: 'Platz anfragen' })}
+    ${photoHero({ img: KURS_IMG['ws-range'].src, pos: 'center 55%', portrait: true, fx: 'dust', title: 'Weitschussseminar. Der erste Schuss muss sitzen.', lead: 'Long Range für Jäger – mit Schießtrainer Fabian Grasser und der Jagdschule Nordoberpfalz. In drei Terminen von der Ballistik bis zum Final Cut in Italien auf über 1.000 Meter.', topic: 'Weitschussseminar', cta: 'Platz anfragen' })}
 
     <section class="section"><div class="wrap grid grid-2" style="gap:var(--space-6); align-items:start">
       <div>
@@ -902,6 +905,8 @@ const PAGES = {
         <p class="lead">Beim Schuss auf ein Lebewesen zählt nur eins: Der erste Schuss muss zuverlässig tödlich sitzen. Wer auf große Distanz sicher ist, für den werden normale jagdliche Entfernungen deutlich einfacher – und er wird noch sicherer. Das Seminar bringt dich bewusst an deine Grenzen und schärft deine Fähigkeiten.</p>
       </div>
       <div>
+        ${kursFoto('ws-berge', '4 / 3')}
+        <div style="height:24px"></div>
         <p class="overline" style="margin-bottom:12px">Das lernst du</p>
         ${checklist([
           'Die richtige Ausrüstung für den weiten Schuss',
@@ -930,6 +935,8 @@ const PAGES = {
         <p class="lead">Als Büchsenmachermeister fertigt er Waffenteile für Luxuswaffen. Er kennt also nicht nur den Schuss, sondern auch die Waffe bis ins Detail.</p>
       </div>
       <div>
+        ${kursFoto('ws-podium', '3 / 2')}
+        <div style="height:24px"></div>
         ${checklist([
           'Mehrfacher Meister im Long-Range-Schießen',
           'International aktiv: USA, Osteuropa, Italien, Frankreich',
@@ -1078,6 +1085,9 @@ const ALT = {
   'm-westen': 'Zwei Meutehunde in Sauenschutzwesten Gleißner bei einer Pause',
   'm-schnee': 'Die Meute stöbert im verschneiten Kahlschlag, dahinter ein Hundeführer',
   'm-gruppe': 'Gleißners Meute: Hunde in Sauenschutzwesten vor dem Hundeanhänger',
+  'ws-range': 'Blick vom Schießstand in Italien über ein grünes Tal auf weit entfernte Ziele, vorne ein Stativ',
+  'ws-podium': 'Drei Long-Range-Schützen bei einer Siegerehrung von NRL Hunter Italy vor einer Sponsorenwand',
+  'ws-berge': 'Schütze in Jacke der Balistae Academy blickt über ein Bergpanorama in den Dolomiten',
   strasser: 'Handschlag zur Kooperation mit Strasser: Tobias und Kathl mit Strasser-Büchsen, davor zwei Übungshunde in Sauenschutzwesten Gleißner',
   'eh-ausruestung': 'Erste-Hilfe-Ausrüstung für Jagdhunde auf dem Tisch, davor ein Übungshund mit Warnweste',
   'eh-trage': 'Plüsch-Übungshund liegt auf einer Trage mit orangefarbener Decke',
