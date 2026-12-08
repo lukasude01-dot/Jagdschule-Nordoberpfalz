@@ -53,6 +53,12 @@ $date    = $f('date', 10);
 $place   = str_replace("\n", ' ', $f('place', 120));
 $msg     = $f('msg', 2000);
 $consent = ($_POST['consent'] ?? '') === '1';
+$ws = [];
+foreach (['waffe' => 'Waffe', 'kaliber' => 'Kaliber', 'lauf' => 'Lauflänge', 'muni' => 'Munition', 'zf' => 'Zielfernrohr'] as $k => $label) {
+  $v = str_replace("\n", ' ', $f($k, 120));
+  if ($v !== '') $ws[] = str_pad($label . ':', 14) . $v;
+}
+if (($_POST['leihwaffe'] ?? '') === '1') $ws[] = 'Leihwaffe:    gewünscht (gegen Aufpreis)';
 
 $isMail  = filter_var($contact, FILTER_VALIDATE_EMAIL) !== false;
 $isPhone = (bool)preg_match('/^[+\d][\d\s\/()-]{5,}$/', $contact);
@@ -69,6 +75,7 @@ $lines = [
 ];
 if ($date !== '')  $lines[] = 'Jagdtermin: ' . $date;
 if ($place !== '') $lines[] = 'Revier/Ort: ' . $place;
+if ($ws) { $lines[] = ''; $lines[] = 'Angaben zur Waffe:'; foreach ($ws as $w) $lines[] = $w; }
 if ($msg !== '')   { $lines[] = ''; $lines[] = 'Nachricht:'; $lines[] = $msg; }
 $lines[] = '';
 $lines[] = 'Datenschutzhinweis bestätigt: ja';
