@@ -972,6 +972,13 @@ const PAGES = {
         <div class="cta-row" style="margin-top:24px">${inquiryBtn('Weitschussseminar', 'Platz anfragen')}</div>
       </div>
     </div></section>
+    <section class="section"><div class="wrap">
+      <div class="card" style="max-width:860px">
+        <span class="h3">GF Guns &amp; Goods</span>
+        <p>Das Weitschussseminar ist ein Seminar von Fabian Grasser. Mehr über Fabian, seine Custom-Langwaffen für Long Range und Jagd und seine weiteren Schießseminare findest du auf seiner Website.</p>
+        <div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="https://www.gf-gunsgoods.de/" target="_blank" rel="noopener">Zu gf-gunsgoods.de</a></div>
+      </div>
+    </div></section>
     ${ctaFinal('Weitschussseminar', 'Nur 8 Plätze. Sicher dir deinen.', 'Ruf Tobias an oder schick deine Anfrage mit den Daten zu deiner Waffe. Er meldet sich persönlich bei dir.')}`,
   },
 
