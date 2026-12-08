@@ -883,7 +883,7 @@ const PAGES = {
           <div class="card card-wide"><span class="h3">Jagdaufseher-Lehrgang</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">499 €</p><p>5 Tage Theorie online, 1 Praxistag mit Prüfung im Revier – inklusive Verbissgutachten mit einem Berufsjäger.</p><div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="#jagdaufseher">Zum Lehrgang</a></div></div>
           <div class="card card-media card-media-rev">${kursFoto('fallenjagd-ausbilder', '4 / 3')}<div class="card-media-body"><span class="h3">Fallenkurs</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">150 €</p><p>Fallenjagd praxisnah mit allen gängigen Fallenarten in unseren Lehrrevieren – bei Tobias, Ausbilder für die Fallenjagd. Nur als Einzelunterricht.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Fallenkurs', 'Anfragen', 'btn-ghost')}</div></div></div>
           <div class="card card-wide"><span class="h3">Einzelunterricht</span><p>Du bestimmst Inhalt, Tempo und Termin – ob Aufbrechen, Revierarbeit, Hundearbeit, Schießen oder Prüfungsvorbereitung. Komplett individuell gestaltbar.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Einzelunterricht', 'Anfragen', 'btn-ghost')}</div></div>
-          <div class="card card-wide"><span class="h3">Weitschussseminar</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">1.499 €</p><p>Long Range für Jäger mit Schießtrainer Fabian Krasser: Theorie und Praxis am 20. Februar, Training auf 200 bis 300 m am 20. März, Final Cut in Italien am 24. April – auf über 1.000 m.</p><div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="#weitschussseminar">Zum Seminar</a></div></div>
+          <div class="card card-wide"><span class="h3">Weitschussseminar</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">1.499 €</p><p>Long Range für Jäger mit Schießtrainer Fabian Grasser: Theorie und Praxis am 20. Februar, Training auf 200 bis 300 m am 20. März, Final Cut in Italien am 24. April – auf über 1.000 m.</p><div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="#weitschussseminar">Zum Seminar</a></div></div>
           <div class="card card-media">${kursFoto('falkner-harris', '4 / 3')}<div class="card-media-body"><span class="h3">Falknerkurs</span><p>Mit Greifvögeln in der Falknerei im Greifvogelpark Katharinenberg in Wunsiedel – und mit Tobias, der die Sachkunde für Greifvögel hat, sowie Jonas, der die Falknerprüfung abgelegt hat.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Falknerkurs', 'Anfragen', 'btn-ghost')}</div></div></div>
       </div>
     </div></section>
@@ -891,9 +891,9 @@ const PAGES = {
   },
 
   weitschussseminar: {
-    title: 'Weitschussseminar', desc: 'Weitschussseminar für Jäger mit Schießtrainer Fabian Krasser: Theorie und Praxis am 20. Februar 2027, Training auf 200–300 m am 20. März, Final Cut in Italien auf über 1.000 m am 24. April. Paketpreis 1.499 €.', topic: 'Weitschussseminar',
+    title: 'Weitschussseminar', desc: 'Weitschussseminar für Jäger mit Schießtrainer Fabian Grasser: Theorie und Praxis am 20. Februar 2027, Training auf 200–300 m am 20. März, Final Cut in Italien auf über 1.000 m am 24. April. Paketpreis 1.499 €.', topic: 'Weitschussseminar',
     render: () => `
-    ${pageHero({ title: 'Weitschussseminar. Der erste Schuss muss sitzen.', lead: 'Long Range für Jäger – mit Schießtrainer Fabian Krasser und der Jagdschule Nordoberpfalz. In drei Terminen von der Ballistik bis zum Final Cut in Italien auf über 1.000 Meter.', topic: 'Weitschussseminar', cta: 'Platz anfragen' })}
+    ${pageHero({ title: 'Weitschussseminar. Der erste Schuss muss sitzen.', lead: 'Long Range für Jäger – mit Schießtrainer Fabian Grasser und der Jagdschule Nordoberpfalz. In drei Terminen von der Ballistik bis zum Final Cut in Italien auf über 1.000 Meter.', topic: 'Weitschussseminar', cta: 'Platz anfragen' })}
 
     <section class="section"><div class="wrap grid grid-2" style="gap:var(--space-6); align-items:start">
       <div>
@@ -925,7 +925,7 @@ const PAGES = {
 
     <section class="section"><div class="wrap grid grid-2" style="gap:var(--space-6); align-items:start">
       <div>
-        ${sectionHead('Schießtrainer', 'Fabian Krasser.')}
+        ${sectionHead('Schießtrainer', 'Fabian Grasser.')}
         <p class="lead" style="margin-bottom:16px">Fabian ist mehrfacher Meister im Long-Range-Schießen und hat in seiner Disziplin so ziemlich alles gewonnen, was man gewinnen kann. Er ist international unterwegs – in den USA, in Osteuropa, Italien und Frankreich – und hat sich ganz auf das Long-Range-Schießen spezialisiert.</p>
         <p class="lead">Als Büchsenmachermeister fertigt er Waffenteile für Luxuswaffen. Er kennt also nicht nur den Schuss, sondern auch die Waffe bis ins Detail.</p>
       </div>
@@ -1851,7 +1851,7 @@ const MODULE = [
   { t: 'Fallenkurs', p: 'Fallenjagd praxisnah mit allen gängigen Fallenarten – bei Tobias, Ausbilder für die Fallenjagd.', facts: ['Einzelunterricht'], price: '150 €', href: '#weitere-kurse' },
   { t: 'Einzelunterricht', p: 'Inhalt, Tempo und Termin bestimmst du – komplett individuell gestaltbar.', facts: ['Nach Absprache'], href: '#weitere-kurse' },
   { t: 'Erste Hilfe am Jagdhund', p: 'Notfallversorgung im Revier, mit unserer Dozentin Susi.', facts: ['Praxisnah'], href: '#weitere-kurse' },
-  { t: 'Weitschussseminar', p: 'Long Range für Jäger mit Fabian Krasser: Theorie, zwei Trainingstage und Final Cut in Italien auf über 1.000 m.', facts: ['3 Termine', 'Eigene Waffe'], price: '1.499 €', href: '#weitschussseminar' },
+  { t: 'Weitschussseminar', p: 'Long Range für Jäger mit Fabian Grasser: Theorie, zwei Trainingstage und Final Cut in Italien auf über 1.000 m.', facts: ['3 Termine', 'Eigene Waffe'], price: '1.499 €', href: '#weitschussseminar' },
   { t: 'Falknerkurs', p: 'Greifvögel und Falknerei kennenlernen – Tobias hat die Sachkunde für Greifvögel.', facts: ['Greifvogelpark Katharinenberg'], href: '#weitere-kurse' },
 ];
 const moduleGrid = () => `<div class="module-grid">${MODULE.map(m => `
