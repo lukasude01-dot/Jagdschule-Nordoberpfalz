@@ -910,8 +910,6 @@ const PAGES = {
         <p class="lead">Beim Schuss auf ein Lebewesen zählt nur eins: Der erste Schuss muss zuverlässig tödlich sitzen. Wer auf große Distanz sicher ist, für den werden normale jagdliche Entfernungen deutlich einfacher – und er wird noch sicherer. Das Seminar bringt dich bewusst an deine Grenzen und schärft deine Fähigkeiten.</p>
       </div>
       <div>
-        ${kursFoto('ws-berge', '4 / 3')}
-        <div style="height:24px"></div>
         <p class="overline" style="margin-bottom:12px">Das lernst du</p>
         ${checklist([
           'Die richtige Ausrüstung für den weiten Schuss',
