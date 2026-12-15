@@ -174,7 +174,7 @@ const DATASETS = {
         img: '/img/team-florian.webp', imgW: 900, imgH: 1200, imgAlt: 'Florian mit Jägerhut, einer Urkunde des Deutschen Teckelklubs und seinem Jagdhund an der Leine',
         focus: 'Die gute Seele der Jagdschule',
         bio: [
-          'Florian ist – so sagt es Tobias – „ein ganz Guter“. Bei uns ist er Dozent, Schießausbilder und der Mann für die Waffenhandhabung.',
+          'Florian ist Dozent und Schießausbilder an der Jagdschule. Sein Schwerpunkt liegt auf der sicheren Waffenhandhabung – von den ersten Handgriffen bis zur Praxis auf dem Schießstand.',
           'Wenn ein neuer Hochsitz gebaut wird, hat Florian den Hut auf: Er ist unser Chef vom Hochsitzbau. Außerdem bildet er in der Fallenjagd aus und ist selbst Hundeführer.',
           'Und dann ist da noch alles, was man auf keinem Stundenplan findet: Florian ist die gute Seele der Jagdschule und kümmert sich um das ganze Drumherum, damit sich bei uns jeder wohlfühlt.',
         ],
