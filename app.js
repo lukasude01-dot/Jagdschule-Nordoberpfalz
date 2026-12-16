@@ -170,17 +170,6 @@ const DATASETS = {
         facts: ['Sportschütze mit Feuerwaffen seit über 30 Jahren', 'Jäger seit vielen Jahren', 'Jagderlaubnis in zwei Revieren im östlichen Landkreis', 'Staatlich anerkannter Prüfer für Waffensachkunde (§ 7 WaffG)', 'Waffensachkundekurse für Gehegewildbesitzer, Sportschützen und Reservisten'],
       },
       {
-        name: 'Florian', role: ['Dozent', 'Hundeführer', 'Schießausbilder', 'Waffenhandhabung', 'Chef vom Hochsitzbau', 'Fallenausbilder'],
-        img: '/img/team-florian.webp', imgW: 900, imgH: 1200, imgAlt: 'Florian mit Jägerhut, einer Urkunde des Deutschen Teckelklubs und seinem Jagdhund an der Leine',
-        focus: 'Die gute Seele der Jagdschule',
-        bio: [
-          'Florian ist Dozent und Schießausbilder an der Jagdschule. Sein Schwerpunkt liegt auf der sicheren Waffenhandhabung – von den ersten Handgriffen bis zur Praxis auf dem Schießstand.',
-          'Wenn ein neuer Hochsitz gebaut wird, hat Florian den Hut auf: Er ist unser Chef vom Hochsitzbau. Außerdem bildet er in der Fallenjagd aus und ist selbst Hundeführer.',
-          'Und dann ist da noch alles, was man auf keinem Stundenplan findet: Florian ist die gute Seele der Jagdschule und kümmert sich um das ganze Drumherum, damit sich bei uns jeder wohlfühlt.',
-        ],
-        facts: ['Dozent an der Jagdschule', 'Schießausbilder', 'Ausbilder Waffenhandhabung', 'Chef vom Hochsitzbau', 'Fallenausbilder', 'Hundeführer'],
-      },
-      {
         name: 'Johannes', role: ['Förster', 'Ausbilder Waldbau', 'Landbau', 'Haarwild', 'Federwild'], img: IMG_JOHANNES, imgW: 652, imgH: 783,
         imgAlt: 'Johannes mit einem Rehkitz im Arm auf einer Wiese',
         focus: 'Schwerpunkt Waldbau, Landbau, Haar- & Federwild',
