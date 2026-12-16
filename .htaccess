@@ -9,8 +9,8 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
 RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
 
-# Entfernte Seiten weiterleiten
-RewriteRule ^weitschussseminar/?$ /weitere-kurse/ [L,R=301]
+# Weitschussseminar liegt jetzt unter Weitere Kurse
+RewriteRule ^weitschussseminar/?$ /weitere-kurse/weitschussseminar/ [L,R=301]
 
 # Seiten ohne eigene Datei an die App übergeben (z. B. /jagdschule/revier/)
 RewriteCond %{REQUEST_FILENAME} !-f
