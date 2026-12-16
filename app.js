@@ -183,6 +183,17 @@ const DATASETS = {
         facts: ['Sportschütze seit über 40 Jahren', 'Geprüfte Standaufsicht', 'Aktiver Jagdscheininhaber', 'Seit über zehn Jahren Ausbilder für praktische Waffenhandhabung', 'Verwaltungsfachwirt'],
       },
       {
+        name: 'Thomas', role: ['Zimmerermeister','Bauleiter','Fachlehrer für Bau und Holztechnik','Jäger und Hundeführer'],
+        img: '/img/team-thomas.webp', imgW: 900, imgH: 1200, imgAlt: 'Thomas kniet im Wald neben einem Jagdhund in oranger Signalweste',
+        focus: 'Die gute Seele der Jagdschule, wenn es um Holz geht',
+        bio: [
+          'Thomas ist Zimmerermeister, Bauleiter und Fachlehrer für Bau und Holztechnik – und damit genau der Richtige, wenn es bei uns ums Drumherum geht. Ob Hochsitz, Ausbildungsrevier oder alles, was aus Holz gebaut, repariert oder neu geplant werden muss: Thomas packt an und sorgt dafür, dass es solide steht.',
+          'Als Jäger und Hundeführer weiß er, worauf es draußen ankommt – und warum eine sichere Reviereinrichtung kein Nebenthema ist.',
+          'Für uns ist Thomas die gute Seele im Hintergrund: Er kümmert sich, ohne dass man lange fragen muss. Auf ihn ist Verlass.',
+        ],
+        facts: ['Zimmerermeister','Bauleiter','Fachlehrer für Bau und Holztechnik','Jäger und Hundeführer'],
+      },
+      {
         name: 'Johannes', role: ['Förster', 'Ausbilder Waldbau', 'Landbau', 'Haarwild', 'Federwild'], img: IMG_JOHANNES, imgW: 652, imgH: 783,
         imgAlt: 'Johannes mit einem Rehkitz im Arm auf einer Wiese',
         focus: 'Schwerpunkt Waldbau, Landbau, Haar- & Federwild',
