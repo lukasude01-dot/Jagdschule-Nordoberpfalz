@@ -170,6 +170,17 @@ const DATASETS = {
         facts: ['Sportschütze mit Feuerwaffen seit über 30 Jahren', 'Jäger seit vielen Jahren', 'Jagderlaubnis in zwei Revieren im östlichen Landkreis', 'Staatlich anerkannter Prüfer für Waffensachkunde (§ 7 WaffG)', 'Waffensachkundekurse für Gehegewildbesitzer, Sportschützen und Reservisten'],
       },
       {
+        name: 'Alex', role: ['Ausbilder Waffenhandhabung', 'Sportschütze', 'Geprüfte Standaufsicht', 'Jäger'],
+        img: '/img/team-alex.webp', imgW: 900, imgH: 1200, imgAlt: 'Alex in grüner Trachtenjacke mit Hirschhornknöpfen',
+        focus: 'Dein Experte für Sicherheit, Präzision und Waffenhandhabung',
+        bio: [
+          'Wenn es um den sicheren Umgang mit der Waffe und die genauen Vorgaben der Waffenhandhabung geht, bist du bei Alex in den allerbesten Händen. Als Verwaltungsfachwirt hat er ein geschultes Auge fürs Detail. Er liest den Prüfungsleitfaden nicht nur, er kennt ihn bis ins Kleinste, und sorgt dafür, dass dich in der Prüfung keine bösen Überraschungen erwarten.',
+          'Auf dem Schießstand bringt Alex einen enormen Erfahrungsschatz mit: Seit über 40 Jahren ist er Sportschütze; ebenso geprüfte Standaufsicht. Seine Leidenschaft für die Jagd begleitet ihn selbst seit längerer Zeit als aktiver Jagdscheininhaber. Seit über zehn Jahren gibt er sein Wissen als Ausbilder für die praktische Waffenhandhabung weiter.',
+          'Mit viel Ruhe, Geduld und einer großen Portion Praxisnähe nimmt Alex dir jede Unsicherheit an der Waffe – damit du nicht nur die Prüfung souverän meisterst, sondern auch später im Revier verantwortungsbewusst unterwegs bist.',
+        ],
+        facts: ['Sportschütze seit über 40 Jahren', 'Geprüfte Standaufsicht', 'Aktiver Jagdscheininhaber', 'Seit über zehn Jahren Ausbilder für praktische Waffenhandhabung', 'Verwaltungsfachwirt'],
+      },
+      {
         name: 'Johannes', role: ['Förster', 'Ausbilder Waldbau', 'Landbau', 'Haarwild', 'Federwild'], img: IMG_JOHANNES, imgW: 652, imgH: 783,
         imgAlt: 'Johannes mit einem Rehkitz im Arm auf einer Wiese',
         focus: 'Schwerpunkt Waldbau, Landbau, Haar- & Federwild',
