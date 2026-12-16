@@ -10,7 +10,8 @@ const TEL = 'tel:+491751582733';
 
 const NAV = [
   ['jagdschein', 'Dein Weg zur Jagd'], ['jagdschule', 'Jagdschule'], ['hundemeute', 'Hundemeute'],
-  ['hundeausbildung', 'Hundeausbildung'], ['jagdaufseher', 'Jagdaufseher'], ['weitere-kurse', 'Weitere Kurse'],
+  ['hundeausbildung', 'Hundeausbildung'], ['jagdaufseher', 'Jagdaufseher'], ['weitere-kurse', 'Weitere Kurse'], ['partner', 'Partner'],
+  ['https://www.sauenschutzwesten-gleissner.com', 'Sauenschutzwesten'],
 ];
 const SCHOOL = [
   ['jagdschule', 'Überblick'], ['jagdschule/revier', 'Das Revier'], ['team', 'Team'], ['module', 'Module'],
@@ -1001,6 +1002,40 @@ const PAGES = {
       </div>
     </div></section>
     ${ctaFinal('Erste Hilfe am Hund', 'Fragen zu unseren Kursen?')}`,
+  },
+
+  partner: {
+    title: 'Unsere Partner', desc: 'Die Partner der Jagdschule Nordoberpfalz: STRASSER Jagdwaffen, DD Optics, Heck-Pack und Lukas Ude für Marketing und Online-Auftritt.', topic: 'Jagdkurs (Jagdschein)',
+    render: () => `
+    <section class="page-hero"><span class="tri tri-tr" aria-hidden="true"></span><div class="wrap">
+      <h1 class="h1">Unsere Partner.</h1>
+      <p class="lead">Gute Ausbildung braucht gute Ausrüstung und Leute, auf die man sich verlassen kann. Mit diesen Partnern arbeiten wir zusammen.</p>
+    </div></section>
+    <section class="section"><div class="wrap">
+      <div class="grid grid-2" style="gap:var(--space-5); align-items:stretch">
+        <div class="card card-media">${kursFoto('strasser', '4 / 3')}<div class="card-media-body">
+          <span class="h3">STRASSER Jagdwaffen</span>
+          <p>Jagd- und Sportgewehre, gefertigt in Österreich – bekannt vor allem für ihre Geradezugrepetierer.</p>
+          <div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="https://www.hms-strasser.com/de/modelle.htm" target="_blank" rel="noopener">Zu den Modellen</a></div>
+        </div></div>
+        <div class="card card-media">${kursFoto('ddoptics', '4 / 3')}<div class="card-media-body">
+          <span class="h3">DD Optics</span>
+          <p>Ferngläser, Zielfernrohre, Spektive und Wärmebildgeräte für Jagd und Naturbeobachtung. Ferngläser von DD Optics bekommst du auch direkt bei Tobias.</p>
+          <div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="https://www.ddoptics.de/" target="_blank" rel="noopener">Zu ddoptics.de</a></div>
+        </div></div>
+        <div class="card"><div class="card-media-body">
+          <span class="h3">Heck-Pack</span>
+          <p>Hecktransportsysteme für Jagd und Freizeit – für den sauberen, hygienischen Transport von Wild und Ausrüstung am Fahrzeug. Made in Germany.</p>
+          <div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="https://heck-pack.de/" target="_blank" rel="noopener">Zu heck-pack.de</a></div>
+        </div></div>
+        <div class="card"><div class="card-media-body">
+          <span class="h3">Lukas Ude – Marketing &amp; Online-Auftritt</span>
+          <p>Lukas betreut Marketing und Online-Auftritt der Jagdschule Nordoberpfalz: von dieser Website bis zum Content auf Instagram.</p>
+          <div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="https://www.marketing.lukasude.de" target="_blank" rel="noopener">Zu marketing.lukasude.de</a></div>
+        </div></div>
+      </div>
+    </div></section>
+    ${ctaFinal('Jagdkurs (Jagdschein)', 'Fragen zur Ausbildung?')}`,
   },
 
   blog: {
@@ -2130,6 +2165,7 @@ function navHtml(route, mobile) {
   const CHEV = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
   let html = NAV.map(([k, label]) => {
     if (k === 'jagdschule' && !mobile) return `<div class="nav-drop" data-drop><button type="button" aria-expanded="false" aria-haspopup="true"${page.school ? ' data-current' : ''}>${label}${CHEV}</button><div class="nav-drop-panel">${SCHOOL.map(([sk, sl]) => `<a href="#${sk}"${sk === cur ? ' aria-current="page"' : ''}>${sl}</a>`).join('')}</div></div>`;
+    if (k.startsWith('http')) return `<a href="${k}" target="_blank" rel="noopener">${label}</a>`;
     let out = `<a href="#${k}"${active(k)}>${label}</a>`;
     if (mobile && k === 'jagdschule') out += SCHOOL.slice(1).map(([sk, sl]) => `<a class="sub" href="#${sk}"${sk === cur ? ' aria-current="page"' : ''}>${sl}</a>`).join('');
     return out;

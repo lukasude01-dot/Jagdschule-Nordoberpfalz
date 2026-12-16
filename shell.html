@@ -159,10 +159,10 @@ img, svg { display: block; }
 .nav a { padding: 8px 8px; font-size: 16px; text-decoration: none; color: var(--ink-muted); white-space: nowrap; transition: color 150ms ease; }
 .nav a[aria-current="page"] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--jagdgruen); }
 @media (hover: hover) and (pointer: fine) { .nav a:hover { color: var(--ink); } }
-.nav .btn { margin-left: 10px; min-height: 40px; padding: 0 18px; font-size: 16px; color: var(--on-brand); }
+.nav .btn { white-space: nowrap; margin-left: 10px; min-height: 40px; padding: 0 18px; font-size: 16px; color: var(--on-brand); }
 .menu-btn { display: none; width: 44px; height: 44px; border-radius: var(--radius-sm); border: 0; background: transparent; box-shadow: inset 0 0 0 1px var(--line); color: var(--ink); cursor: pointer; align-items: center; justify-content: center; transition: transform 160ms var(--ease-out); }
 .menu-btn:active { transform: scale(0.95); }
-@media (max-width: 1240px) {
+@media (max-width: 1420px) {
   .nav { display: none; }
   .menu-btn { display: inline-flex; }
 }
@@ -910,6 +910,7 @@ section[id], div[id="danach"] { scroll-margin-top: calc(var(--header-h) + 16px);
       <div><h4>Mehr</h4><ul>
         <li><a href="#hundemeute">Hundemeute</a></li><li><a href="#module">Alle Module</a></li><li><a href="#anfrage">Anfrage</a></li><li><a href="#impressum">Impressum</a></li><li><a href="#datenschutz">Datenschutz</a></li></ul></div>
       <div><h4>Partner</h4><ul>
+        <li><a href="#partner">Alle Partner</a></li>
         <li><a href="https://www.hms-strasser.com/de/modelle.htm" target="_blank" rel="noopener">STRASSER Jagdwaffen</a></li><li><a href="https://www.ddoptics.de/" target="_blank" rel="noopener">DD Optics</a></li><li><a href="https://heck-pack.de/" target="_blank" rel="noopener">Heck-Pack</a></li></ul></div>
     </div>
     <div class="footer-bottom"><span>© Jagdschule Nordoberpfalz · Website made by <a href="https://www.marketing.lukasude.de" target="_blank" rel="noopener">Lukas Ude</a></span><span><a href="#impressum">Impressum</a> · <a href="#datenschutz">Datenschutz</a></span></div>
@@ -936,6 +937,6 @@ section[id], div[id="danach"] { scroll-margin-top: calc(var(--header-h) + 16px);
   <div class="sheet-body" data-sheet-body></div>
 </aside>
 
-<script src="/app.js?v=b43a352a"></script>
+<script src="/app.js?v=2cf1842c"></script>
 </body>
 </html>

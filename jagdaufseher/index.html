@@ -159,10 +159,10 @@ img, svg { display: block; }
 .nav a { padding: 8px 8px; font-size: 16px; text-decoration: none; color: var(--ink-muted); white-space: nowrap; transition: color 150ms ease; }
 .nav a[aria-current="page"] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--jagdgruen); }
 @media (hover: hover) and (pointer: fine) { .nav a:hover { color: var(--ink); } }
-.nav .btn { margin-left: 10px; min-height: 40px; padding: 0 18px; font-size: 16px; color: var(--on-brand); }
+.nav .btn { white-space: nowrap; margin-left: 10px; min-height: 40px; padding: 0 18px; font-size: 16px; color: var(--on-brand); }
 .menu-btn { display: none; width: 44px; height: 44px; border-radius: var(--radius-sm); border: 0; background: transparent; box-shadow: inset 0 0 0 1px var(--line); color: var(--ink); cursor: pointer; align-items: center; justify-content: center; transition: transform 160ms var(--ease-out); }
 .menu-btn:active { transform: scale(0.95); }
-@media (max-width: 1240px) {
+@media (max-width: 1420px) {
   .nav { display: none; }
   .menu-btn { display: inline-flex; }
 }
@@ -873,7 +873,7 @@ section[id], div[id="danach"] { scroll-margin-top: calc(var(--header-h) + 16px);
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="/" aria-label="Jagdschule Nordoberpfalz – Startseite"><img class="brand-logo" data-logo alt="" width="379" height="415"><span class="brand-text"><b>Jagdschule</b><span>Nordoberpfalz</span></span></a>
-    <nav class="nav" aria-label="Hauptnavigation" data-nav><a href="/jagdschein/">Dein Weg zur Jagd</a><div class="nav-drop" data-drop=""><button type="button" aria-expanded="false" aria-haspopup="true">Jagdschule<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button><div class="nav-drop-panel"><a href="/jagdschule/">Überblick</a><a href="/jagdschule/revier/">Das Revier</a><a href="/team/">Team</a><a href="/module/">Module</a></div></div><a href="/hundemeute/">Hundemeute</a><a href="/hundeausbildung/">Hundeausbildung</a><a href="/jagdaufseher/" aria-current="page">Jagdaufseher</a><a href="/weitere-kurse/">Weitere Kurse</a><a class="nav-call" href="tel:+491751582733" aria-label="Tobias anrufen: 0175 / 1582733"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg><span>0175 / 1582733</span></a><button class="btn btn-brand" type="button" data-inquiry-current="">Rückruf anfragen</button></nav>
+    <nav class="nav" aria-label="Hauptnavigation" data-nav><a href="/jagdschein/">Dein Weg zur Jagd</a><div class="nav-drop" data-drop=""><button type="button" aria-expanded="false" aria-haspopup="true">Jagdschule<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button><div class="nav-drop-panel"><a href="/jagdschule/">Überblick</a><a href="/jagdschule/revier/">Das Revier</a><a href="/team/">Team</a><a href="/module/">Module</a></div></div><a href="/hundemeute/">Hundemeute</a><a href="/hundeausbildung/">Hundeausbildung</a><a href="/jagdaufseher/" aria-current="page">Jagdaufseher</a><a href="/weitere-kurse/">Weitere Kurse</a><a href="/partner/">Partner</a><a href="https://www.sauenschutzwesten-gleissner.com" target="_blank" rel="noopener">Sauenschutzwesten</a><a class="nav-call" href="tel:+491751582733" aria-label="Tobias anrufen: 0175 / 1582733"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg><span>0175 / 1582733</span></a><button class="btn btn-brand" type="button" data-inquiry-current="">Rückruf anfragen</button></nav>
     <button class="menu-btn" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu" data-menu-open>
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
     </button>
@@ -887,7 +887,7 @@ section[id], div[id="danach"] { scroll-margin-top: calc(var(--header-h) + 16px);
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
     </button>
   </div>
-  <nav aria-label="Mobile Navigation" data-mobile-nav><a href="/jagdschein/">Dein Weg zur Jagd</a><a href="/jagdschule/">Jagdschule</a><a class="sub" href="/jagdschule/revier/">Das Revier</a><a class="sub" href="/team/">Team</a><a class="sub" href="/module/">Module</a><a href="/hundemeute/">Hundemeute</a><a href="/hundeausbildung/">Hundeausbildung</a><a href="/jagdaufseher/" aria-current="page">Jagdaufseher</a><a href="/weitere-kurse/">Weitere Kurse</a></nav>
+  <nav aria-label="Mobile Navigation" data-mobile-nav><a href="/jagdschein/">Dein Weg zur Jagd</a><a href="/jagdschule/">Jagdschule</a><a class="sub" href="/jagdschule/revier/">Das Revier</a><a class="sub" href="/team/">Team</a><a class="sub" href="/module/">Module</a><a href="/hundemeute/">Hundemeute</a><a href="/hundeausbildung/">Hundeausbildung</a><a href="/jagdaufseher/" aria-current="page">Jagdaufseher</a><a href="/weitere-kurse/">Weitere Kurse</a><a href="/partner/">Partner</a><a href="https://www.sauenschutzwesten-gleissner.com" target="_blank" rel="noopener">Sauenschutzwesten</a></nav>
   <div class="mobile-menu-foot">
     <button class="btn btn-brand btn-block" type="button" data-inquiry="Jagdkurs (Jagdschein)">Kurs anfragen</button>
     <a class="btn btn-ghost btn-block" href="tel:+491751582733">Anrufen: 0175 / 1582733</a>
@@ -1048,6 +1048,7 @@ section[id], div[id="danach"] { scroll-margin-top: calc(var(--header-h) + 16px);
       <div><h4>Mehr</h4><ul>
         <li><a href="/hundemeute/">Hundemeute</a></li><li><a href="/module/">Alle Module</a></li><li><a href="/anfrage/">Anfrage</a></li><li><a href="/impressum/">Impressum</a></li><li><a href="/datenschutz/">Datenschutz</a></li></ul></div>
       <div><h4>Partner</h4><ul>
+        <li><a href="/partner/">Alle Partner</a></li>
         <li><a href="https://www.hms-strasser.com/de/modelle.htm" target="_blank" rel="noopener">STRASSER Jagdwaffen</a></li><li><a href="https://www.ddoptics.de/" target="_blank" rel="noopener">DD Optics</a></li><li><a href="https://heck-pack.de/" target="_blank" rel="noopener">Heck-Pack</a></li></ul></div>
     </div>
     <div class="footer-bottom"><span>© Jagdschule Nordoberpfalz · Website made by <a href="https://www.marketing.lukasude.de" target="_blank" rel="noopener">Lukas Ude</a></span><span><a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a></span></div>
@@ -1074,6 +1075,6 @@ section[id], div[id="danach"] { scroll-margin-top: calc(var(--header-h) + 16px);
   <div class="sheet-body" data-sheet-body></div>
 </aside>
 
-<script src="/app.js?v=b43a352a"></script>
+<script src="/app.js?v=2cf1842c"></script>
 </body>
 </html>
