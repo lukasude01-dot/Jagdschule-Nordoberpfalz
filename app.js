@@ -194,8 +194,8 @@ const DATASETS = {
         facts: ['Zimmerermeister','Bauleiter','Fachlehrer für Bau und Holztechnik','Jäger und Hundeführer'],
       },
       {
-        name: 'Johannes', role: ['Förster', 'Ausbilder Waldbau', 'Landbau', 'Haarwild', 'Federwild'], img: IMG_JOHANNES, imgW: 652, imgH: 783,
-        imgAlt: 'Johannes mit einem Rehkitz im Arm auf einer Wiese',
+        name: 'Johannes', role: ['Förster', 'Ausbilder Waldbau', 'Landbau', 'Haarwild', 'Federwild'], img: '/img/team-johannes.webp', imgW: 900, imgH: 1200,
+        imgAlt: 'Johannes kniet nachts neben einem erlegten Rothirsch am Waldweg',
         focus: 'Schwerpunkt Waldbau, Landbau, Haar- & Federwild',
         bio: [
           'Johannes ist Förster – und damit jeden Tag dort, wo Jagd und Waldbau zusammenkommen. „Von und mit der Natur leben“: So beschreibt er selbst, was ihn antreibt. Seine Verbundenheit zur Natur und seine Liebe zur Jagd kann er in seinem Beruf voll ausleben.',
