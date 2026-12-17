@@ -894,6 +894,19 @@ const PAGES = {
     </div></section>
     <section class="section band"><div class="wrap">
       ${sectionHead('Aus der Region, für die Region', 'Hilfe mit kurzen Wegen.', 'Eine Nachsuche duldet keinen Aufschub. Darum setzt die Jagdschule Nordoberpfalz auf Gespanne direkt aus der Region: Hundeführer, die das Gelände kennen, schnell vor Ort sind und mit ihren Hunden regelmäßig auf der Fährte arbeiten. So bleibt kein Jäger mit einem kranken Stück allein – und kein Stück unversorgt.')}
+      <div class="grid grid-2 gespann-grid" style="margin-top:var(--space-5)">
+        <div class="card card-media"><img src="/img/gespann-florian-helgert.webp" width="814" height="597" alt="Florian Helgert kniet im Wald neben seinem Nachsuchenhund" loading="lazy" decoding="async" style="width:100%; height:auto; aspect-ratio:814/597; object-fit:cover; border-radius:var(--radius-sm)"><div class="card-media-body">
+          <p class="overline">Nachsuchengespann</p>
+          <span class="h3">Florian Helgert</span>
+          <p>Mit „Aika von Wurmsgefäll“</p>
+          <div style="margin-top:auto; padding-top:16px"><a class="btn btn-brand" href="tel:+4915154636011">0151 / 54636011 anrufen</a></div>
+        </div></div>
+        <div class="card card-media"><img src="/img/gespann-simon-heiser.webp" width="814" height="626" alt="Simon Heiser sitzt im Wald mit seinem Schweißhund an der Leine" loading="lazy" decoding="async" style="width:100%; height:auto; aspect-ratio:814/626; object-fit:cover; border-radius:var(--radius-sm)"><div class="card-media-body">
+          <p class="overline">Nachsuchengespann</p>
+          <span class="h3">Simon Heiser</span>
+          <div style="margin-top:auto; padding-top:16px"><a class="btn btn-brand" href="tel:+491721377419">0172 / 1377419 anrufen</a></div>
+        </div></div>
+      </div>
     </div></section>
     ${ctaFinal('Nachsuche', 'Nachsuche nötig?', 'Ruf Tobias an – er stellt den Kontakt zu einem Gespann aus der Region her.')}`,
   },
