@@ -1039,7 +1039,7 @@ const PAGES = {
   },
 
   partner: {
-    title: 'Unsere Partner', desc: 'Die Partner der Jagdschule Nordoberpfalz: STRASSER Jagdwaffen, DD Optics, Heck-Pack, Wildpark Waldhaus Mehlmeisel, Greifvogelpark Katharinenberg, Susi (Physiotherapie) und Lukas Ude.', topic: 'Jagdkurs (Jagdschein)',
+    title: 'Unsere Partner', desc: 'Die Partner der Jagdschule Nordoberpfalz: STRASSER Jagdwaffen, DD Optics, Heck-Pack, Schieß-Zentrum Bayern, Wildpark Waldhaus Mehlmeisel, Greifvogelpark Katharinenberg, Susi (Physiotherapie) und Lukas Ude.', topic: 'Jagdkurs (Jagdschein)',
     render: () => `
     <section class="page-hero"><span class="tri tri-tr" aria-hidden="true"></span><div class="wrap">
       <h1 class="h1">Unsere Partner.</h1>
@@ -1061,6 +1061,11 @@ const PAGES = {
           <span class="h3">Heck-Pack</span>
           <p>Hecktransportsysteme für Jagd und Freizeit – für den sauberen, hygienischen Transport von Wild und Ausrüstung am Fahrzeug. Made in Germany.</p>
           <div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="https://heck-pack.de/" target="_blank" rel="noopener">Zu heck-pack.de</a></div>
+        </div>
+        <div class="card partner-card"><a class="partner-logo" href="https://www.schiesszentrum-bayern.de/" target="_blank" rel="noopener" aria-label="Schieß-Zentrum Bayern – Website öffnen"><img src="/img/partner-schiesszentrum.webp" alt="Logo Schieß-Zentrum Bayern" loading="lazy" decoding="async"></a>
+          <span class="h3">Schieß-Zentrum Bayern</span>
+          <p>Schießkino, 100-m-Schießstand, Waffengeschäft mit Werkstatt und Schulungsraum in Luhe-Wildenau.</p>
+          <div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="https://www.schiesszentrum-bayern.de/" target="_blank" rel="noopener">Zum Schieß-Zentrum</a></div>
         </div>
         <div class="card partner-card"><a class="partner-logo" href="https://www.waldhaus-mehlmeisel.de/" target="_blank" rel="noopener" aria-label="Wildpark Waldhaus Mehlmeisel – Website öffnen"><img src="/img/partner-wildpark.webp" alt="Logo Wildpark Waldhaus Mehlmeisel" loading="lazy" decoding="async"></a>
           <span class="h3">Wildpark Waldhaus Mehlmeisel</span>
