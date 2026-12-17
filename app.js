@@ -901,7 +901,7 @@ const PAGES = {
           <p>Mit „Aika von Wurmsgefäll“</p>
           <div style="margin-top:auto; padding-top:16px"><a class="btn btn-brand" href="tel:+4915154636011">0151 / 54636011 anrufen</a></div>
         </div></div>
-        <div class="card card-media"><img src="/img/gespann-simon-heiser.webp" width="814" height="626" alt="Simon Heiser sitzt im Wald mit seinem Schweißhund an der Leine" loading="lazy" decoding="async" style="width:100%; height:auto; aspect-ratio:814/626; object-fit:cover; border-radius:var(--radius-sm)"><div class="card-media-body">
+        <div class="card card-media"><img src="/img/gespann-simon-heiser.webp?v=2" width="814" height="626" alt="Simon Heiser kniet im Herbstwald neben einer erlegten Sau, sein Schweißhund in Signalweste daneben" loading="lazy" decoding="async" style="width:100%; height:auto; aspect-ratio:814/626; object-fit:cover; border-radius:var(--radius-sm)"><div class="card-media-body">
           <p class="overline">Nachsuchengespann</p>
           <span class="h3">Simon Heiser</span>
           <div style="margin-top:auto; padding-top:16px"><a class="btn btn-brand" href="tel:+491721377419">0172 / 1377419 anrufen</a></div>
