@@ -16,7 +16,7 @@ const NAV = [
 const SCHOOL = [
   ['jagdschule', 'Überblick'], ['jagdschule/revier', 'Das Revier'], ['team', 'Team'], ['module', 'Module'],
 ];
-const TOPICS = ['Jagdkurs (Jagdschein)', 'Nachsuche', 'Jagdaufseher-Lehrgang', 'Fallenkurs', 'Einzelunterricht', 'Hundemeute für Drückjagd', 'Drückjagdplanung', 'Maisjagd', 'Hundeausbildung', 'Falknerkurs', 'Weitschussseminar', 'Erste Hilfe am Hund', 'Sonstiges'];
+const TOPICS = ['Jagdkurs (Jagdschein)', 'Jagdaufseher-Lehrgang', 'Fallenkurs', 'Einzelunterricht', 'Hundemeute für Drückjagd', 'Drückjagdplanung', 'Maisjagd', 'Hundeausbildung', 'Falknerkurs', 'Weitschussseminar', 'Erste Hilfe am Hund', 'Sonstiges'];
 
 const I = {
   arrow: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>`,
@@ -883,7 +883,7 @@ const PAGES = {
   nachsuche: {
     title: 'Nachsuchengespanne', desc: 'Nachsuche ist Pflicht und gelebter Tierschutz. Die Jagdschule Nordoberpfalz unterstützt die Jäger der Region mit lokalen Nachsuchengespannen.', topic: 'Nachsuche',
     render: () => `
-    ${photoHero({ img: KURS_IMG['nachsuche'].src, pos: 'center 72%', fx: 'dust', title: 'Nachsuche ist Pflicht. Und Ehrensache.', lead: 'Mit dem Schuss endet die Verantwortung des Jägers nicht – sie beginnt dort erst richtig. Deshalb unterstützt die Jagdschule Nordoberpfalz die Jäger der Region mit eigenen, lokalen Nachsuchengespannen.', topic: 'Nachsuche', cta: 'Gespann anfragen' })}
+    ${photoHero({ img: KURS_IMG['nachsuche'].src, pos: 'center 72%', fx: 'dust', title: 'Nachsuche ist Pflicht. Und Ehrensache.', lead: 'Mit dem Schuss endet die Verantwortung des Jägers nicht – sie beginnt dort erst richtig. Deshalb unterstützt die Jagdschule Nordoberpfalz die Jäger der Region mit eigenen, lokalen Nachsuchengespannen.', topic: 'Nachsuche', actions: '<a class="btn btn-brand" href="#nachsuche/gespanne">Zu den Gespannen</a>' })}
     <section class="section"><div class="wrap" style="max-width:860px">
       <div>
         ${sectionHead('Verpflichtung', 'Waidgerechtigkeit endet nicht mit dem Schuss.')}
@@ -892,7 +892,7 @@ const PAGES = {
         <p class="lead">Und sie ist eine Frage der Haltung. Wie ernst ein Jäger sein Handwerk nimmt, zeigt sich nicht am Schuss, der sitzt, sondern an dem, der es nicht tut.</p>
       </div>
     </div></section>
-    <section class="section band"><div class="wrap">
+    <section class="section band" id="gespanne"><div class="wrap">
       ${sectionHead('Aus der Region, für die Region', 'Hilfe mit kurzen Wegen.', 'Eine Nachsuche duldet keinen Aufschub. Darum setzt die Jagdschule Nordoberpfalz auf Gespanne direkt aus der Region: Hundeführer, die das Gelände kennen, schnell vor Ort sind und mit ihren Hunden regelmäßig auf der Fährte arbeiten. So bleibt kein Jäger mit einem kranken Stück allein – und kein Stück unversorgt.')}
       <div class="grid grid-2 gespann-grid" style="margin-top:var(--space-5)">
         <div class="card card-media"><img src="/img/gespann-florian-helgert.webp" width="814" height="597" alt="Florian Helgert kniet im Wald neben seinem Nachsuchenhund" loading="lazy" decoding="async" style="width:100%; height:auto; aspect-ratio:814/597; object-fit:cover; border-radius:var(--radius-sm)"><div class="card-media-body">
@@ -908,7 +908,7 @@ const PAGES = {
         </div></div>
       </div>
     </div></section>
-    ${ctaFinal('Nachsuche', 'Nachsuche nötig?', 'Ruf Tobias an – er stellt den Kontakt zu einem Gespann aus der Region her.')}`,
+`,
   },
 
   'weitere-kurse': {
@@ -1959,7 +1959,7 @@ const revierKarte = () => `
   </section>`;
 
 /* Bewegter Foto-Hero statt Video: langsamer Kamerazug, Tiefe beim Scrollen, Schnee oder Lichtteilchen */
-function photoHero({ img, pos = 'center', fx = 'dust', title, lead, topic, cta, portrait = false, cap = '', badge = '' }) {
+function photoHero({ img, pos = 'center', fx = 'dust', title, lead, topic, cta, portrait = false, cap = '', badge = '', actions = null }) {
   return `
   <section class="photo-hero${portrait ? ' is-portrait' : ''}" data-photo-hero>
     <div class="ph-img" data-parallax><img src="${img}" alt="" style="object-position:${pos}; transform-origin:${pos}" decoding="async"></div>
@@ -1969,7 +1969,7 @@ function photoHero({ img, pos = 'center', fx = 'dust', title, lead, topic, cta, 
       ${badge ? `<span class="badge ph-in" style="margin-bottom:16px">${badge}</span>` : ''}
       <h1 class="h1 ph-in">${title}</h1>
       <p class="lead ph-in" style="--delay:120ms">${lead}</p>
-      <div class="cta-row ph-in" style="--delay:220ms"><a class="btn btn-brand" href="${TEL}">${PHONE_ICON}Mit Tobias sprechen</a>${inquiryBtn(topic, cta, 'btn-ghost')}</div>
+      <div class="cta-row ph-in" style="--delay:220ms">${actions !== null ? actions : `<a class="btn btn-brand" href="${TEL}">${PHONE_ICON}Mit Tobias sprechen</a>${inquiryBtn(topic, cta, 'btn-ghost')}`}</div>
       ${cap ? `<p class="ph-cap ph-in" style="--delay:300ms">${cap}</p>` : ''}
     </div>
   </section>`;
