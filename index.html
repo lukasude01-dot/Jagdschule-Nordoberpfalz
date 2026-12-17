@@ -162,7 +162,7 @@ img, svg { display: block; }
 .nav .btn { white-space: nowrap; margin-left: 10px; min-height: 40px; padding: 0 18px; font-size: 16px; color: var(--on-brand); }
 .menu-btn { display: none; width: 44px; height: 44px; border-radius: var(--radius-sm); border: 0; background: transparent; box-shadow: inset 0 0 0 1px var(--line); color: var(--ink); cursor: pointer; align-items: center; justify-content: center; transition: transform 160ms var(--ease-out); }
 .menu-btn:active { transform: scale(0.95); }
-@media (max-width: 1420px) {
+@media (max-width: 1439px) {
   .nav { display: none; }
   .menu-btn { display: inline-flex; }
 }
@@ -454,6 +454,15 @@ section[id], div[id="danach"] { scroll-margin-top: calc(var(--header-h) + 16px);
 .offer .checklist { margin: var(--space-4) 0; }
 .offer .checklist svg { color: var(--l-gruen-text); }
 .badge .ph { color: inherit; text-decoration: underline dotted; }
+@media (max-width: 1900px) { .nav .btn { display: none; } }
+.partner-grid { align-items: stretch; }
+.partner-card { display: flex; flex-direction: column; gap: 12px; }
+.partner-logo { display: flex; align-items: center; justify-content: center; height: 170px; margin-bottom: 8px; padding: 28px; background: #f4f1ea; border-radius: var(--radius-sm); transition: transform 160ms var(--ease-out); }
+.partner-logo img { max-width: 85%; max-height: 100%; object-fit: contain; }
+.partner-logo.partner-photo { padding: 0; overflow: hidden; }
+.partner-logo.partner-photo img { width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: center 25%; }
+.partner-lu { display: inline-flex; align-items: center; gap: 14px; color: #1a1a1a; font-size: 28px; font-weight: 700; letter-spacing: .02em; }
+.partner-logo:active { transform: scale(0.98); }
 .badge { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 10px; border-radius: var(--radius-sm); font-size: 14px; font-weight: 700; background: var(--fuchs); color: var(--ink-on-fuchs); }
 
 /* Ausbilder-Profil */
@@ -873,7 +882,7 @@ section[id], div[id="danach"] { scroll-margin-top: calc(var(--header-h) + 16px);
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="/" aria-label="Jagdschule Nordoberpfalz – Startseite"><img class="brand-logo" data-logo alt="" width="379" height="415"><span class="brand-text"><b>Jagdschule</b><span>Nordoberpfalz</span></span></a>
-    <nav class="nav" aria-label="Hauptnavigation" data-nav><a href="/jagdschein/">Dein Weg zur Jagd</a><div class="nav-drop" data-drop=""><button type="button" aria-expanded="false" aria-haspopup="true">Jagdschule<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button><div class="nav-drop-panel"><a href="/jagdschule/">Überblick</a><a href="/jagdschule/revier/">Das Revier</a><a href="/team/">Team</a><a href="/module/">Module</a></div></div><a href="/hundemeute/">Hundemeute</a><a href="/hundeausbildung/">Hundeausbildung</a><a href="/jagdaufseher/">Jagdaufseher</a><a href="/weitere-kurse/">Weitere Kurse</a><a href="/partner/">Partner</a><a href="https://www.sauenschutzwesten-gleissner.com" target="_blank" rel="noopener">Sauenschutzwesten</a><a class="nav-call" href="tel:+491751582733" aria-label="Tobias anrufen: 0175 / 1582733"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg><span>0175 / 1582733</span></a><button class="btn btn-brand" type="button" data-inquiry-current="">Rückruf anfragen</button></nav>
+    <nav class="nav" aria-label="Hauptnavigation" data-nav><a href="/jagdschein/">Dein Weg zur Jagd</a><div class="nav-drop" data-drop=""><button type="button" aria-expanded="false" aria-haspopup="true">Jagdschule<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button><div class="nav-drop-panel"><a href="/jagdschule/">Überblick</a><a href="/jagdschule/revier/">Das Revier</a><a href="/team/">Team</a><a href="/module/">Module</a></div></div><a href="/hundemeute/">Hundemeute</a><a href="/hundeausbildung/">Hundeausbildung</a><a href="/nachsuche/">Nachsuchengespanne</a><a href="/weitere-kurse/">Weitere Kurse</a><a href="https://www.sauenschutzwesten-gleissner.com" target="_blank" rel="noopener">Sauenschutzwesten Gleißner</a><a href="/partner/">Partner</a><a class="nav-call" href="tel:+491751582733" aria-label="Tobias anrufen: 0175 / 1582733"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg><span>0175 / 1582733</span></a><button class="btn btn-brand" type="button" data-inquiry-current="">Rückruf anfragen</button></nav>
     <button class="menu-btn" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu" data-menu-open>
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
     </button>
@@ -887,7 +896,7 @@ section[id], div[id="danach"] { scroll-margin-top: calc(var(--header-h) + 16px);
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
     </button>
   </div>
-  <nav aria-label="Mobile Navigation" data-mobile-nav><a href="/jagdschein/">Dein Weg zur Jagd</a><a href="/jagdschule/">Jagdschule</a><a class="sub" href="/jagdschule/revier/">Das Revier</a><a class="sub" href="/team/">Team</a><a class="sub" href="/module/">Module</a><a href="/hundemeute/">Hundemeute</a><a href="/hundeausbildung/">Hundeausbildung</a><a href="/jagdaufseher/">Jagdaufseher</a><a href="/weitere-kurse/">Weitere Kurse</a><a href="/partner/">Partner</a><a href="https://www.sauenschutzwesten-gleissner.com" target="_blank" rel="noopener">Sauenschutzwesten</a></nav>
+  <nav aria-label="Mobile Navigation" data-mobile-nav><a href="/jagdschein/">Dein Weg zur Jagd</a><a href="/jagdschule/">Jagdschule</a><a class="sub" href="/jagdschule/revier/">Das Revier</a><a class="sub" href="/team/">Team</a><a class="sub" href="/module/">Module</a><a href="/hundemeute/">Hundemeute</a><a href="/hundeausbildung/">Hundeausbildung</a><a href="/nachsuche/">Nachsuchengespanne</a><a href="/weitere-kurse/">Weitere Kurse</a><a href="https://www.sauenschutzwesten-gleissner.com" target="_blank" rel="noopener">Sauenschutzwesten Gleißner</a><a href="/partner/">Partner</a></nav>
   <div class="mobile-menu-foot">
     <button class="btn btn-brand btn-block" type="button" data-inquiry="Jagdkurs (Jagdschein)">Kurs anfragen</button>
     <a class="btn btn-ghost btn-block" href="tel:+491751582733">Anrufen: 0175 / 1582733</a>
@@ -956,7 +965,7 @@ section[id], div[id="danach"] { scroll-margin-top: calc(var(--header-h) + 16px);
         <address style="margin-top:24px"><b>Tobias Gleißner</b><br>An der Trift 9<br>92705 Leuchtenberg<br><a href="tel:+491751582733"><b>0175 / 1582733</b></a><br><a href="mailto:jagdschule-Nordoberpfalz@web.de">jagdschule-Nordoberpfalz@web.de</a></address>
       </div>
       <div><h4>Ausbildung</h4><ul>
-        <li><a href="/jagdschein/">Dein Weg zur Jagd</a></li><li><a href="/jagdschule/kurs/">Jagdkurs</a></li><li><a href="/jagdaufseher/">Jagdaufseher</a></li><li><a href="/hundeausbildung/">Hundeausbildung</a></li><li><a href="/weitere-kurse/weitschussseminar/">Weitschussseminar</a></li><li><a href="/weitere-kurse/">Weitere Kurse</a></li></ul></div>
+        <li><a href="/jagdschein/">Dein Weg zur Jagd</a></li><li><a href="/jagdschule/kurs/">Jagdkurs</a></li><li><a href="/nachsuche/">Nachsuchengespanne</a></li><li><a href="/jagdaufseher/">Jagdaufseher</a></li><li><a href="/hundeausbildung/">Hundeausbildung</a></li><li><a href="/weitere-kurse/weitschussseminar/">Weitschussseminar</a></li><li><a href="/weitere-kurse/">Weitere Kurse</a></li></ul></div>
       <div><h4>Jagdschule</h4><ul>
         <li><a href="/jagdschule/">Die Jagdschule</a></li><li><a href="/jagdschule/revier/">Das Revier</a></li><li><a href="/team/">Team</a></li><li><a href="/module/">Module</a></li></ul></div>
       <div><h4>Mehr</h4><ul>
@@ -989,6 +998,6 @@ section[id], div[id="danach"] { scroll-margin-top: calc(var(--header-h) + 16px);
   <div class="sheet-body" data-sheet-body></div>
 </aside>
 
-<script src="/app.js?v=2cf1842c"></script>
+<script src="/app.js?v=2ad10734"></script>
 </body>
 </html>

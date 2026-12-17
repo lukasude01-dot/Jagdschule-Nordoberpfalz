@@ -10,13 +10,13 @@ const TEL = 'tel:+491751582733';
 
 const NAV = [
   ['jagdschein', 'Dein Weg zur Jagd'], ['jagdschule', 'Jagdschule'], ['hundemeute', 'Hundemeute'],
-  ['hundeausbildung', 'Hundeausbildung'], ['jagdaufseher', 'Jagdaufseher'], ['weitere-kurse', 'Weitere Kurse'], ['partner', 'Partner'],
-  ['https://www.sauenschutzwesten-gleissner.com', 'Sauenschutzwesten'],
+  ['hundeausbildung', 'Hundeausbildung'], ['nachsuche', 'Nachsuchengespanne'], ['weitere-kurse', 'Weitere Kurse'],
+  ['https://www.sauenschutzwesten-gleissner.com', 'Sauenschutzwesten Gleißner'], ['partner', 'Partner'],
 ];
 const SCHOOL = [
   ['jagdschule', 'Überblick'], ['jagdschule/revier', 'Das Revier'], ['team', 'Team'], ['module', 'Module'],
 ];
-const TOPICS = ['Jagdkurs (Jagdschein)', 'Jagdaufseher-Lehrgang', 'Fallenkurs', 'Einzelunterricht', 'Hundemeute für Drückjagd', 'Drückjagdplanung', 'Maisjagd', 'Hundeausbildung', 'Falknerkurs', 'Weitschussseminar', 'Erste Hilfe am Hund', 'Sonstiges'];
+const TOPICS = ['Jagdkurs (Jagdschein)', 'Nachsuche', 'Jagdaufseher-Lehrgang', 'Fallenkurs', 'Einzelunterricht', 'Hundemeute für Drückjagd', 'Drückjagdplanung', 'Maisjagd', 'Hundeausbildung', 'Falknerkurs', 'Weitschussseminar', 'Erste Hilfe am Hund', 'Sonstiges'];
 
 const I = {
   arrow: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>`,
@@ -215,12 +215,13 @@ const DATASETS = {
         facts: ['Jäger seit über 25 Jahren', 'Hundeführer seit über 25 Jahren', 'Polizeibeamter', 'Unterricht in den Rechtsfächern'],
       },
       {
-        name: 'Susi', role: ['Jägerin', 'Wildbrethygiene', 'Wildkrankheiten & Erste Hilfe am Jagdhund'], img: IMG_SUSI, imgW: 594, imgH: 759,
+        name: 'Susi', role: ['Jägerin', 'Wildbrethygiene', 'Wildkrankheiten & Erste Hilfe am Jagdhund', 'Physiotherapie'], img: IMG_SUSI, imgW: 594, imgH: 759,
         imgAlt: 'Susi im Wald mit Büchse, Fernglas und ihrem Jagdhund',
         focus: 'Schwerpunkt Wildbrethygiene & Wildkrankheiten',
         bio: [
           'Susi ist in einer Metzgerei aufgewachsen, arbeitet heute in einer Tierarztpraxis und ist selbst Jägerin aus Leidenschaft. Bei uns unterrichtet sie Wildbrethygiene und Wildkrankheiten – praxisnah und mit dem Anspruch, unsere Jagdscheinanwärter verantwortungsvoll auszubilden.',
           'Bei ihr wird nicht nur auf dem Papier gelernt: An einer eigens vorbereiteten Station untersuchen die Jagdscheinanwärter echte Wildorgane, ordnen sie zu und beurteilen, ob sie für den menschlichen Verzehr bedenklich oder unbedenklich sind. Außerdem leitet sie unseren Erste-Hilfe-Kurs für Jagdhunde. Für Susi gehört zur Jagd nicht nur das Handwerk, sondern vor allem Verantwortung und Wissen. Genau das gibt sie weiter.',
+          'Außerdem macht Susi die Physiotherapie für unsere Hundemeute – und bietet Physiotherapie auch darüber hinaus an.',
         ],
         factsTitle: 'Was ihr besonders am Herzen liegt',
         facts: ['Sichere und hochwertige Lebensmittel aus Wildbret', 'Schutz des Menschen vor Zoonosen – Krankheiten, die vom Tier übertragen werden', 'Die Gesundheit unserer Jagdhunde, der wichtigsten Helfer im Revier', 'Wildkrankheiten früh erkennen, um Seuchen und Tierleid zu verhindern'],
@@ -674,7 +675,7 @@ const PAGES = {
   jagdaufseher: {
     title: 'Jagdaufseher-Lehrgang', desc: 'Jagdaufseher-Lehrgang: 5 Tage online, 1 Praxistag mit Prüfung, inklusive Verbissgutachten mit einem Berufsjäger. 499 €.', topic: 'Jagdaufseher-Lehrgang',
     render: () => `
-    ${photoHero({ img: IMG_JAGDAUFSEHER, pos: 'center 40%', fx: 'dust', title: 'Ausbildung zum bestätigten Jagdaufseher.', lead: '5 Tage Theorie online, dazu ein Praxistag mit Prüfung bei uns im Revier. So erfüllst du die fachlichen Anforderungen für die Bestätigung durch die Jagdbehörde – mit nur einem Tag vor Ort. Inklusive Verbissgutachten mit einem Berufsjäger.', topic: 'Jagdaufseher-Lehrgang', cta: 'Lehrgang anfragen' })}
+    ${photoHero({ img: IMG_JAGDAUFSEHER, pos: 'center 40%', fx: 'dust', badge: 'Ausgebucht · Voranmeldung für den Herbst möglich', title: 'Ausbildung zum bestätigten Jagdaufseher.', lead: '5 Tage Theorie online, dazu ein Praxistag mit Prüfung bei uns im Revier. So erfüllst du die fachlichen Anforderungen für die Bestätigung durch die Jagdbehörde – mit nur einem Tag vor Ort. Inklusive Verbissgutachten mit einem Berufsjäger.', topic: 'Jagdaufseher-Lehrgang', cta: 'Für den Herbst voranmelden' })}
 
     <section class="section"><div class="wrap grid grid-2" style="gap:var(--space-6); align-items:center">
       <div class="profile-photo"><img src="${IMG_JAGDAUFSEHER}" alt="Schild „Amtlich bestätigter Jagdaufseher“ mit Hirschgeweih auf bayerischen Rauten" width="884" height="1100" loading="lazy" decoding="async"></div>
@@ -762,7 +763,7 @@ const PAGES = {
         <p class="lead" style="margin-top:12px">Im Lehrgang lernst du, wie diese Verbissgutachten funktionieren – und zwar nicht nur theoretisch: An verschiedenen Weisergattern siehst du im direkten Vergleich von gezäunter und ungezäunter Fläche, was Verbiss für die Waldverjüngung bedeutet.</p>
       </div>
     </div></section>
-    ${ctaFinal('Jagdaufseher-Lehrgang', 'Platz im Jagdaufseher-Lehrgang anfragen.', 'Ruf Tobias an und kläre alle Fragen zum Lehrgang und zur Bestätigung – oder schick eine Anfrage, er meldet sich persönlich bei dir.')}`,
+    ${ctaFinal('Jagdaufseher-Lehrgang', 'Der Lehrgang ist ausgebucht – meld dich jetzt für den Herbst vor.', 'Ruf Tobias an und kläre alle Fragen zum Lehrgang und zur Bestätigung – oder schick eine Anfrage, er meldet sich persönlich bei dir.')}`,
   },
 
   hundeausbildung: {
@@ -879,13 +880,43 @@ const PAGES = {
     ${ctaFinal('Hundeausbildung', 'Ausbildung für deinen Hund anfragen.', 'Ruf Tobias an und erzähl ihm von deinem Hund – Rasse, Alter und was er können soll. Oder schick eine Anfrage, er meldet sich persönlich bei dir.')}`,
   },
 
+  nachsuche: {
+    title: 'Nachsuchengespanne', desc: 'Nachsuche ist Pflicht und gelebter Tierschutz. Die Jagdschule Nordoberpfalz unterstützt die Jäger der Region mit lokalen Nachsuchengespannen.', topic: 'Nachsuche',
+    render: () => `
+    ${photoHero({ img: KURS_IMG['nachsuche'].src, pos: 'center 72%', fx: 'dust', title: 'Nachsuche ist Pflicht. Und Ehrensache.', lead: 'Mit dem Schuss endet die Verantwortung des Jägers nicht – sie beginnt dort erst richtig. Deshalb unterstützt die Jagdschule Nordoberpfalz die Jäger der Region mit eigenen, lokalen Nachsuchengespannen.', topic: 'Nachsuche', cta: 'Gespann anfragen' })}
+    <section class="section"><div class="wrap" style="max-width:860px">
+      <div>
+        ${sectionHead('Verpflichtung', 'Waidgerechtigkeit endet nicht mit dem Schuss.')}
+        <p class="lead" style="margin-bottom:16px">Jeder Schuss auf ein Lebewesen ist ein Versprechen: dass es schnell geht und dass wir Verantwortung übernehmen, wenn es einmal nicht so kommt. Liegt ein Stück nach dem Schuss nicht im Feuer, ist die Nachsuche keine Kür, sondern Pflicht – rechtlich wie moralisch. Das Bundesjagdgesetz verlangt in § 22a ausdrücklich, krankgeschossenes Wild unverzüglich zu erlegen, um vermeidbare Schmerzen und Leiden zu verhüten.</p>
+        <p class="lead" style="margin-bottom:16px">Nachsuche ist gelebter Tierschutz. Ein gut eingearbeitetes Gespann aus Hundeführer und Schweißhund findet das kranke Stück auch dort, wo das menschliche Auge längst nichts mehr sieht – und erspart ihm ein langes, qualvolles Verenden.</p>
+        <p class="lead">Und sie ist eine Frage der Haltung. Wie ernst ein Jäger sein Handwerk nimmt, zeigt sich nicht am Schuss, der sitzt, sondern an dem, der es nicht tut.</p>
+      </div>
+    </div></section>
+    <section class="section band"><div class="wrap">
+      ${sectionHead('Aus der Region, für die Region', 'Hilfe mit kurzen Wegen.', 'Eine Nachsuche duldet keinen Aufschub. Darum setzt die Jagdschule Nordoberpfalz auf Gespanne direkt aus der Region: Hundeführer, die das Gelände kennen, schnell vor Ort sind und mit ihren Hunden regelmäßig auf der Fährte arbeiten. So bleibt kein Jäger mit einem kranken Stück allein – und kein Stück unversorgt.')}
+    </div></section>
+    ${ctaFinal('Nachsuche', 'Nachsuche nötig?', 'Ruf Tobias an – er stellt den Kontakt zu einem Gespann aus der Region her.')}`,
+  },
+
   'weitere-kurse': {
-    title: 'Weitere Kurse', desc: 'Weitere Kurse der Jagdschule Nordoberpfalz: Fallenkurs im Einzelunterricht, Erste Hilfe am Hund und Falknerkurs.', topic: 'Erste Hilfe am Hund',
+    title: 'Weitere Kurse', desc: 'Weitere Kurse der Jagdschule Nordoberpfalz: Jagdaufseher-Lehrgang, Weitschussseminar, Erste Hilfe am Jagdhund, Falknerkurs, Einzelunterricht und Fallenkurs.', topic: 'Erste Hilfe am Hund',
     render: () => `
     ${photoHero({ img: KURS_IMG['greifvogelpark-gruppe'].src, pos: 'center 40%', fx: 'dust', overline: 'Weitere Kurse', title: 'Spezialkurse für Jäger und Hundeführer.', lead: 'Ergänzend zum Jagdkurs: Wissen, das im Revier den Unterschied macht.', topic: 'Erste Hilfe am Hund', cta: 'Kurs anfragen' })}
     <section class="section"><div class="wrap">
+      ${sectionHead('Weitere Kurse', 'Alle Kurse im Überblick.')}
+      <div class="grid grid-2">
+          <div class="card card-wide"><span class="badge" style="align-self:flex-start">Ausgebucht · Voranmeldung für den Herbst</span><span class="h3">Jagdaufseher-Lehrgang</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">499 €</p><p>5 Tage Theorie online, 1 Praxistag mit Prüfung im Revier – inklusive Verbissgutachten mit einem Berufsjäger.</p><div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="#jagdaufseher">Zum Lehrgang</a> ${inquiryBtn('Jagdaufseher-Lehrgang', 'Voranmelden', 'btn-ghost')}</div></div>
+          <div class="card card-media card-media-rev">${kursFoto('ws-range', '4 / 3')}<div class="card-media-body"><span class="h3">Weitschussseminar</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">1.499 €</p><p><b>Aktuell ausgebucht – Voranmeldung möglich.</b> Den nächsten Termin stimmen wir gerade ab. Long Range für Jäger mit Schießtrainer Fabian Grasser: Grundlagen, Training auf 200 bis 300 m und Final Cut in Italien auf über 1.000 m.</p><div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="#weitere-kurse/weitschussseminar">Zum Seminar</a></div></div></div>
+          <div class="card card-wide"><span class="badge" style="align-self:flex-start">Termin in Abklärung</span><span class="h3">Erste Hilfe am Jagdhund</span><p>Notfallversorgung im Revier mit unserer Dozentin Susi – gemacht für den jagdlichen Einsatz. Den nächsten Termin klären wir gerade.</p><div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="#weitere-kurse/erste-hilfe">Zum Kurs</a></div></div>
+          <div class="card card-media">${kursFoto('falkner-harris', '4 / 3')}<div class="card-media-body"><span class="h3">Falknerkurs</span><p>Mit Greifvögeln in der Falknerei im Greifvogelpark Katharinenberg in Wunsiedel – und mit Tobias, der die Sachkunde für Greifvögel hat, sowie Jonas, der die Falknerprüfung abgelegt hat.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Falknerkurs', 'Anfragen', 'btn-ghost')}</div></div></div>
+          <div class="card card-wide"><span class="h3">Einzelunterricht</span><p>Du bestimmst Inhalt, Tempo und Termin – ob Aufbrechen, Revierarbeit, Hundearbeit, Schießen oder Prüfungsvorbereitung. Komplett individuell gestaltbar.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Einzelunterricht', 'Anfragen', 'btn-ghost')}</div></div>
+          <div class="card card-media card-media-rev">${kursFoto('fallenjagd-ausbilder', '4 / 3')}<div class="card-media-body"><span class="h3">Fallenkurs</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">150 €</p><p>Fallenjagd praxisnah mit allen gängigen Fallenarten in unseren Lehrrevieren – bei Tobias, Ausbilder für die Fallenjagd. Nur als Einzelunterricht.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Fallenkurs', 'Anfragen', 'btn-ghost')}</div></div></div>
+      </div>
+    </div></section>
+    <section class="section"><div class="wrap">
       <div class="grid grid-2" style="gap:var(--space-6); align-items:start">
-        <div>
+        <div id="erste-hilfe">
+          <span class="badge" style="margin-bottom:16px">Termin in Abklärung</span>
           ${sectionHead('Erste Hilfe am Jagdhund', 'Erste Hilfe für Jagdhunde – gemacht für den jagdlichen Einsatz.')}
           <p class="lead" style="margin-bottom:16px">Im Revier lauern andere Gefahren als beim Spaziergang: Schnitt- und Risswunden, Verletzungen durch Wild, Überhitzung, Erschöpfung oder sogar innere Verletzungen. Deshalb unterscheidet sich unser Kurs deutlich von einem klassischen Erste-Hilfe-Kurs für Haushunde.</p>
           <p class="lead" style="margin-bottom:24px">Dozentin ist <a class="text-link" href="#team">Susi</a> – passionierte Jägerin, erfahrene Hundeführerin und beruflich in einer Tierarztpraxis tätig. Jagdpraxis und Fachwissen aus einer Hand.</p>
@@ -897,7 +928,7 @@ const PAGES = {
             'Deinen Hund bestmöglich versorgen, bis er sicher beim Tierarzt ist',
           ])}
           <div style="height:24px"></div>
-          <div class="cta-row">${inquiryBtn('Erste Hilfe am Hund', 'Platz im Erste-Hilfe-Kurs anfragen')}</div>
+          <div class="cta-row">${inquiryBtn('Erste Hilfe am Hund', 'Interesse anmelden')}</div>
         </div>
         ${kursFoto('eh-ausruestung')}
       </div>
@@ -907,20 +938,10 @@ const PAGES = {
         ['eh-raum', 'Verbandsmaterial an jedem Platz'],
       ])}</div>
     </div></section>
-    <section class="section"><div class="wrap">
-      ${sectionHead('Weitere Angebote', 'Noch mehr Spezialkurse.')}
-      <div class="grid grid-2">
-          <div class="card card-wide"><span class="h3">Jagdaufseher-Lehrgang</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">499 €</p><p>5 Tage Theorie online, 1 Praxistag mit Prüfung im Revier – inklusive Verbissgutachten mit einem Berufsjäger.</p><div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="#jagdaufseher">Zum Lehrgang</a></div></div>
-          <div class="card card-media card-media-rev">${kursFoto('fallenjagd-ausbilder', '4 / 3')}<div class="card-media-body"><span class="h3">Fallenkurs</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">150 €</p><p>Fallenjagd praxisnah mit allen gängigen Fallenarten in unseren Lehrrevieren – bei Tobias, Ausbilder für die Fallenjagd. Nur als Einzelunterricht.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Fallenkurs', 'Anfragen', 'btn-ghost')}</div></div></div>
-          <div class="card card-wide"><span class="h3">Einzelunterricht</span><p>Du bestimmst Inhalt, Tempo und Termin – ob Aufbrechen, Revierarbeit, Hundearbeit, Schießen oder Prüfungsvorbereitung. Komplett individuell gestaltbar.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Einzelunterricht', 'Anfragen', 'btn-ghost')}</div></div>
-          <div class="card card-media card-media-rev">${kursFoto('ws-range', '4 / 3')}<div class="card-media-body"><span class="h3">Weitschussseminar</span><p style="margin:0; font-size:22px; font-weight:700; color:var(--jagdgruen-text)">1.499 €</p><p><b>Aktuell ausgebucht – Voranmeldung möglich.</b> Long Range für Jäger mit Schießtrainer Fabian Grasser: Theorie und Praxis am 20. Februar, Training auf 200 bis 300 m am 20. März, Final Cut in Italien am 24. April – auf über 1.000 m.</p><div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="#weitere-kurse/weitschussseminar">Zum Seminar</a></div></div></div>
-          <div class="card card-media">${kursFoto('falkner-harris', '4 / 3')}<div class="card-media-body"><span class="h3">Falknerkurs</span><p>Mit Greifvögeln in der Falknerei im Greifvogelpark Katharinenberg in Wunsiedel – und mit Tobias, der die Sachkunde für Greifvögel hat, sowie Jonas, der die Falknerprüfung abgelegt hat.</p><div style="margin-top:auto; padding-top:16px">${inquiryBtn('Falknerkurs', 'Anfragen', 'btn-ghost')}</div></div></div>
-      </div>
-    </div></section>
     <section class="section band" id="weitschussseminar"><div class="wrap grid grid-2" style="gap:var(--space-6); align-items:center">
       <div>
         <span class="badge" style="margin-bottom:16px">Ausgebucht · Voranmeldung möglich</span>
-        ${sectionHead('Weitschussseminar', 'Der erste Schuss muss sitzen.', 'Long Range für Jäger – mit Schießtrainer Fabian Grasser und der Jagdschule Nordoberpfalz. In drei Terminen von der Ballistik bis zum Final Cut in Italien auf über 1.000 Meter. Nur 8 Plätze – mehr Teilnehmer nimmt Fabian nicht mit.')}
+        ${sectionHead('Weitschussseminar', 'Der erste Schuss muss sitzen.', 'Aktuell ausgebucht – den nächsten Termin stimmen wir gerade ab. Long Range für Jäger – mit Schießtrainer Fabian Grasser und der Jagdschule Nordoberpfalz. In drei Terminen von der Ballistik bis zum Final Cut in Italien auf über 1.000 Meter. Nur 8 Plätze – mehr Teilnehmer nimmt Fabian nicht mit.')}
         <div class="cta-row" style="margin-top:24px">${inquiryBtn('Weitschussseminar', 'Jetzt voranmelden')}</div>
       </div>
       <div>${kursFoto('ws-range', '4 / 3')}</div>
@@ -948,9 +969,9 @@ const PAGES = {
     <section class="section band"><div class="wrap">
       ${sectionHead('Ablauf', 'Drei Termine. Ein Ziel.', 'Zwischen den Terminen trainierst du selbst weiter. Ist zwischendurch etwas unklar oder hakt es noch, sprich einfach mit Fabian – eine zusätzliche Einzelstunde lässt sich jederzeit einschieben, damit jeder perfekt abgeholt wird.')}
       <div class="steps grid-3">
-        <div class="step"><p class="overline">20. Februar 2027</p><span class="h3">Grundlagen</span><p>Ein halber Tag Theorie: Ausrüstung, Ballistik, Wind Drift, Spin Drift und alle Grundthemen. Danach ein halber Tag Praxis – Fabian erkennt deine Schießfehler und zeigt dir, wie du sie ausmerzt.</p></div>
-        <div class="step"><p class="overline">20. März 2027</p><span class="h3">Zweite Runde</span><p>Geschossen wird auf 200 bis 300 Meter. Es geht um Sicherheit am Abzug: Fabian sucht weiter nach Fehlern und zeigt dir, was du noch verbessern kannst.</p></div>
-        <div class="step step-last"><p class="overline">24. April 2027 · Italien</p><span class="h3">Final Cut</span><p>Wer beide Termine mitgemacht hat und bereit ist, fährt nach Italien. Geschossen wird Open End: über 1.000 Meter und so weit, wie es nur geht.</p></div>
+        <div class="step"><p class="overline">Termin 1</p><span class="h3">Grundlagen</span><p>Ein halber Tag Theorie: Ausrüstung, Ballistik, Wind Drift, Spin Drift und alle Grundthemen. Danach ein halber Tag Praxis – Fabian erkennt deine Schießfehler und zeigt dir, wie du sie ausmerzt.</p></div>
+        <div class="step"><p class="overline">Termin 2</p><span class="h3">Zweite Runde</span><p>Geschossen wird auf 200 bis 300 Meter. Es geht um Sicherheit am Abzug: Fabian sucht weiter nach Fehlern und zeigt dir, was du noch verbessern kannst.</p></div>
+        <div class="step step-last"><p class="overline">Termin 3 · Italien</p><span class="h3">Final Cut</span><p>Wer beide Termine mitgemacht hat und bereit ist, fährt nach Italien. Geschossen wird Open End: über 1.000 Meter und so weit, wie es nur geht.</p></div>
       </div>
     </div></section>
 
@@ -1005,34 +1026,49 @@ const PAGES = {
   },
 
   partner: {
-    title: 'Unsere Partner', desc: 'Die Partner der Jagdschule Nordoberpfalz: STRASSER Jagdwaffen, DD Optics, Heck-Pack und Lukas Ude für Marketing und Online-Auftritt.', topic: 'Jagdkurs (Jagdschein)',
+    title: 'Unsere Partner', desc: 'Die Partner der Jagdschule Nordoberpfalz: STRASSER Jagdwaffen, DD Optics, Heck-Pack, Wildpark Waldhaus Mehlmeisel, Greifvogelpark Katharinenberg, Susi (Physiotherapie) und Lukas Ude.', topic: 'Jagdkurs (Jagdschein)',
     render: () => `
     <section class="page-hero"><span class="tri tri-tr" aria-hidden="true"></span><div class="wrap">
       <h1 class="h1">Unsere Partner.</h1>
       <p class="lead">Gute Ausbildung braucht gute Ausrüstung und Leute, auf die man sich verlassen kann. Mit diesen Partnern arbeiten wir zusammen.</p>
     </div></section>
     <section class="section"><div class="wrap">
-      <div class="grid grid-2" style="gap:var(--space-5); align-items:stretch">
-        <div class="card card-media">${kursFoto('strasser', '4 / 3')}<div class="card-media-body">
+      <div class="grid grid-3 partner-grid">
+        <div class="card partner-card"><a class="partner-logo" href="https://www.hms-strasser.com/de/modelle.htm" target="_blank" rel="noopener" aria-label="STRASSER Jagdwaffen – Website öffnen"><img src="/img/partner-strasser.webp" alt="Logo STRASSER" loading="lazy" decoding="async"></a>
           <span class="h3">STRASSER Jagdwaffen</span>
           <p>Jagd- und Sportgewehre, gefertigt in Österreich – bekannt vor allem für ihre Geradezugrepetierer.</p>
           <div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="https://www.hms-strasser.com/de/modelle.htm" target="_blank" rel="noopener">Zu den Modellen</a></div>
-        </div></div>
-        <div class="card card-media">${kursFoto('ddoptics', '4 / 3')}<div class="card-media-body">
+        </div>
+        <div class="card partner-card"><a class="partner-logo" href="https://www.ddoptics.de/" target="_blank" rel="noopener" aria-label="DD Optics – Website öffnen"><img src="/img/partner-ddoptics.webp" alt="Logo DD Optics" loading="lazy" decoding="async"></a>
           <span class="h3">DD Optics</span>
           <p>Ferngläser, Zielfernrohre, Spektive und Wärmebildgeräte für Jagd und Naturbeobachtung. Ferngläser von DD Optics bekommst du auch direkt bei Tobias.</p>
           <div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="https://www.ddoptics.de/" target="_blank" rel="noopener">Zu ddoptics.de</a></div>
-        </div></div>
-        <div class="card"><div class="card-media-body">
+        </div>
+        <div class="card partner-card"><a class="partner-logo" href="https://heck-pack.de/" target="_blank" rel="noopener" aria-label="Heck-Pack – Website öffnen"><img src="/img/partner-heckpack.webp" alt="Logo Heck-Pack" loading="lazy" decoding="async"></a>
           <span class="h3">Heck-Pack</span>
           <p>Hecktransportsysteme für Jagd und Freizeit – für den sauberen, hygienischen Transport von Wild und Ausrüstung am Fahrzeug. Made in Germany.</p>
           <div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="https://heck-pack.de/" target="_blank" rel="noopener">Zu heck-pack.de</a></div>
-        </div></div>
-        <div class="card"><div class="card-media-body">
+        </div>
+        <div class="card partner-card"><a class="partner-logo" href="https://www.waldhaus-mehlmeisel.de/" target="_blank" rel="noopener" aria-label="Wildpark Waldhaus Mehlmeisel – Website öffnen"><img src="/img/partner-wildpark.webp" alt="Logo Wildpark Waldhaus Mehlmeisel" loading="lazy" decoding="async"></a>
+          <span class="h3">Wildpark Waldhaus Mehlmeisel</span>
+          <p>Rotwild und Sauen aus nächster Nähe: Im Wildpark Mehlmeisel lernen unsere Jagdscheinanwärter, Wild sicher anzusprechen.</p>
+          <div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="https://www.waldhaus-mehlmeisel.de/" target="_blank" rel="noopener">Zum Wildpark</a></div>
+        </div>
+        <div class="card partner-card"><a class="partner-logo" href="https://www.falknerei-katharinenberg.de/" target="_blank" rel="noopener" aria-label="Greifvogelpark Katharinenberg – Website öffnen"><img src="/img/partner-greifvogelpark.webp" alt="Logo Greifvogelpark Falknerei Katharinenberg" loading="lazy" decoding="async"></a>
+          <span class="h3">Greifvogelpark Katharinenberg</span>
+          <p>Im Greifvogelpark mit Falknerei Katharinenberg in Wunsiedel findet unser Falknerkurs statt – Greifvögel und Falknerei aus nächster Nähe.</p>
+          <div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="https://www.falknerei-katharinenberg.de/" target="_blank" rel="noopener">Zum Greifvogelpark</a></div>
+        </div>
+        <div class="card partner-card"><a class="partner-logo partner-photo" href="#team" aria-label="Susi im Team ansehen"><img src="${IMG_SUSI}" alt="Susi im Wald mit ihrem Jagdhund" loading="lazy" decoding="async"></a>
+          <span class="h3">Susi – Physiotherapie</span>
+          <p>Susi macht die Physiotherapie für unsere Hundemeute – und bietet Physiotherapie auch darüber hinaus an. Bei uns im Team ist sie außerdem Dozentin für Wildbrethygiene und Erste Hilfe am Jagdhund.</p>
+          <div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="#team">Zu Susi im Team</a></div>
+        </div>
+        <div class="card partner-card"><a class="partner-logo" href="https://www.marketing.lukasude.de" target="_blank" rel="noopener" aria-label="Lukas Ude – Marketing &amp; Online-Auftritt – Website öffnen"><span class="partner-lu"><img src="/img/partner-lukasude.svg" alt="" width="64" height="64"><span>Lukas Ude</span></span></a>
           <span class="h3">Lukas Ude – Marketing &amp; Online-Auftritt</span>
           <p>Lukas betreut Marketing und Online-Auftritt der Jagdschule Nordoberpfalz: von dieser Website bis zum Content auf Instagram.</p>
           <div style="margin-top:auto; padding-top:16px"><a class="btn btn-ghost" href="https://www.marketing.lukasude.de" target="_blank" rel="noopener">Zu marketing.lukasude.de</a></div>
-        </div></div>
+        </div>
       </div>
     </div></section>
     ${ctaFinal('Jagdkurs (Jagdschein)', 'Fragen zur Ausbildung?')}`,
@@ -1910,13 +1946,14 @@ const revierKarte = () => `
   </section>`;
 
 /* Bewegter Foto-Hero statt Video: langsamer Kamerazug, Tiefe beim Scrollen, Schnee oder Lichtteilchen */
-function photoHero({ img, pos = 'center', fx = 'dust', title, lead, topic, cta, portrait = false, cap = '' }) {
+function photoHero({ img, pos = 'center', fx = 'dust', title, lead, topic, cta, portrait = false, cap = '', badge = '' }) {
   return `
   <section class="photo-hero${portrait ? ' is-portrait' : ''}" data-photo-hero>
     <div class="ph-img" data-parallax><img src="${img}" alt="" style="object-position:${pos}; transform-origin:${pos}" decoding="async"></div>
     <canvas data-fx="${fx}" aria-hidden="true"></canvas>
     <span class="tri tri-tr" aria-hidden="true"></span>
     <div class="wrap">
+      ${badge ? `<span class="badge ph-in" style="margin-bottom:16px">${badge}</span>` : ''}
       <h1 class="h1 ph-in">${title}</h1>
       <p class="lead ph-in" style="--delay:120ms">${lead}</p>
       <div class="cta-row ph-in" style="--delay:220ms"><a class="btn btn-brand" href="${TEL}">${PHONE_ICON}Mit Tobias sprechen</a>${inquiryBtn(topic, cta, 'btn-ghost')}</div>
@@ -2161,7 +2198,7 @@ function linkify(root) {
 function navHtml(route, mobile) {
   const page = PAGES[route];
   const cur = route + (currentSub ? '/' + currentSub : '');
-  const active = key => key === route || (key === 'jagdschule' && page.school) ? ' aria-current="page"' : '';
+  const active = key => key === route || (key === 'weitere-kurse' && route === 'jagdaufseher') || (key === 'jagdschule' && page.school) ? ' aria-current="page"' : '';
   const CHEV = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
   let html = NAV.map(([k, label]) => {
     if (k === 'jagdschule' && !mobile) return `<div class="nav-drop" data-drop><button type="button" aria-expanded="false" aria-haspopup="true"${page.school ? ' data-current' : ''}>${label}${CHEV}</button><div class="nav-drop-panel">${SCHOOL.map(([sk, sl]) => `<a href="#${sk}"${sk === cur ? ' aria-current="page"' : ''}>${sl}</a>`).join('')}</div></div>`;
